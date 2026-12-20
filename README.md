@@ -1,6 +1,6 @@
 # Karthik's Pune rental shortlist
 
-Updated Dec 19, 2026. Live page: https://vskarthik1993-gif.github.io/pune-home-hunt/ . Machine-readable data: listings.json in this folder.
+Updated Dec 20, 2026. Live page: https://vskarthik1993-gif.github.io/pune-home-hunt/ . Machine-readable data: listings.json in this folder.
 
 ## Search rules
 
@@ -45,6 +45,9 @@ Updated Dec 19, 2026. Live page: https://vskarthik1993-gif.github.io/pune-home-h
 | Rahul Housing Society | Koregaon Park | 35000 | 2 BHK 900 | Fully furnished | 2 of 4 | Family / Company / Bachelor | https://housing.com/rent/20172362-900-sqft-2-bhk-apartment-on-rent-in-koregaon-park-pune-v2 |
 | Janwadi flat | Gokhale Nagar | 25000 | 2 BHK 850 | Unfurnished | 1 of 2 | Family / Bachelor / Company | https://housing.com/rent/21162349-850-sqft-2-bhk-apartment-on-rent-in-gokhalenagar-pune |
 | Niljyoti Society | Gokhale Nagar | 28000 | 2 BHK 800 | Semi furnished | 3 of 3 | Family / Bachelor / Company | https://housing.com/rent/21541718-800-sqft-2-bhk-apartment-on-rent-in-gokhalenagar-pune |
+| Kalyani Nagar 2BHK (society not named) | Kalyani Nagar | 35000 | 2 BHK  | Semi furnished |  | Working bachelors | https://www.facebook.com/marketplace/item/3310580459136999/ |
+| Model Colony 2BHK (society not named) | Model Colony (Shivajinagar) | 35000 | 2 BHK  | Semi furnished | 1st | Any | https://www.facebook.com/marketplace/item/2418525418900664/ |
+| KP Annex 2BHK (society not named) | Koregaon Park | 38000 | 2 BHK  | Unfurnished |  | Small family or working bachelors | https://www.facebook.com/marketplace/item/1158309986895369/ |
 | K Raheja Woods | Kalyani Nagar | 37500 | 2 BHK 1250 | Unfurnished | 9 of 14 | Family | https://housing.com/rent/20477230-1250-sqft-2-bhk-apartment-on-rent-in-new-kalyani-nagar-pune |
 | Raviraj Citadel | Sangamvadi | 32000 | 2 BHK 1200 | Fully furnished | 4 of 10 | Not stated on the listing | https://www.squareyards.com/rental-2-bhk-1200-sq-ft-apartment-in-raviraj-citadel/10721205 |
 | Shyam Saran Society | Koregaon Park | 40000 | 2 BHK 1150 | Unfurnished | 2 of 5 | Not stated on the listing | https://www.squareyards.com/rental-2-bhk-1150-sq-ft-apartment-in-shyam-saran-society/10770957 |
@@ -65,4 +68,6 @@ Updated Dec 19, 2026. Live page: https://vskarthik1993-gif.github.io/pune-home-h
 | Niljyoti Society | Gokhale Nagar | 30000 | 1 BHK 575 | Fully furnished | 3 of 6 | Bachelor / Company | https://housing.com/rent/21643259-575-sqft-1-bhk-apartment-on-rent-in-gokhalenagar-pune |
 | SB Road flat | SB Road | 28000 | 1 BHK 530 | Semi furnished | 1 of 3 | Bachelor | https://housing.com/rent/13417008-530-sqft-1-bhk-apartment-on-rent-in-shivaji-nagar-pune-v2 |
 | SB Road flat | SB Road | 26000 | 1 BHK 500 | Semi furnished | 1 of 3 | Bachelor / Company | https://housing.com/rent/21678051-500-sqft-1-bhk-apartment-on-rent-in-shivaji-nagar-pune |
+| Kalyani Nagar 1BHK with terrace | Kalyani Nagar | 30000 | 1 BHK  | Semi furnished | 2nd (lift) | Family / bachelors / PG girls | https://www.facebook.com/marketplace/item/1002780949570730/ |
+| KP 1BHK (society not named) | Koregaon Park | 26000 | 1 BHK  | Fully furnished |  | Small family or working bachelors | https://www.facebook.com/marketplace/item/1797448855176760/ |
 | Akash Ganga | Dhole Patil Road | 24000 | 1 BHK 650 | Semi furnished | 5th | Not stated on the listing | https://www.nobroker.in/property/1-bhk-apartment-for-rent-in-sangamvadi-pune-for-rs-24000/ff8081815b9bfc43015ba328b4027ebf/detail |
