@@ -1,0 +1,85 @@
+<!DOCTYPE html>
+<html lang="en"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1,viewport-fit=cover">
+<title>Map view · Karthik's Pune rental shortlist</title>
+<meta name="description" content="Map view of every home on Karthik's Pune rental shortlist, one at a time on Google Maps with its photos, rent, size, tenants and buttons to open the listing or route to his office. Data: listings.json.">
+<link href="https://fonts.googleapis.com/css2?family=Young+Serif&family=Figtree:wght@400;500;600;700&display=swap" rel="stylesheet">
+<style>
+:root{color-scheme:light dark;--card:light-dark(#fff,#18201a);--ink:light-dark(#18211b,#e9efe8);--mute:light-dark(#5d6b60,#9fb0a2);--leaf:#1f5a3a;--acc:#e8692e;--line:light-dark(#dfe5dc,#2a352c);--leaf2:light-dark(#e3efe5,#1d3324)}
+*{box-sizing:border-box;min-width:0}
+html,body{margin:0;height:100%;font:15px/1.45 Figtree,system-ui,sans-serif;color:var(--ink);background:#dfe6dc;overflow:hidden}
+#map{position:fixed;inset:0;width:100%;height:100%;border:0}
+.top{position:fixed;top:0;left:0;right:0;z-index:3;display:flex;gap:8px;padding:calc(10px + env(safe-area-inset-top)) 10px 10px;align-items:center;overflow-x:auto;scrollbar-width:none;background:linear-gradient(rgba(0,0,0,.35),transparent)}
+.top::-webkit-scrollbar{display:none}
+.top a,.top button{flex:none;border:0;border-radius:999px;padding:8px 13px;font:600 14px Figtree,sans-serif;background:var(--card);color:var(--ink);text-decoration:none;box-shadow:0 2px 8px rgba(0,0,0,.18);cursor:pointer;min-height:38px;white-space:nowrap}
+.top button[aria-pressed=true]{background:var(--leaf);color:#fff}
+.deck{position:fixed;left:0;right:0;bottom:0;z-index:3;display:flex;gap:12px;overflow-x:auto;scroll-snap-type:x mandatory;padding:0 7vw calc(14px + env(safe-area-inset-bottom));scrollbar-width:none}
+.deck::-webkit-scrollbar{display:none}
+.c{flex:0 0 min(86vw,420px);scroll-snap-align:center;background:var(--card);border-radius:18px;box-shadow:0 6px 24px rgba(0,0,0,.25);overflow:hidden;display:flex;flex-direction:column}
+.ph{position:relative;height:150px;background:var(--leaf2)}
+.gal{display:flex;height:100%;overflow-x:auto;scroll-snap-type:x mandatory;scrollbar-width:none}
+.gal::-webkit-scrollbar{display:none}
+.gal img{flex:0 0 100%;width:100%;height:100%;object-fit:cover;scroll-snap-align:start}
+.nop{display:grid;place-items:center;width:100%;color:var(--mute);font-size:13px}
+.n{position:absolute;left:8px;top:8px;background:rgba(15,30,20,.85);color:#fff;font:700 12px Figtree;padding:3px 8px;border-radius:999px}
+.bd{position:absolute;left:8px;bottom:8px;background:#fff;color:#1f5a3a;font:700 12px Figtree;padding:3px 8px;border-radius:999px}.bd.no{color:#a3341a}.bd.unknown{color:#555}
+.star{position:absolute;right:8px;top:6px;width:40px;height:40px;border-radius:50%;border:0;background:rgba(255,255,255,.92);font-size:20px;color:#999;cursor:pointer}.star[aria-pressed=true]{color:var(--acc)}
+.b{padding:10px 14px 12px;display:flex;flex-direction:column;gap:4px}
+.pk{font-size:12.5px;font-weight:700;color:var(--acc)}
+.r{display:flex;align-items:baseline;gap:8px;flex-wrap:wrap}.r b{font:400 24px/1 "Young Serif",serif}.r span{color:var(--mute);font-size:13.5px}
+.w{font-weight:600}
+.f{font-size:13px;color:var(--mute)}
+.g{font-size:13px;background:var(--leaf2);border-radius:8px;padding:5px 8px}
+.cta{display:flex;gap:8px;margin-top:4px}
+.cta a{flex:1;text-align:center;padding:9px 6px;border-radius:10px;font:700 13.5px Figtree;text-decoration:none;background:var(--leaf2);color:var(--ink)}
+.cta a.p{background:var(--leaf);color:#fff}
+:focus-visible{outline:3px solid var(--acc);outline-offset:2px}
+</style></head><body>
+<iframe id="map" title="Google Map of the selected home" referrerpolicy="no-referrer-when-downgrade" loading="eager"></iframe>
+<div class="top">
+<a href="./">← List</a>
+<button type="button" id="o" aria-pressed="false">Office</button>
+<button type="button" id="k" aria-pressed="false">KOPA</button>
+<button type="button" id="s" aria-pressed="false">★ Starred</button>
+<button type="button" id="bo" aria-pressed="false">Bachelors OK</button>
+<button type="button" id="t" aria-pressed="false">2 BHK</button>
+</div>
+<div class="deck" id="deck" aria-label="Homes, swipe to move the map"></div>
+<script>
+{
+const OFFICE="Godrej Eternia, Old Mumbai - Pune Hwy, Shivajinagar, Pune",KOPA="KOPA Mall, Mundhwa Road, Koregaon Park, Pune";
+const M=document.getElementById("map"),D=document.getElementById("deck");
+const esc=s=>String(s??"").replace(/[&<>"']/g,c=>({"&":"&amp;","<":"&lt;",">":"&gt;",'"':"&quot;","'":"&#39;"}[c]));
+const inr=n=>"₹"+Number(n).toLocaleString("en-IN");
+const emb=q=>"https://maps.google.com/maps?q="+encodeURIComponent(q)+"&z=16&output=embed";
+const gm=q=>"https://www.google.com/maps/search/?api=1&query="+encodeURIComponent(q);
+const rt=(a,b)=>"https://www.google.com/maps/dir/?api=1&origin="+encodeURIComponent(a)+"&destination="+encodeURIComponent(b)+"&travelmode=driving";
+let stars=new Set();try{JSON.parse(localStorage.getItem("pune-stars2")||"[]").forEach(i=>stars.add(i))}catch(e){}
+const st={s:false,b:false,t:false};let L=[],cur=-1;
+const show=q=>{if(M.dataset.q!==q){M.dataset.q=q;M.src=emb(q)}};
+function card(x,i){const pics=(x.imgs&&x.imgs.length?x.imgs:(x.local?[x.local]:[]));
+ const bd=x.bach==="yes"?"Bachelors OK":x.bach==="no"?"Families only":"Tenants not stated";
+ return `<article class="c" data-i="${i}"><div class="ph"><div class="gal">${pics.map((u,j)=>`<img src="${esc(u)}" alt="Photo ${j+1} of ${esc(x.society)}" loading="lazy" referrerpolicy="no-referrer">`).join("")||'<div class="nop">No photos on the listing</div>'}</div>
+ <span class="n">${i+1} of ${L.length} · ${esc(x.area)}</span><span class="bd ${esc(x.bach)}">${bd}</span>
+ <button class="star" type="button" data-id="${esc(x.id)}" aria-pressed="${stars.has(x.id)}" aria-label="Star this home">★</button></div>
+ <div class="b">${x.pick?`<div class="pk">${esc(x.pick)}</div>`:""}
+ <div class="r"><b>${inr(x.rent)}</b><span>${esc(x.bhk)}${x.bu?" · "+x.bu+" sq ft":""} · ${esc(x.furn)}</span></div>
+ <div class="w">${esc(x.society)}, ${esc(x.sub)}</div>
+ <div class="f">Floor ${esc(x.floor||"not given")} · Deposit ${x.deposit?inr(x.deposit):"not given"} · ${esc(x.tenants||"Tenants not stated")} · ${esc(x.by||"Name hidden")} (${esc(x.type)}) on ${esc(x.src)}</div>
+ ${x.green?`<div class="g">${esc(x.green)}</div>`:""}
+ <div class="cta"><a class="p" href="${esc(x.url)}" target="_blank" rel="noopener">Open listing</a><a href="${esc(rt(x.q,OFFICE))}" target="_blank" rel="noopener">Route to office</a><a href="${esc(gm(x.q))}" target="_blank" rel="noopener">Google Maps</a></div>
+ </div></article>`}
+function draw(){const v=ALL.filter(x=>(!st.s||stars.has(x.id))&&(!st.b||x.bach==="yes")&&(!st.t||x.bhk[0]==="2"));L=v;
+ D.innerHTML=v.length?v.map(card).join(""):'<article class="c"><div class="b">Nothing matches. Tap a filter again to clear it.</div></article>';cur=-1;D.scrollLeft=0;pick()}
+function pick(){const cs=[...D.querySelectorAll(".c[data-i]")];if(!cs.length)return;const mid=D.scrollLeft+D.clientWidth/2;let best=0,bd=1e9;
+ cs.forEach((c,i)=>{const d=Math.abs(c.offsetLeft+c.offsetWidth/2-mid);if(d<bd){bd=d;best=i}});
+ if(best!==cur){cur=best;["o","k"].forEach(i=>document.getElementById(i).setAttribute("aria-pressed",false));show(L[best].q)}}
+let tm;D.addEventListener("scroll",()=>{clearTimeout(tm);tm=setTimeout(pick,120)},{passive:true});
+D.addEventListener("click",e=>{const b=e.target.closest(".star");if(!b)return;const id=b.dataset.id;stars.has(id)?stars.delete(id):stars.add(id);try{localStorage.setItem("pune-stars2",JSON.stringify([...stars]))}catch(_){}b.setAttribute("aria-pressed",stars.has(id))});
+const land=(id,q)=>document.getElementById(id).addEventListener("click",e=>{const on=e.currentTarget.getAttribute("aria-pressed")!=="true";["o","k"].forEach(i=>document.getElementById(i).setAttribute("aria-pressed",false));if(on){e.currentTarget.setAttribute("aria-pressed",true);show(q)}else if(L[cur])show(L[cur].q)});
+land("o",OFFICE);land("k",KOPA);
+[["s","s"],["bo","b"],["t","t"]].forEach(([id,k])=>document.getElementById(id).addEventListener("click",e=>{st[k]=!st[k];e.currentTarget.setAttribute("aria-pressed",st[k]);draw()}));
+let ALL=[];
+fetch("listings.json?"+Date.now()).then(r=>r.json()).then(j=>{const sv=new Set(j.starred_ids||[]);sv.forEach(i=>stars.add(i));
+ ALL=j.listings.filter(x=>!x.west).sort((a,b)=>(!!b.pick-!!a.pick)||((a.bhk[0]!=="2")-(b.bhk[0]!=="2"))||((a.bach!=="yes")-(b.bach!=="yes"))||((b.bu||0)-(a.bu||0)));draw()});
+}
+</script></body></html>
