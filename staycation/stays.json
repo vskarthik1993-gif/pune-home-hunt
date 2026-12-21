@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-21",
+ "updated": "2026-12-22",
  "dates": "Thu 31 Dec 2026 to Fri 1 Jan 2027, 2 adults",
  "budget": "Under ₹20,000 for the night, ideally ₹15,000–17,000",
  "rules": "View first: a great lake view from the room or balcony (Pavna or Mulshi preferred). Room must be decent. Ranked by view score, then price.",
@@ -33,6 +33,34 @@
    "rank": 1
   },
   {
+   "id": "bk_mountainview_paradise",
+   "name": "Mountainview Paradise – 1BHK with balcony",
+   "platform": "Booking.com",
+   "area": "Karjat, Sahyadri foothills",
+   "lake": "Hills",
+   "price": 17700,
+   "price_note": "₹17,700 incl. GST, room only, free cancellation until Dec 29, 1 left (Booking.com, Dec 21).",
+   "available": true,
+   "view": "Guests watch misty mountains from the sofa and spot a distant waterfall from the balcony.",
+   "view_score": 5,
+   "room": "58 sqm apartment, 2 baths, kitchen, balcony; infinity pool in the complex.",
+   "rating": "9.5/10",
+   "reviews": 23,
+   "url": "https://www.booking.com/hotel/in/mountainview-paradise-karjat.html?aid=8132308&checkin=2026-12-31&checkout=2027-01-01&no_rooms=1&group_adults=2&selected_currency=INR&label=mcp_rid-a48cfc1fc6427da1&highlighted_blocks=1099548601_434656435_2_0_0_243645",
+   "photos": [
+    "https://q-xx.bstatic.com/xdata/images/hotel/max500/604607243.jpg?k=f313c01fd24e8eb5f66d5168aa6ac63957c6520ab4b20ba1797142ed1e91ce41&o=&a=8132308",
+    "https://q-xx.bstatic.com/xdata/images/hotel/max500/869968309.jpg?k=b909a7e78d9229fc162b823e0a45c624852938fd181dd076000b9b9716290e28&o=&a=8132308",
+    "https://q-xx.bstatic.com/xdata/images/hotel/max500/869969419.jpg?k=badd1da464fc3ff3532a39780dd4a49a3f343ddcf11a02fb84221d097947eb2c&o=&a=8132308"
+   ],
+   "lat": 18.988854,
+   "lng": 73.483193,
+   "nye": "No New Year charge listed. Kitchen on site.",
+   "maps_q": "Holiday Maiyaan Karjat",
+   "hook": "Watch mist roll over the Sahyadris from your sofa; guests even spot a waterfall from the balcony.",
+   "found": "2026-12-22",
+   "rank": 2
+  },
+  {
    "id": "ab_amber",
    "name": "Jumbo Paradise – Amber Villa Luxury Suite",
    "platform": "Airbnb",
@@ -58,7 +86,7 @@
    "maps_q": "Jumbo Paradise Pawna Lake",
    "found": "2026-12-21",
    "hook": "Your own pool, a lakefront suite, and 156 guests raving about the view.",
-   "rank": 2
+   "rank": 3
   },
   {
    "id": "bk_greengate",
@@ -87,7 +115,91 @@
    "maps_q": "The Green Gate Resort Mulshi – Sapphire Cottage Dhokalwadi, Mulshi",
    "found": "2026-12-21",
    "hook": "A lake-view cottage on Mulshi with breakfast included, and just one left for the 31st.",
-   "rank": 3
+   "rank": 4
+  },
+  {
+   "id": "bk_eshi_bhimashankar",
+   "name": "Eshi Resorts Bhimashankar – Mountain View King",
+   "platform": "Booking.com",
+   "area": "Bhimashankar ghat",
+   "lake": "Valley",
+   "price": 13570,
+   "price_note": "₹13,570 incl. GST, breakfast, non-refundable, 1 left (Booking.com, Dec 21).",
+   "available": true,
+   "view": "Guests keep praising the valley and mountain panorama from the big balcony; the view varies by room, and parts were still being built.",
+   "view_score": 4,
+   "room": "47 sqm king room with a private hot tub, balcony and bathtub. Veg restaurant.",
+   "rating": "",
+   "reviews": null,
+   "url": "https://www.booking.com/hotel/in/eshi-resorts-bhimashankars-jungle-luxury-resort.html?aid=8132308&checkin=2026-12-31&checkout=2027-01-01&no_rooms=1&group_adults=2&selected_currency=INR&label=mcp_rid-2067806cf6756aa7&highlighted_blocks=1266278423_403510450_2_41_0",
+   "photos": [
+    "https://q-xx.bstatic.com/xdata/images/hotel/max500/917844109.jpg?k=2c37a20d955257c534f2e23692f7b181b9b7352420b6a6ab09c3cb40f8edb1f4&o=&a=8132308",
+    "https://q-xx.bstatic.com/xdata/images/hotel/max500/917844820.jpg?k=62fd1c79496a5552b7c57f9fe0ac09c45a265a91a5ca50b40f078224e94a4598&o=&a=8132308",
+    "https://q-xx.bstatic.com/xdata/images/hotel/max500/917827336.jpg?k=cb6f6164686d12c46e4d6b3b565284d474a0bdfae00b715a962f312a6d61ec40&o=&a=8132308"
+   ],
+   "lat": 19.067084,
+   "lng": 73.627996,
+   "nye": "Veg food only; some say no room service.",
+   "maps_q": "Eshi Resorts Bhimashankar Taleghar",
+   "hook": "Your own hot tub, a 47 sqm king room and a balcony guests call gorgeous for valley views.",
+   "found": "2026-12-22",
+   "rank": 5
+  },
+  {
+   "id": "bk_hillside_harrier",
+   "name": "SaffronStays Hillside Harrier – A-frame chalet",
+   "platform": "Booking.com",
+   "area": "Lonavala, near Tiger Point",
+   "lake": "Hills",
+   "price": 15764,
+   "price_note": "₹15,764 incl. GST, room only, 2 left (Booking.com, Dec 21).",
+   "available": true,
+   "view": "A private balcony overlooking the Sahyadri hills, per a write-up on the property; Booking lists a balcony with a view.",
+   "view_score": 4,
+   "room": "93 sqm Swiss-style A-frame with a bathtub and kitchen. Veg only.",
+   "rating": "7.0/10",
+   "reviews": 4,
+   "url": "https://www.booking.com/hotel/in/hillside-harrier-couples-retreat.html?aid=8132308&checkin=2026-12-31&checkout=2027-01-01&no_rooms=1&group_adults=2&selected_currency=INR&label=mcp_rid-ff31a7da5cb14a41&highlighted_blocks=1215818101_426509697_2_0_0",
+   "photos": [
+    "https://q-xx.bstatic.com/xdata/images/hotel/max500/787249722.jpg?k=2f34ed27fc626d55f81e54bda9ee7498e81c837daeba802ea39a37a5d5365f76&o=&a=8132308",
+    "https://q-xx.bstatic.com/xdata/images/hotel/max500/671253581.jpg?k=beec0c6247465a693fc79a4e81ee1510b8b789c77e4d60118b958563ea660b8d&o=&a=8132308",
+    "https://q-xx.bstatic.com/xdata/images/hotel/max500/671253572.jpg?k=ea232a521acda08770eb82d8fe4067e220e05bfa8d3510f0737f3baf7fee0eb8&o=&a=8132308"
+   ],
+   "lat": 18.676562,
+   "lng": 73.391553,
+   "nye": "No restaurant on site.",
+   "maps_q": "SaffronStays Hillside Harriers Lonavala",
+   "hook": "A Swiss-style A-frame with a bathtub and a private balcony over the Sahyadri hills.",
+   "found": "2026-12-22",
+   "rank": 6
+  },
+  {
+   "id": "bk_relax_adventure_igatpuri",
+   "name": "Relax Adventure Resort – Mountain View room with plunge pool",
+   "platform": "Booking.com",
+   "area": "Igatpuri",
+   "lake": "Valley",
+   "price": 17873,
+   "price_note": "₹17,873 incl. GST, breakfast, 2 left (Booking.com, Dec 21). About 3.5 h from Pune.",
+   "available": true,
+   "view": "Guests praise the valley views; the room has mountain and pool views and a balcony.",
+   "view_score": 4,
+   "room": "35 sqm, balcony, fireplace, private plunge pool. 4-star, rated 9.2.",
+   "rating": "9.2/10",
+   "reviews": 6,
+   "url": "https://www.booking.com/hotel/in/relax-adventure-resort.html?aid=8132308&checkin=2026-12-31&checkout=2027-01-01&no_rooms=1&group_adults=2&selected_currency=INR&label=mcp_rid-818b9960eb897702&highlighted_blocks=449668321_443374787_2_41_0",
+   "photos": [
+    "https://q-xx.bstatic.com/xdata/images/hotel/max500/720209025.jpg?k=4df7434837ede2eb06ad0a74cb228fc35b169c2fd53c6d892266a34a3ba9ab75&o=&a=8132308",
+    "https://q-xx.bstatic.com/xdata/images/hotel/max500/720201479.jpg?k=e8626af6510bfae3c33d691d8fb7a3e067f23e45c58ee4c79a63c5f3137cac59&o=&a=8132308",
+    "https://q-xx.bstatic.com/xdata/images/hotel/max500/720936888.jpg?k=e252ce3f00e8e268024e320ba932aafb222d758374fcbedca8a0a130fd11199e&o=&a=8132308"
+   ],
+   "lat": 19.697722,
+   "lng": 73.471588,
+   "nye": "Lists a nightclub and DJ, so it may be loud.",
+   "maps_q": "Relax Adventure Resort Igatpuri",
+   "hook": "Ring in 2027 by your private plunge pool, with a fireplace and a mountain-view balcony.",
+   "found": "2026-12-22",
+   "rank": 7
   },
   {
    "id": "dt_container_pool",
@@ -115,7 +227,7 @@
    "maps_q": "Tranquil Stays Pawna Lake",
    "found": "2026-12-21",
    "hook": "Roll out of bed onto a deck with all of Pawna Lake in front of you, plus your own pool.",
-   "rank": 4
+   "rank": 8
   },
   {
    "id": "bk_jumbo",
@@ -143,7 +255,7 @@
    "maps_q": "Jumbo Paradise – Suite with Lake View Shindgaon, Pawna Dam road",
    "found": "2026-12-21",
    "hook": "A 55 sqm lake-view suite with a balcony and a terrace: two spots to watch the water.",
-   "rank": 5
+   "rank": 9
   },
   {
    "id": "dt_container_jacuzzi",
@@ -171,7 +283,7 @@
    "maps_q": "Tranquil Stays Pawna Lake",
    "found": "2026-12-21",
    "hook": "A private jacuzzi on your deck, Tung Fort behind you, nothing ahead but the lake.",
-   "rank": 6
+   "rank": 10
   },
   {
    "id": "dt_loft1",
@@ -199,7 +311,7 @@
    "maps_q": "Tranquil Stays Pawna Lake",
    "found": "2026-12-21",
    "hook": "Sleep in a loft above shimmering Pawna, with a private pool waiting on the patio.",
-   "rank": 7
+   "rank": 11
   },
   {
    "id": "ab_cabin5",
@@ -227,7 +339,119 @@
    "maps_q": "Tranquil Stays Pawna Lake",
    "found": "2026-12-21",
    "hook": "Tiny cabin, huge view: your own lawn and sit-out right on the dam's water.",
-   "rank": 8
+   "rank": 12
+  },
+  {
+   "id": "bk_hillview_escape",
+   "name": "Hillview Escape – 1BHK with sunrise balcony",
+   "platform": "Booking.com",
+   "area": "Karjat, Sahyadri foothills",
+   "lake": "Hills",
+   "price": 10030,
+   "price_note": "₹10,030 incl. GST, room only, free cancellation until Dec 28, 1 left (Booking.com, Dec 21).",
+   "available": true,
+   "view": "Balcony with mountain views; guests praise the scenery.",
+   "view_score": 4,
+   "room": "57 sqm 1BHK, 2 baths, kitchenette; pool with a view. Same complex as Mountainview Paradise.",
+   "rating": "",
+   "reviews": null,
+   "url": "https://www.booking.com/hotel/in/hillview-escape-cozy-1bhk-apartment.html?aid=8132308&checkin=2026-12-31&checkout=2027-01-01&no_rooms=1&group_adults=2&selected_currency=INR&label=mcp_rid-1d02206e356ba741&highlighted_blocks=1501193501_447839501_2_0_0",
+   "photos": [
+    "https://q-xx.bstatic.com/xdata/images/hotel/max500/755321954.jpg?k=c54049ecac454c9e770c757f85045f11816fab6bd6c4d3ba5c72b84c7a678fa0&o=&a=8132308",
+    "https://q-xx.bstatic.com/xdata/images/hotel/max500/778176236.jpg?k=4ac22d596e4ced3332f7f8c29a748fb3fe6bb43618950b23f54fd0caf8314b4c&o=&a=8132308",
+    "https://q-xx.bstatic.com/xdata/images/hotel/max500/829230787.jpg?k=b1c82f30c140c70211f2132cc6f48c9858d3de11c4c37e703e26c93b7909f2dc&o=&a=8132308"
+   ],
+   "lat": 18.988818,
+   "lng": 73.483077,
+   "nye": "No restaurant listed.",
+   "maps_q": "Holiday Maiyaan Karjat",
+   "hook": "Coffee with a mountain sunrise from your own balcony, in a roomy 57 sqm apartment.",
+   "found": "2026-12-22",
+   "rank": 13
+  },
+  {
+   "id": "bk_koyna_river_view",
+   "name": "Koyna River View Resort – Deluxe water-view room",
+   "platform": "Booking.com",
+   "area": "Tapola, beyond Mahabaleshwar",
+   "lake": "River",
+   "price": 10620,
+   "price_note": "₹10,620 incl. GST, breakfast, free cancellation until Dec 29, 1 left (Booking.com, Dec 21). About 3.5 h from Pune.",
+   "available": true,
+   "view": "Guests praise the river view; balcony room over the Koyna backwaters.",
+   "view_score": 4,
+   "room": "Balcony room, infinity pool. One guest mentioned power cuts.",
+   "rating": "9.1/10",
+   "reviews": 14,
+   "url": "https://www.booking.com/hotel/in/koynamai-tapola.html?aid=8132308&checkin=2026-12-31&checkout=2027-01-01&no_rooms=1&group_adults=2&selected_currency=INR&label=mcp_rid-bc7ca4f46fd5cee2&highlighted_blocks=1726900501_444429707_2_1_0_1841559",
+   "photos": [
+    "https://q-xx.bstatic.com/xdata/images/hotel/max500/918569133.jpg?k=5616218be2ea9beda3eb9e7c3038f96c1322b27c9e5355b01beed4efd4b049f3&o=&a=8132308",
+    "https://q-xx.bstatic.com/xdata/images/hotel/max500/928533376.jpg?k=100148f9a816364b23faa6db07ea95c14ae501eb9f8491a0812fe788b6230f95&o=&a=8132308",
+    "https://q-xx.bstatic.com/xdata/images/hotel/max500/918569280.jpg?k=787e443c38591f4409bdff7d5db3a3d1a85a0bc08353cf576b5d3dc99eb91efb&o=&a=8132308"
+   ],
+   "lat": 17.764214,
+   "lng": 73.742588,
+   "nye": "Restaurant on site.",
+   "maps_q": "Koyna River View Resort Tapola",
+   "hook": "Fall asleep above the Koyna backwaters, in a balcony room guests score 9.1.",
+   "found": "2026-12-22",
+   "rank": 14
+  },
+  {
+   "id": "bk_weekend_villa_malshej",
+   "name": "Weekend Villa at Nature's Lap – whole villa",
+   "platform": "Booking.com",
+   "area": "Malshej Ghat",
+   "lake": "Hills",
+   "price": 11210,
+   "price_note": "₹11,210 incl. GST, room only, free cancellation until Dec 25, 1 left (Booking.com, Dec 21).",
+   "available": true,
+   "view": "Guests liked the mountain view from the upstairs bedroom; mountains on two sides.",
+   "view_score": 4,
+   "room": "Whole 186 sqm villa with a private indoor pool; a guest noted peeling paint.",
+   "rating": "8.4/10",
+   "reviews": 8,
+   "url": "https://www.booking.com/hotel/in/weekend-villa-at-natures-lap-malshej-ghat.html?aid=8132308&checkin=2026-12-31&checkout=2027-01-01&no_rooms=1&group_adults=2&selected_currency=INR&label=mcp_rid-92419690c4e39fce&highlighted_blocks=783043801_403873323_12_42_0",
+   "photos": [
+    "https://q-xx.bstatic.com/xdata/images/hotel/max500/592916796.jpg?k=05e3e7e2254c2e5b72c346694aca0632d3e322e55dcd9fa98814596b35423fe1&o=&a=8132308",
+    "https://q-xx.bstatic.com/xdata/images/hotel/max500/818561964.jpg?k=bed82d9812107c5815719042c643a5f7ffafd45bde5e60da622a1e1d5b05d52f&o=&a=8132308",
+    "https://q-xx.bstatic.com/xdata/images/hotel/max500/701476687.jpg?k=7d2464c01a3675421da79effa7d0b33cd9dbae4605b17311e346465f266c8abc&o=&a=8132308"
+   ],
+   "lat": 19.257061,
+   "lng": 73.659496,
+   "nye": "No restaurant; food can be arranged.",
+   "maps_q": "Weekend Villa at Nature's Lap Malshej Ghat",
+   "hook": "A whole villa to yourselves, with a private indoor pool and a mountain-view bedroom upstairs.",
+   "found": "2026-12-22",
+   "rank": 15
+  },
+  {
+   "id": "bk_tribe_panchgani",
+   "name": "The Tribe Panchgani – Mountain View room",
+   "platform": "Booking.com",
+   "area": "Panchgani",
+   "lake": "Hills",
+   "price": 19224,
+   "price_note": "₹19,224 incl. GST and service, breakfast, non-refundable, 2 left (Booking.com, Dec 21).",
+   "available": true,
+   "view": "Guests call the view mesmerising, with green mountains and a beautiful sunset.",
+   "view_score": 4,
+   "room": "39 sqm room at a glamping-style farm stay; guests mention mosquitoes and dim lights.",
+   "rating": "",
+   "reviews": null,
+   "url": "https://www.booking.com/hotel/in/the-tribe-panchgani-panchgani.html?aid=8132308&checkin=2026-12-31&checkout=2027-01-01&no_rooms=1&group_adults=2&selected_currency=INR&label=mcp_rid-d85f63f9bb25bf4c&highlighted_blocks=1382790701_441390150_0_41_0",
+   "photos": [
+    "https://q-xx.bstatic.com/xdata/images/hotel/max500/663190585.jpg?k=8beabf38e490e8977fd01fb622fa2efeae6bf85b4e7b474f3adeff8758060fa3&o=&a=8132308",
+    "https://q-xx.bstatic.com/xdata/images/hotel/max500/871846320.jpg?k=46d797674931fb7d695722894578bb98a286be473630d806e97871bf810657eb&o=&a=8132308",
+    "https://q-xx.bstatic.com/xdata/images/hotel/max500/871845888.jpg?k=70f060bc6883e92a133c859062a875e6b29ac1e0c68ff8d36fa1f7108c2760f5&o=&a=8132308"
+   ],
+   "lat": 17.935462,
+   "lng": 73.741859,
+   "nye": "Live music and karaoke listed, so it may be lively.",
+   "maps_q": "The Tribe Agro Tourism Panchgani",
+   "hook": "A glamping hideaway with a mesmerising mountain view and sunsets guests still talk about.",
+   "found": "2026-12-22",
+   "rank": 16
   },
   {
    "id": "ab_bhatghar",
@@ -255,7 +479,63 @@
    "maps_q": "Velvand Bhor Bhatghar lake",
    "found": "2026-12-21",
    "hook": "Glass doors slide open from your bed onto a lakeside deck, with 8 quiet acres around you.",
-   "rank": 9
+   "rank": 17
+  },
+  {
+   "id": "bk_stone_shelter",
+   "name": "Stone Shelter – King Room with Mountain View",
+   "platform": "Booking.com",
+   "area": "Mahabaleshwar–Panchgani road",
+   "lake": "Hills",
+   "price": 7665,
+   "price_note": "₹7,665 incl. GST, room only, non-refundable, 2 left (Booking.com, Dec 21).",
+   "available": true,
+   "view": "A guest calls the balcony view stunning, with birds in the morning and stars at night.",
+   "view_score": 4,
+   "room": "Small room (14 sqm), clean interiors, plunge pool on site. Rated 8.9 from 102.",
+   "rating": "8.9/10",
+   "reviews": 102,
+   "url": "https://www.booking.com/hotel/in/stone-shelter.html?aid=8132308&checkin=2026-12-31&checkout=2027-01-01&no_rooms=1&group_adults=2&selected_currency=INR&label=mcp_rid-475f3b5ed335f5c3&highlighted_blocks=684783504_278760506_0_42_0",
+   "photos": [
+    "https://q-xx.bstatic.com/xdata/images/hotel/max500/274042564.jpg?k=17211ffebd4287395832379b8dac5cbc0385bb6d5f5824fdbd5169ffc8d9f7d6&o=&a=8132308",
+    "https://q-xx.bstatic.com/xdata/images/hotel/max500/351384187.jpg?k=c3952cc9d62523b1c9304ec7639dd84f78528c27e4090433841ee32de6a5831d&o=&a=8132308",
+    "https://q-xx.bstatic.com/xdata/images/hotel/max500/662808463.jpg?k=6bd7bd835d41030b2167e57ff4c21a73db23fdf280e2d841ee3a517a41587bea&o=&a=8132308"
+   ],
+   "lat": 17.918605,
+   "lng": 73.760802,
+   "nye": "Restaurant and in-room dining.",
+   "maps_q": "Stone Shelter Mahabaleshwar",
+   "hook": "Moon, stars and morning birdsong from a balcony guests call stunning.",
+   "found": "2026-12-22",
+   "rank": 18
+  },
+  {
+   "id": "bk_wonder_mist",
+   "name": "Wonder Mist Resort – Double Room with Balcony",
+   "platform": "Booking.com",
+   "area": "Mahabaleshwar–Panchgani road",
+   "lake": "Hills",
+   "price": 7844,
+   "price_note": "₹7,844 incl. GST, room only, free cancellation until Dec 29, 3 left (Booking.com, Dec 21).",
+   "available": true,
+   "view": "A guest says the view from the balcony was excellent; mountain-view room.",
+   "view_score": 4,
+   "room": "Balcony room, pool with a view. New, few reviews.",
+   "rating": "",
+   "reviews": null,
+   "url": "https://www.booking.com/hotel/in/wonder-mist-resort.html?aid=8132308&checkin=2026-12-31&checkout=2027-01-01&no_rooms=1&group_adults=2&selected_currency=INR&label=mcp_rid-1127c4f274ae37b6&highlighted_blocks=1357831501_434605259_2_2_0",
+   "photos": [
+    "https://q-xx.bstatic.com/xdata/images/hotel/max500/646069729.jpg?k=39270f315aeb2a9431c3ead79630972bab7ac803b009d14ea5afb71a0690429e&o=&a=8132308",
+    "https://q-xx.bstatic.com/xdata/images/hotel/max500/646069769.jpg?k=70b6726fb2adacd31eee13255e13dfe2b1870a07567da32289a4035a292f7a7d&o=&a=8132308",
+    "https://q-xx.bstatic.com/xdata/images/hotel/max500/646069772.jpg?k=66915ae801a0dc0838a0322f406cafa50260948f6397638d5042e202e5cb3a24&o=&a=8132308"
+   ],
+   "lat": 17.914831,
+   "lng": 73.763085,
+   "nye": "Restaurant may serve breakfast only.",
+   "maps_q": "Wonder Mist Resort Mahabaleshwar",
+   "hook": "Wake up to misty mountains from your own balcony.",
+   "found": "2026-12-22",
+   "rank": 19
   },
   {
    "id": "dt_malharmachi",
@@ -279,7 +559,7 @@
    "maps_q": "Malhar Machi Mulshi",
    "found": "2026-12-21",
    "hook": "A private balcony over Mulshi's backwaters, and every meal taken care of.",
-   "rank": 10
+   "rank": 20
   },
   {
    "id": "dt_lakeframe",
@@ -307,7 +587,7 @@
    "maps_q": "Lakeframe Cottages Pawna",
    "found": "2026-12-21",
    "hook": "A cosy A-frame with a big window onto the water, with dinner and breakfast included.",
-   "rank": 11
+   "rank": 21
   },
   {
    "id": "bk_sovas",
@@ -335,7 +615,7 @@
    "maps_q": "Sovas Nature Hideout – King Room with Balcony Kolvan, Pavna's Kolvan arm",
    "found": "2026-12-21",
    "hook": "An infinity pool looking over the hills, and a balcony that's all yours.",
-   "rank": 12
+   "rank": 22
   },
   {
    "id": "bk_shaw",
@@ -363,7 +643,7 @@
    "maps_q": "The Waterfront Shaw Lavasa – 1BR Lake View Dasve, Lavasa",
    "found": "2026-12-21",
    "hook": "Lavasa's lakeside promenade at your door, rated 9.5, at the lowest price on this list.",
-   "rank": 13
+   "rank": 23
   },
   {
    "id": "ab_twist",
@@ -390,7 +670,7 @@
    "maps_q": "Koshimghar Panshet",
    "found": "2026-12-21",
    "hook": "A cabin on a cliff above Panshet's backwaters, with wide water and hills from your deck.",
-   "rank": 14
+   "rank": 24
   },
   {
    "id": "ab_barrel",
@@ -414,7 +694,7 @@
    "maps_q": "Jumbo Paradise Pawna Lake",
    "found": "2026-12-21",
    "hook": "A barrel-shaped suite with a private pool on Pavna's banks.",
-   "rank": 15
+   "rank": 25
   },
   {
    "id": "dt_basho",
@@ -441,7 +721,7 @@
    "maps_q": "Basho Resort Mulshi",
    "found": "2026-12-21",
    "hook": "Reviewers say every single cottage here looks out at Mulshi lake.",
-   "rank": 16
+   "rank": 26
   },
   {
    "id": "ab_shisha",
@@ -468,7 +748,91 @@
    "maps_q": "Gonawadi Mulshi",
    "found": "2026-12-21",
    "hook": "A balcony over Mulshi Dam's water at the lowest Mulshi price.",
-   "rank": 17
+   "rank": 27
+  },
+  {
+   "id": "bk_mount_view_heritage",
+   "name": "Hotel Mount View Heritage – Deluxe Double",
+   "platform": "Booking.com",
+   "area": "Panchgani",
+   "lake": "Hills",
+   "price": 15340,
+   "price_note": "₹15,340 incl. GST, room only, free cancellation until Dec 27, 1 left (Booking.com, Dec 21).",
+   "available": true,
+   "view": "Guests call the views breathtaking; balcony with mountain and garden views.",
+   "view_score": 3,
+   "room": "15 sqm, wooden floors; some say hard beds and dated bathrooms.",
+   "rating": "8.8/10",
+   "reviews": 76,
+   "url": "https://www.booking.com/hotel/in/mount-view.html?aid=8132308&checkin=2026-12-31&checkout=2027-01-01&no_rooms=1&group_adults=2&selected_currency=INR&label=mcp_rid-5d04a6e1cc534630&highlighted_blocks=40284302_244640747_2_42_0_786341",
+   "photos": [
+    "https://q-xx.bstatic.com/xdata/images/hotel/max500/71665628.jpg?k=9885b0491de1b1dbd76f4f8b12fcae1b9b0b0593d67d21f75303776ae3a81dd1&o=&a=8132308",
+    "https://q-xx.bstatic.com/xdata/images/hotel/max500/373252998.jpg?k=dfb7314c2fe6c3984e9db4e77d0b77996eb75aa560b51fe9cb5dd8598b63ca1c&o=&a=8132308",
+    "https://q-xx.bstatic.com/xdata/images/hotel/max500/373257150.jpg?k=d7f038dab8f57daf9f604ada9d1741fe502d8d94deb9bc53844e6266b12f8e03&o=&a=8132308"
+   ],
+   "lat": 17.928956,
+   "lng": 73.802625,
+   "nye": "Parsi restaurant and room service.",
+   "maps_q": "Hotel Mount View Heritage Panchgani",
+   "hook": "An old-world Parsi heritage stay with views guests call breathtaking.",
+   "found": "2026-12-22",
+   "rank": 28
+  },
+  {
+   "id": "bk_amoravida_khandala",
+   "name": "Amoravida Khandala – Mountain View Queen",
+   "platform": "Booking.com",
+   "area": "Khandala",
+   "lake": "Forest",
+   "price": 18808,
+   "price_note": "₹18,808 incl. GST, dinner and breakfast, 2 left (Booking.com, Dec 21).",
+   "available": true,
+   "view": "Guests praise the view from forest-view rooms; this room has a mountain view and balcony.",
+   "view_score": 3,
+   "room": "22 sqm, adults-only, rooftop pool.",
+   "rating": "8.2/10",
+   "reviews": 63,
+   "url": "https://www.booking.com/hotel/in/amoravida-by-7-apple-resort-khandala.html?aid=8132308&checkin=2026-12-31&checkout=2027-01-01&no_rooms=1&group_adults=2&selected_currency=INR&label=mcp_rid-fa2ef76002747c04&highlighted_blocks=1511729805_448950412_2_17_0_2120838",
+   "photos": [
+    "https://q-xx.bstatic.com/xdata/images/hotel/max500/888885535.jpg?k=98960b2818ec7cbc9c69f890b9786021d925064196bc0445edde786629ee03a6&o=&a=8132308",
+    "https://q-xx.bstatic.com/xdata/images/hotel/max500/888882277.jpg?k=b599f1218b485eab3d85bde2440df584f2277ee361e378ba152b47b5de90f7da&o=&a=8132308",
+    "https://q-xx.bstatic.com/xdata/images/hotel/max500/888884933.jpg?k=6c955b9f86a8cf735a8aa32770a79dc4a09e2a9f62ac8747d680d1e21db497ba&o=&a=8132308"
+   ],
+   "lat": 18.782387,
+   "lng": 73.383009,
+   "nye": "Restaurant on site.",
+   "maps_q": "Amoravida by 7 Apple Resorts Khandala",
+   "hook": "Adults-only hideaway with a rooftop pool, a mountain-view balcony and dinner included.",
+   "found": "2026-12-22",
+   "rank": 29
+  },
+  {
+   "id": "bk_nirvana_bhimashankar",
+   "name": "Nirvana Bhimashankar Jungle Resort – Mountain View King",
+   "platform": "Booking.com",
+   "area": "Bhimashankar ghat",
+   "lake": "Forest",
+   "price": 7166,
+   "price_note": "₹7,166 incl. GST, breakfast, free cancellation until Dec 28, 1 left (Booking.com, Dec 21).",
+   "available": true,
+   "view": "Surrounded by forest and wildlife; mountain-view room with a balcony.",
+   "view_score": 3,
+   "room": "45 sqm with a fireplace; spacious but basic.",
+   "rating": "8.0/10",
+   "reviews": 66,
+   "url": "https://www.booking.com/hotel/in/nirvana-bhimashankar-jungle-resort.html?aid=8132308&checkin=2026-12-31&checkout=2027-01-01&no_rooms=1&group_adults=2&selected_currency=INR&label=mcp_rid-e0f81ac1d964dd16&highlighted_blocks=1533011001_447304644_2_1_0",
+   "photos": [
+    "https://q-xx.bstatic.com/xdata/images/hotel/max500/784365618.jpg?k=d4b12e05d2a648ae199a7bc39e32c98cbc251e59f7d2215326eed93715c458b9&o=&a=8132308",
+    "https://q-xx.bstatic.com/xdata/images/hotel/max500/835109024.jpg?k=64944a6faec8150efbfa45410a747e84e068b9992d872a9c6863dad5b25a782f&o=&a=8132308",
+    "https://q-xx.bstatic.com/xdata/images/hotel/max500/793517934.jpg?k=1bfb67f9436de655eed832ae81f5596230c2b5ad82265a6fac8b122f6b14fe8f&o=&a=8132308"
+   ],
+   "lat": 19.067575,
+   "lng": 73.628931,
+   "nye": "Restaurant on site.",
+   "maps_q": "Nirvana Bhimashankar Jungle Resort",
+   "hook": "A jungle-edge king room with a fireplace and a mountain-view balcony, breakfast in.",
+   "found": "2026-12-22",
+   "rank": 30
   }
  ],
  "sold_out_dec31": [
