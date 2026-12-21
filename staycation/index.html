@@ -106,7 +106,7 @@ function card(s,n){
  <button class="star lg${stars.has(s.id)?" on":""}" onclick="toggle('${s.id}')" aria-label="Star ${esc(s.name)}">${stars.has(s.id)?"★":"☆"}</button>
  ${s.photos.length>1?`<span class="cnt lg">1 / ${s.photos.length} ›</span>`:""}</div>
  <div class="bd"><p class="hook">${esc(s.hook||s.name)}</p>
- <p class="name"><b>${esc(s.name)}</b> · ${esc(s.platform)}${s.rating?" · ★ "+esc(s.rating)+(s.reviews?" ("+s.reviews+")":""):""}</p>
+ <p class="name"><b>${esc(s.name)}</b> · ${esc(s.platform)}${s.rating?' · <span style="white-space:nowrap">★ '+esc(s.rating)+(s.reviews?" ("+s.reviews+")":"")+"</span>":""}</p>
  <div class="row"><span class="price">${s.price?inr(s.price):"Price to check"}</span>${badge}<span class="badge b-type">${esc(type)}</span></div>
  <div class="meter"><span class="track"><span class="fill" style="width:${s.view_score*20}%"></span></span>View ${s.view_score}/5</div>
  <details class="more"><summary>Why the view · room · fine print</summary><p>${esc(s.view)}</p><p>${esc(s.room)}</p><p>${esc(s.price_note)}${s.nye?" "+esc(s.nye):""}</p></details>
