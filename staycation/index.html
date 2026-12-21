@@ -1,5 +1,5 @@
 <!doctype html><html lang="en"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1,viewport-fit=cover">
-<title>New Year view stays near Pune</title>
+<link rel="icon" href="data:image/svg+xml,%3Csvg xmlns=%22http://www.w3.org/2000/svg%22 viewBox=%220 0 100 100%22%3E%3Ctext y=%22.9em%22 font-size=%2290%22%3E%F0%9F%8C%8A%3C/text%3E%3C/svg%3E"><title>New Year view stays near Pune</title>
 <link rel="alternate" type="application/atom+xml" title="New stays" href="feed.xml">
 <meta name="description" content="Stays near Pune with a great view from the room, open on 31 Dec 2026, ranked by view. Data: stays.json">
 <link rel="preconnect" href="https://fonts.googleapis.com"><link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
@@ -46,7 +46,7 @@ h1 em{font-style:normal;font-weight:600}
 .star.on{color:#ffcf4a}
 .bd{padding:16px 8px 6px;display:flex;flex-direction:column;gap:10px;flex:1}
 .hook{font-size:17px;line-height:1.4;font-weight:400;color:var(--ink)}
-.name{font-size:13.5px;color:var(--mut)}
+.name{font-size:13.5px;color:var(--mut);text-wrap:pretty}.hook{text-wrap:pretty}
 .name b{color:var(--ink)}
 .row{display:flex;flex-wrap:wrap;align-items:center;gap:8px}
 .price{font-size:22px;font-weight:600;letter-spacing:-.2px}
@@ -73,8 +73,8 @@ textarea{display:none;width:100%;height:160px;margin-bottom:24px;border:0;border
 footer{text-align:center;font-size:12px;color:var(--soft);padding:12px 0 36px}
 </style></head><body>
 <header class="wrap"><h1>Ring in 2027 with <em>a view</em></h1>
-<p class="sub">Thu 31 Dec → Fri 1 Jan · 2 guests · under ₹20k, best at ₹15–17k</p>
-<div class="pills"><span class="pill">Open on the 31st</span><span class="pill">Ranked by the view from the room</span><span class="pill">Prices incl. taxes</span><span class="pill" id="upd"></span></div></header>
+<p class="sub">Thu 31 Dec → Fri 1 Jan · 2 guests · under ₹20k incl. taxes, best at ₹15–17k</p>
+<div class="pills"><span class="pill">Open on the 31st</span><span class="pill">Ranked by the view from the room</span><span class="pill" id="upd"></span></div></header>
 <div class="bar"><div class="chips" id="chips"></div></div>
 <main class="wrap"><div class="grid" id="list"></div><div id="tbc"></div>
 <div class="tools"><button class="btn" id="copy" style="border:0;cursor:pointer;font-family:inherit">Copy starred list</button></div><textarea id="ta" readonly></textarea></main>
@@ -84,7 +84,7 @@ const D={"updated": "2026-12-22", "dates": "Thu 31 Dec 2026 to Fri 1 Jan 2027, 2
 let stars=new Set();try{JSON.parse(localStorage.getItem(KEY)||"[]").forEach(i=>stars.add(i))}catch(e){}
 let cfg={};fetch("config.json").then(r=>r.ok?r.json():{}).then(c=>{cfg=c||{};if(cfg.sheet_url)fetch(cfg.sheet_url).then(r=>r.json()).then(j=>{(j.ids||[]).filter(i=>i.startsWith("st_")).forEach(i=>stars.add(i.slice(3)));render()}).catch(()=>{})}).catch(()=>{});
 const LAKES=["Pavna","Mulshi","Bhatghar","Panshet","Lavasa"];
-const F={kind:"All",cheap:false,star:false};
+const F={kind:"All",cheap:false,fresh:false,star:false};
 const inr=n=>"₹"+n.toLocaleString("en-IN");
 const esc=t=>String(t==null?"":t).replace(/[&<>"]/g,m=>({"&":"&amp;","<":"&lt;",">":"&gt;",'"':"&quot;"}[m]));
 const maps=s=>"https://www.google.com/maps/search/?api=1&query="+encodeURIComponent(s.lat?s.lat+","+s.lng:s.maps_q);
@@ -95,8 +95,8 @@ function toggle(id){const s=D.stays.find(x=>x.id==id);stars.has(id)?stars.delete
  if(cfg.sheet_url)fetch(cfg.sheet_url,{method:"POST",mode:"no-cors",body:JSON.stringify({id:"st_"+id,starred:stars.has(id),home:s.name,rent:s.price,url:s.url})});render()}
 function chips(){const c=document.getElementById("chips");c.innerHTML="";
  [["kind","All","All"],["kind","Lake","Lake views"],["kind","Hills","Hills & valleys"]].forEach(([k,v,t])=>{const b=document.createElement("button");b.className="chip"+(F.kind==v?" on":"");b.textContent=t;b.onclick=()=>{F.kind=v;render()};c.appendChild(b)});
- [["cheap","Up to ₹17k"],["star","★ Starred · "+stars.size]].forEach(([k,t])=>{const b=document.createElement("button");b.className="chip"+(F[k]?" on":"");b.textContent=t;b.onclick=()=>{F[k]=!F[k];render()};c.appendChild(b)})}
-function pass(s){const k=kind(s);return (F.kind=="All"||(F.kind=="Lake"?k=="Lake":k!="Lake"))&&(!F.cheap||(s.price&&s.price<=17000))&&(!F.star||stars.has(s.id))}
+ [["fresh","New · "+D.stays.filter(isNew).length],["cheap","Up to ₹17k"],["star","★ Starred · "+stars.size]].forEach(([k,t])=>{const b=document.createElement("button");b.className="chip"+(F[k]?" on":"");b.textContent=t;b.onclick=()=>{F[k]=!F[k];render()};c.appendChild(b)})}
+function pass(s){const k=kind(s);return (F.kind=="All"||(F.kind=="Lake"?k=="Lake":k!="Lake"))&&(!F.cheap||(s.price&&s.price<=17000))&&(!F.star||stars.has(s.id))&&(!F.fresh||isNew(s))}
 function card(s,n){
  const ph=s.photos.length?s.photos.map((p,i)=>`<img loading="${n<3&&i==0?"eager":"lazy"}" src="${esc(p)}" alt="${esc(s.name)}, photo ${i+1}" onerror="this.remove()">`).join(""):'<span class="none">Photos on the listing page</span>';
  const k=kind(s),type=k=="Lake"?s.lake+" lake":k+" view";
@@ -112,7 +112,7 @@ function card(s,n){
  <details class="more"><summary>Why the view · room · fine print</summary><p>${esc(s.view)}</p><p>${esc(s.room)}</p><p>${esc(s.price_note)}${s.nye?" "+esc(s.nye):""}</p></details>
  <div class="btns"><a class="btn pri" href="${esc(s.url)}" target="_blank" rel="noopener">Open listing</a><a class="btn" href="${maps(s)}" target="_blank" rel="noopener">Google Maps</a></div></div></article>`}
 function render(){chips();
- const S=D.stays.filter(pass).sort((a,b)=>(isNew(b)-isNew(a))||(ORDER.indexOf(a.id)-ORDER.indexOf(b.id)));
+ const S=D.stays.filter(pass).sort((a,b)=>ORDER.indexOf(a.id)-ORDER.indexOf(b.id));
  const open=S.filter(s=>s.available===true),tbc=S.filter(s=>s.available!==true);let n=0;
  document.getElementById("list").innerHTML=open.length?open.map(s=>card(s,++n)).join(""):'<div class="empty">Nothing matches these filters yet.</div>';
  document.getElementById("tbc").innerHTML=tbc.length?`<div class="sec"><h2>Price and availability to confirm</h2><p>Great views, but their sites show no New Year rate yet. Check before counting on these.</p></div><div class="grid">${tbc.map(s=>card(s,++n)).join("")}</div>`:"";
