@@ -5,3 +5,7 @@
 - [Search rules, starred homes and all listings as a table](README.md)
 - [Full data as JSON](listings.json)
 - [Visual page](index.html)
+
+## New Year staycation
+
+- [Lake-view stays for 31 Dec, ranked by view](staycation/llms.txt)

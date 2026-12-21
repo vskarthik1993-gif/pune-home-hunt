@@ -1,0 +1,6 @@
+# New Year lake-view stays near Pune (31 Dec 2026 to 1 Jan 2027, 2 guests)
+
+> Ranked shortlist of stays with a great lake view from the room (Pavna, Mulshi and other lakes near Pune), budget under ₹20,000 for the night. Each stay has id, rank, price (INR incl. taxes where known), availability for 31 Dec, view evidence, booking link and the date it was found.
+
+- [Full data as JSON](stays.json)
+- [Visual page](index.html)
