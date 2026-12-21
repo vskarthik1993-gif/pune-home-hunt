@@ -1,12 +1,12 @@
 // New Year stay list: saves stars and emails new finds automatically.
 // One-time setup (about 2 minutes):
-// 1. script.google.com > New project > paste this file.
-// 2. Put Samantha's email (and yours) in TO below. Save.
-// 3. Run setup() once and allow the permissions it asks for.
-// 4. Deploy > New deployment > Web app, Execute as: Me, Who has access: Anyone > Deploy.
-//    Send the /exec link to Claude so the page saves stars for both of you.
+// 1. script.google.com > New project > paste this whole file > Save.
+// 2. Run setup() once and allow the permissions it asks for. The first email goes out then.
+// 3. Deploy > New deployment > Web app, Execute as: Me, Who has access: Anyone > Deploy.
+//    Send the /exec link to Claude so stars save for both of you.
 // After that it checks the list every 3 hours and emails only stays it has never sent before.
-var TO = 'SAMANTHA_EMAIL, YOUR_EMAIL';
+var TO = 'samedge0995@gmail.com';
+var CC = 'vskarthik1993@gmail.com';
 var LIST = 'https://vskarthik1993-gif.github.io/pune-home-hunt/staycation/';
 
 function book_() {
@@ -25,22 +25,38 @@ function setup() {
   ScriptApp.newTrigger('checkNew').timeBased().everyHours(3).create();
   checkNew();
 }
+function esc_(t) { return String(t == null ? '' : t).replace(/[&<>"]/g, function (m) { return { '&': '&amp;', '<': '&lt;', '>': '&gt;', '"': '&quot;' }[m]; }); }
+function rs_(n) { return n ? '₹' + Number(n).toLocaleString('en-IN') : 'Price on request'; }
+function card_(s) {
+  var img = s.photos && s.photos.length ? '<a href="' + LIST + '#' + s.id + '"><img src="' + esc_(s.photos[0]) + '" width="560" style="width:100%;max-width:560px;border-radius:14px;display:block" alt=""></a>' : '';
+  return '<div style="margin:0 0 28px">' + img +
+    '<p style="font-size:18px;font-weight:700;line-height:1.35;margin:12px 0 6px;color:#123b4a">' + esc_(s.hook || s.name) + '</p>' +
+    '<p style="font-size:15px;margin:0 0 12px;color:#333"><b>' + rs_(s.price) + '</b> for New Year\'s Eve' +
+    (s.available === true ? ' &middot; <span style="color:#2e7d4f;font-weight:600">still open for the 31st</span>' : '') +
+    ' &middot; ' + esc_(s.lake) + ' lake</p>' +
+    '<a href="' + LIST + '#' + s.id + '" style="display:inline-block;background:#1f6f8b;color:#fff;text-decoration:none;padding:11px 20px;border-radius:10px;font-weight:600">See the view</a></div>';
+}
 function checkNew() {
-  if (TO.indexOf('@') < 0) return;
   var d = JSON.parse(UrlFetchApp.fetch(LIST + 'stays.json?t=' + Date.now()).getContentText());
   var sent = tab_('sent', ['id', 'name', 'sent_at']);
   var done = sent.getRange(1, 1, Math.max(sent.getLastRow(), 1), 1).getValues().map(function (r) { return String(r[0]); });
   var fresh = d.stays.filter(function (s) { return done.indexOf(s.id) < 0; });
   if (!fresh.length) return;
   var first = done.length <= 1;
-  var lines = fresh.slice(0, 12).map(function (s, i) {
-    return (i + 1) + '. ' + s.name + ' (' + s.area + ') - ' + (s.price ? 'Rs ' + s.price.toLocaleString('en-IN') : 'price to check') +
-      (s.available === true ? ', open for 31 Dec' : '') + '\n   ' + s.url;
-  });
-  var subject = first ? 'Our New Year lake-view stays, ranked by view' : fresh.length + ' new lake-view stay' + (fresh.length > 1 ? 's' : '') + ' for New Year';
-  var body = (first ? 'Here is the list, best view first:\n\n' : 'Found ' + fresh.length + ' more since the last email:\n\n') +
-    lines.join('\n\n') + '\n\nFull list with photos and stars: ' + LIST;
-  MailApp.sendEmail(TO, subject, body);
+  var show = fresh.slice(0, first ? 5 : 6);
+  var lead = show[0];
+  var subject = first
+    ? '🌊 Our New Year view: ' + d.stays.length + ' lake stays, picked by the view'
+    : '🌊 ' + (lead.hook || lead.name).split(/[:,.]/)[0] + (fresh.length > 1 ? ' (+' + (fresh.length - 1) + ' more)' : '');
+  var intro = first
+    ? 'I hunted for New Year\'s Eve stays where the lake is right outside the window. Here are the best views:'
+    : 'Just found ' + (fresh.length === 1 ? 'a new one' : fresh.length + ' new ones') + ' for the 31st:';
+  var html = '<div style="font-family:-apple-system,Segoe UI,Roboto,sans-serif;max-width:560px;margin:auto;color:#1d2428">' +
+    '<p style="font-size:16px;margin:0 0 18px">' + intro + '</p>' + show.map(card_).join('') +
+    (fresh.length > show.length ? '<p style="font-size:15px">+ ' + (fresh.length - show.length) + ' more on the list.</p>' : '') +
+    '<p style="font-size:15px;margin:8px 0 0"><a href="' + LIST + '" style="color:#1f6f8b;font-weight:600">Open the full list</a> and star your favourites.</p></div>';
+  var text = intro + '\n\n' + show.map(function (s) { return (s.hook || s.name) + '\n' + rs_(s.price) + '\n' + LIST + '#' + s.id; }).join('\n\n') + '\n\nFull list: ' + LIST;
+  MailApp.sendEmail({ to: TO, cc: CC, subject: subject, body: text, htmlBody: html });
   var now = new Date();
   fresh.forEach(function (s) { sent.appendRow([s.id, s.name, now]); });
 }
