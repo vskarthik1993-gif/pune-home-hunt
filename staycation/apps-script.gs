@@ -7,6 +7,8 @@
 // After that it checks the list every 3 hours and emails only stays it has never sent before.
 var TO = 'samedge0995@gmail.com';
 var CC = 'vskarthik1993@gmail.com';
+// Already emailed by hand on 21 Dec 2026 ("Wake up to THIS on Jan 1st?"), so never sent again.
+var ALREADY_SENT = ['ab_kutir', 'ab_amber', 'bk_greengate', 'ab_cabin5', 'dt_container_pool'];
 var LIST = 'https://vskarthik1993-gif.github.io/pune-home-hunt/staycation/';
 
 function book_() {
@@ -44,8 +46,9 @@ function card_(s) {
 function checkNew() {
   var d = JSON.parse(UrlFetchApp.fetch(LIST + 'stays.json?t=' + Date.now()).getContentText());
   var sent = tab_('sent', ['id', 'name', 'sent_at']);
+  if (sent.getLastRow() <= 1) ALREADY_SENT.forEach(function (id) { sent.appendRow([id, 'sent by hand', new Date('2026-12-21T19:21:37Z')]); });
   var done = sent.getRange(1, 1, Math.max(sent.getLastRow(), 1), 1).getValues().map(function (r) { return String(r[0]); });
-  var fresh = d.stays.filter(function (s) { return done.indexOf(s.id) < 0; });
+  var fresh = d.stays.filter(function (s) { return s.available === true && done.indexOf(s.id) < 0; });
   if (!fresh.length) return;
   var first = done.length <= 1;
   var show = fresh.slice(0, first ? 5 : 6);
