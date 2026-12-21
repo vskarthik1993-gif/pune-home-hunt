@@ -62,8 +62,8 @@ function render(){chips();const L=document.getElementById("list");
  S=S.filter(s=>(F.lake=="All"||(F.lake=="Other lakes"?!["Pavna","Mulshi"].includes(s.lake):s.lake==F.lake))&&(!F.cheap||(s.price&&s.price<=17000))&&(!F.star||stars.has(s.id)));
  if(!S.length){L.innerHTML='<div class="empty">Nothing matches these filters.</div>';return}
  const open=S.filter(s=>s.available===true),tbc=S.filter(s=>s.available!==true);
- L.innerHTML=open.map(card).join("")+(tbc.length?'<h2 class="grp">Price and availability to confirm</h2><p class="grpn">Great views, but their sites show no New Year rate yet. Ask before counting on these.</p>'+tbc.map(card).join(""):"")}
-function card(s){{const r=ORDER.indexOf(s.id)+1;const ph=s.photos.length?s.photos.map((p,i)=>`<img loading="lazy" src="${esc(p)}" alt="${esc(s.name)} photo ${i+1}" onerror="this.remove()">`).join(""):'<span class="none">Photos on the listing page</span>';
+ let n=0;const card=s=>{n++;return cardHtml(s,n)};L.innerHTML=open.map(card).join("")+(tbc.length?'<h2 class="grp">Price and availability to confirm</h2><p class="grpn">Great views, but their sites show no New Year rate yet. Ask before counting on these.</p>'+tbc.map(card).join(""):"")}
+function cardHtml(s,r){{const ph=s.photos.length?s.photos.map((p,i)=>`<img loading="lazy" src="${esc(p)}" alt="${esc(s.name)} photo ${i+1}" onerror="this.remove()">`).join(""):'<span class="none">Photos on the listing page</span>';
  const dots="●".repeat(s.view_score)+"○".repeat(5-s.view_score);
  const av=s.available===true?'<span class="tag ok">Open for 31 Dec</span>':'<span class="tag warn">To confirm</span>';
  const pr=s.price?`<span class="pr">${inr(s.price)}</span>`:'<span class="pr">Price to check</span>';
