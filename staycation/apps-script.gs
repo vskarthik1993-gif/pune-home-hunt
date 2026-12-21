@@ -27,6 +27,11 @@ function setup() {
 }
 function esc_(t) { return String(t == null ? '' : t).replace(/[&<>"]/g, function (m) { return { '&': '&amp;', '<': '&lt;', '>': '&gt;', '"': '&quot;' }[m]; }); }
 function rs_(n) { return n ? '₹' + Number(n).toLocaleString('en-IN') : 'Price on request'; }
+function teaser_(s) {
+  var t = String(s.hook || s.name).replace(/\.$/, '');
+  if (t.length > 52) t = t.slice(0, t.lastIndexOf(' ', 50)) + '…';
+  return t + (s.price ? ', ' + rs_(s.price) : '');
+}
 function card_(s) {
   var img = s.photos && s.photos.length ? '<a href="' + LIST + '#' + s.id + '"><img src="' + esc_(s.photos[0]) + '" width="560" style="width:100%;max-width:560px;border-radius:14px;display:block" alt=""></a>' : '';
   return '<div style="margin:0 0 28px">' + img +
@@ -47,7 +52,7 @@ function checkNew() {
   var lead = show[0];
   var subject = first
     ? '🌊 Our New Year view: ' + d.stays.length + ' lake stays, picked by the view'
-    : '🌊 ' + (lead.hook || lead.name).split(/[:,.]/)[0] + (fresh.length > 1 ? ' (+' + (fresh.length - 1) + ' more)' : '');
+    : '🌊 ' + teaser_(lead) + (fresh.length > 1 ? ' (+' + (fresh.length - 1) + ' more)' : '');
   var intro = first
     ? 'I hunted for New Year\'s Eve stays where the lake is right outside the window. Here are the best views:'
     : 'Just found ' + (fresh.length === 1 ? 'a new one' : fresh.length + ' new ones') + ' for the 31st:';
