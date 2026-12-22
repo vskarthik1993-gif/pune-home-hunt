@@ -370,6 +370,34 @@
    "rank": 13
   },
   {
+   "id": "bk_glen_woods",
+   "name": "The Glen Woods – Luxury dome near Pavna Lake",
+   "platform": "Booking.com",
+   "area": "Pavna, Maval",
+   "lake": "Pavna",
+   "price": 12272,
+   "price_note": "₹12,272 incl. GST, breakfast, non-refundable, 1 left at this price (Booking.com, Dec 22). Bank transfer before arrival; ₹5,000 cash deposit at check-in.",
+   "available": true,
+   "view": "Booking lists river, mountain and garden views with a balcony; the dome sits near Pavna Lake rather than on the shore.",
+   "view_score": 4,
+   "room": "47 sqm dome double with balcony and patio; outdoor pool, outdoor fireplace, canoeing.",
+   "rating": "",
+   "reviews": null,
+   "url": "https://www.booking.com/hotel/in/the-glen-woods.html?aid=8132308&checkin=2026-12-31&checkout=2027-01-01&no_rooms=1&group_adults=2&selected_currency=INR&label=mcp_rid-dbc8e9f4d6fba914&highlighted_blocks=1612663202_432168972_1_1_0",
+   "photos": [
+    "https://q-xx.bstatic.com/xdata/images/hotel/max500/848354593.jpg?k=c6b5b390e6deb6868366a6c25bfc49d2b110cb47f8abf61bd3648a937a52a475&o=&a=8132308",
+    "https://q-xx.bstatic.com/xdata/images/hotel/max500/849264475.jpg?k=daa5c7f6028250b9769e0e2d5f05f88ba9a78c471e2bf170ec6d3e180cbc3400&o=&a=8132308",
+    "https://q-xx.bstatic.com/xdata/images/hotel/max500/849259350.jpg?k=f2fc19a7ba67e855e71bfc9f17e539fe4c033a8b980616d29c872e1416613ca5&o=&a=8132308"
+   ],
+   "lat": 18.690328,
+   "lng": 73.534013,
+   "nye": "Breakfast only listed; no NYE charge shown.",
+   "maps_q": "The Glen Woods Dome Stay Kadadhe",
+   "hook": "Sleep in a glass-front dome with river and mountain views from your own balcony.",
+   "found": "2026-12-22",
+   "rank": 14
+  },
+  {
    "id": "bk_koyna_river_view",
    "name": "Koyna River View Resort – Deluxe water-view room",
    "platform": "Booking.com",
@@ -395,7 +423,7 @@
    "maps_q": "Koyna River View Resort Tapola",
    "hook": "Fall asleep above the Koyna backwaters, in a balcony room guests score 9.1.",
    "found": "2026-12-22",
-   "rank": 14
+   "rank": 15
   },
   {
    "id": "bk_weekend_villa_malshej",
@@ -423,7 +451,7 @@
    "maps_q": "Weekend Villa at Nature's Lap Malshej Ghat",
    "hook": "A whole villa to yourselves, with a private indoor pool and a mountain-view bedroom upstairs.",
    "found": "2026-12-22",
-   "rank": 15
+   "rank": 16
   },
   {
    "id": "bk_tribe_panchgani",
@@ -451,7 +479,7 @@
    "maps_q": "The Tribe Agro Tourism Panchgani",
    "hook": "A glamping hideaway with a mesmerising mountain view and sunsets guests still talk about.",
    "found": "2026-12-22",
-   "rank": 16
+   "rank": 17
   },
   {
    "id": "ab_bhatghar",
@@ -479,7 +507,7 @@
    "maps_q": "Velvand Bhor Bhatghar lake",
    "found": "2026-12-21",
    "hook": "Glass doors slide open from your bed onto a lakeside deck, with 8 quiet acres around you.",
-   "rank": 17
+   "rank": 18
   },
   {
    "id": "bk_stone_shelter",
@@ -507,7 +535,7 @@
    "maps_q": "Stone Shelter Mahabaleshwar",
    "hook": "Moon, stars and morning birdsong from a balcony guests call stunning.",
    "found": "2026-12-22",
-   "rank": 18
+   "rank": 19
   },
   {
    "id": "bk_wonder_mist",
@@ -535,7 +563,7 @@
    "maps_q": "Wonder Mist Resort Mahabaleshwar",
    "hook": "Wake up to misty mountains from your own balcony.",
    "found": "2026-12-22",
-   "rank": 19
+   "rank": 20
   },
   {
    "id": "dt_malharmachi",
@@ -559,7 +587,7 @@
    "maps_q": "Malhar Machi Mulshi",
    "found": "2026-12-21",
    "hook": "A private balcony over Mulshi's backwaters, and every meal taken care of.",
-   "rank": 20
+   "rank": 21
   },
   {
    "id": "dt_lakeframe",
@@ -587,7 +615,7 @@
    "maps_q": "Lakeframe Cottages Pawna",
    "found": "2026-12-21",
    "hook": "A cosy A-frame with a big window onto the water, with dinner and breakfast included.",
-   "rank": 21
+   "rank": 22
   },
   {
    "id": "bk_sovas",
@@ -615,7 +643,7 @@
    "maps_q": "Sovas Nature Hideout – King Room with Balcony Kolvan, Pavna's Kolvan arm",
    "found": "2026-12-21",
    "hook": "An infinity pool looking over the hills, and a balcony that's all yours.",
-   "rank": 22
+   "rank": 23
   },
   {
    "id": "bk_shaw",
@@ -643,7 +671,7 @@
    "maps_q": "The Waterfront Shaw Lavasa – 1BR Lake View Dasve, Lavasa",
    "found": "2026-12-21",
    "hook": "Lavasa's lakeside promenade at your door, rated 9.5, at the lowest price on this list.",
-   "rank": 23
+   "rank": 24
   },
   {
    "id": "ab_twist",
@@ -670,7 +698,7 @@
    "maps_q": "Koshimghar Panshet",
    "found": "2026-12-21",
    "hook": "A cabin on a cliff above Panshet's backwaters, with wide water and hills from your deck.",
-   "rank": 24
+   "rank": 25
   },
   {
    "id": "ab_barrel",
@@ -694,7 +722,7 @@
    "maps_q": "Jumbo Paradise Pawna Lake",
    "found": "2026-12-21",
    "hook": "A barrel-shaped suite with a private pool on Pavna's banks.",
-   "rank": 25
+   "rank": 26
   },
   {
    "id": "dt_basho",
@@ -721,7 +749,7 @@
    "maps_q": "Basho Resort Mulshi",
    "found": "2026-12-21",
    "hook": "Reviewers say every single cottage here looks out at Mulshi lake.",
-   "rank": 26
+   "rank": 27
   },
   {
    "id": "ab_shisha",
@@ -748,7 +776,7 @@
    "maps_q": "Gonawadi Mulshi",
    "found": "2026-12-21",
    "hook": "A balcony over Mulshi Dam's water at the lowest Mulshi price.",
-   "rank": 27
+   "rank": 28
   },
   {
    "id": "bk_mount_view_heritage",
@@ -776,7 +804,7 @@
    "maps_q": "Hotel Mount View Heritage Panchgani",
    "hook": "An old-world Parsi heritage stay with views guests call breathtaking.",
    "found": "2026-12-22",
-   "rank": 28
+   "rank": 29
   },
   {
    "id": "bk_amoravida_khandala",
@@ -804,7 +832,7 @@
    "maps_q": "Amoravida by 7 Apple Resorts Khandala",
    "hook": "Adults-only hideaway with a rooftop pool, a mountain-view balcony and dinner included.",
    "found": "2026-12-22",
-   "rank": 29
+   "rank": 30
   },
   {
    "id": "bk_nirvana_bhimashankar",
@@ -832,7 +860,7 @@
    "maps_q": "Nirvana Bhimashankar Jungle Resort",
    "hook": "A jungle-edge king room with a fireplace and a mountain-view balcony, breakfast in.",
    "found": "2026-12-22",
-   "rank": 30
+   "rank": 31
   }
  ],
  "sold_out_dec31": [
