@@ -2138,7 +2138,9 @@
     "floor": "Old grey mosaic (terrazzo), not wood.",
     "street": "Satellite view: dense tree cover on the lanes around the building; the railway line runs a few hundred metres south.",
     "park": "Osho Garden about 1 km west; Effingut and Lane 6 a few minutes' walk.",
-    "looks": "Simple, airy, white walls, old-Pune style. Trees fill the balcony door. Not modern or styled."
+    "looks": "Simple, airy, white walls, old-Pune style. Trees fill the balcony door. Not modern or styled.",
+    "slug": "mantri-memories",
+    "added": "2026-12-24T11:30:05Z"
    },
    "starred": false,
    "map": "https://www.google.com/maps/search/?api=1&query=Mantri%20Memories%2C%20Kavadewadi%2C%20Koregaon%20Park%2C%20Pune"
@@ -2178,7 +2180,9 @@
     "floor": "Wood-look floor (laminate or vinyl) in bedroom, living room and kitchen.",
     "street": "Satellite view: thick tree canopy over every lane around it, the greenest of the checks so far.",
     "park": "Osho Garden under 1 km; Effingut and Lane 8 cafés a few minutes' walk.",
-    "looks": "Bare but clean, with big tree-filled windows. Will need your own furniture."
+    "looks": "Bare but clean, with big tree-filled windows. Will need your own furniture.",
+    "slug": "sheetal-apartment",
+    "added": "2026-12-24T11:32:03Z"
    },
    "starred": false,
    "map": "https://www.google.com/maps/search/?api=1&query=Sheetal%20Apartment%2C%20Suyojana%20Society%2C%20Kavadewadi%2C%20Koregaon%20Park%2C%20Pune"
@@ -2218,7 +2222,9 @@
     "floor": "Wood-look floor (laminate or vinyl).",
     "street": "Satellite view: dense trees to the east and along North Main Road; lighter right at the building.",
     "park": "Osho Garden about 1 km. Lane 7 has bars, so evenings can be noisy.",
-    "looks": "Bare and small (460 sq ft carpet). A tree shows through the bedroom window."
+    "looks": "Bare and small (460 sq ft carpet). A tree shows through the bedroom window.",
+    "slug": "meera-nagar-garden",
+    "added": "2026-12-24T11:32:04Z"
    },
    "starred": false,
    "map": "https://www.google.com/maps/search/?api=1&query=Meera%20Nagar%20Garden%2C%20Lane%207%2C%20Meera%20Nagar%2C%20Koregaon%20Park%2C%20Pune"
@@ -2255,10 +2261,54 @@
     "floor": "Plain white tiles, not wood.",
     "street": "Satellite view: on Burning Ghat Road along the Mula-Mutha river, with a tree-lined riverfront and thick trees on the road. Yerawada bridge is next door, so some traffic noise is likely.",
     "park": "Riverside walk right behind; Bund Garden (Mahatma Gandhi Udyan) and Shangrila Garden a few minutes away.",
-    "looks": "Clean but dated: pink and orange painted walls, older furniture. Trees fill the bedroom window. Would need a repaint to feel like yours."
+    "looks": "Clean but dated: pink and orange painted walls, older furniture. Trees fill the bedroom window. Would need a repaint to feel like yours.",
+    "slug": "omkar-heights",
+    "added": "2026-12-24T11:36:46Z"
    },
    "starred": false,
    "map": "https://www.google.com/maps/search/?api=1&query=Omkar%20Heights%2C%20Burning%20Ghat%20Road%2C%20Koregaon%20Park%2C%20Pune"
+  },
+  {
+   "id": "h21559431",
+   "area": "Koregaon Park",
+   "sub": "Kavadewadi, near Grandmama's Cafe (Lane 8)",
+   "society": "Anand Park",
+   "bhk": "1 BHK",
+   "rent": 35000,
+   "deposit": 70000,
+   "bu": 750,
+   "carpet": 650,
+   "furn": "Fully furnished",
+   "floor": "1 of 3",
+   "by": "Sangram Singh",
+   "type": "Agent",
+   "updated": "Dec 1, 2026",
+   "green": "Agent listing: brokerage ₹35,000. Fully furnished (bed, sofa, dining table, fridge, washing machine, microwave, purifier and more), north facing, 1 balcony, 25-year-old building, gas pipeline, no parking. One line of the listing says 2 BHK, so confirm the layout.",
+   "src": "Housing.com",
+   "url": "https://housing.com/rent/21559431-750-sqft-1-bhk-apartment-on-rent-in-koregaon-park-pune",
+   "q": "Grandmama's Cafe, Koregaon Park, Pune",
+   "tenants": "Family / Bachelor / Company",
+   "bach": "yes",
+   "west": false,
+   "pick": "Wood-look floor, tall built-in wooden wardrobe, modern finish (agent listing)",
+   "imgs": [
+    "https://housing-images.n7net.in/01c16c28/f5a0a445438940aea715bc77ac63f01b/v0/large/1_bhk_apartment-for-rent-koregaon_park-Pune-bedroom.jpg",
+    "https://housing-images.n7net.in/90450d75/1012cecd1beb21e8ea2cf20b4a4858e0/v0/large.jpg",
+    "https://housing-images.n7net.in/01c16c28/207e214739244915bfea9d131d6146ca/v0/large/1_bhk_apartment-for-rent-koregaon_park-Pune-kitchen.jpg",
+    "https://housing-images.n7net.in/01c16c28/273773dfc30c4cc799bfd034b05bd670/v0/large/1_bhk_apartment-for-rent-koregaon_park-Pune-kitchen.jpg"
+   ],
+   "vet": {
+    "n": 5,
+    "slug": "anand-park",
+    "added": "2026-12-24T14:40:42Z",
+    "cup": "Yes. A tall built-in wooden wardrobe runs along the bedroom wall (photos 1 and 2).",
+    "floor": "Wood-look planks in the bedroom (photo 2; the listing's video shows it too). Photos can't show whether it is real wood or laminate. Kitchen has tiles.",
+    "street": "Satellite view: Lanes 5 to 8 around Grandmama's Cafe are under heavy tree cover.",
+    "park": "Osho Teerth Park about 1 km by map; Effingut and the Lane 6 cafes a short walk.",
+    "looks": "Modern: padded headboard with LED strip lights, wood panelling, black and white modular kitchen. The most styled 1 BHK so far."
+   },
+   "starred": false,
+   "map": "https://www.google.com/maps/search/?api=1&query=Grandmama%27s%20Cafe%2C%20Koregaon%20Park%2C%20Pune"
   }
  ]
 }
