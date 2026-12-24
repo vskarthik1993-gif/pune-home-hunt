@@ -2351,6 +2351,48 @@
    },
    "starred": false,
    "map": "https://www.google.com/maps/search/?api=1&query=Clover%20Dale%2C%20South%20Main%20Road%2C%20Koregaon%20Park%2C%20Pune"
+  },
+  {
+   "id": "h21495741",
+   "area": "Koregaon Park",
+   "sub": "Kavadewadi, near Lane 6 and South Main Road (agent unit, 4th of 7)",
+   "society": "Mantri Memories (agent unit)",
+   "bhk": "1 BHK",
+   "rent": 35000,
+   "deposit": 100000,
+   "bu": 650,
+   "carpet": 600,
+   "furn": "Fully furnished",
+   "floor": "4 of 7, lift",
+   "by": "NK Properties",
+   "type": "Broker",
+   "updated": "Nov 18, 2026",
+   "green": "A second unit in the same society as the owner-listed Mantri Memories flat, through a broker: brokerage ₹35,000 (listed as negotiable). No balcony, 1 open parking spot, no gas pipeline, 20-year-old building, gated, lift, kids' area, community hall. Fully furnished with sofa, fridge, purifier and a cupboard listed.",
+   "src": "Housing.com",
+   "url": "https://housing.com/rent/21495741-650-sqft-1-bhk-apartment-on-rent-in-koregaon-park-pune",
+   "q": "Mantri Memories, Kavadewadi, Koregaon Park, Pune",
+   "tenants": "Family / Bachelor / Company",
+   "bach": "yes",
+   "west": false,
+   "pick": "Built-in wardrobe, desk and shelves, trees at the windows, but no balcony (agent listing)",
+   "imgs": [
+    "https://housing-images.n7net.in/01c16c28/7690cc7cab60569cea83c27e2a6f2431/v0/large/1_bhk_apartment-for-rent-koregaon_park-Pune-bedroom.jpg",
+    "https://housing-images.n7net.in/01c16c28/a4da276f3412838dba3cd3bcaacc1f77/v0/large/1_bhk_apartment-for-rent-koregaon_park-Pune-bedroom.jpg",
+    "https://housing-images.n7net.in/01c16c28/d9719fcdde4f0c0fa2b893106848dc10/v0/large/1_bhk_apartment-for-rent-koregaon_park-Pune-kitchen.jpg",
+    "https://is1-3.housingcdn.com/01c16c28/82b6d4468d57bdc946c7219fae2d0f0e/v0/large/1_bhk_apartment-for-rent-koregaon_park-Pune-hall.jpg"
+   ],
+   "vet": {
+    "n": 7,
+    "slug": "mantri-memories-agent",
+    "added": "2026-12-24T18:41:17Z",
+    "cup": "Yes. Built-in white wardrobe with a glass-door unit, a built-in desk with wall shelves, and dark-wood built-in units with a TV niche (photos 1 to 4).",
+    "floor": "Glossy white and beige tiles, not wood.",
+    "street": "Satellite view: the Mantri Memories buildings sit among dense trees off South Main Road; the railway line runs about 150 m south, so expect some train noise.",
+    "park": "Osho Garden about 1 km; Effingut and Lane 6 a few minutes' walk.",
+    "looks": "Designer but loud: teal accent walls, a maroon and orange false ceiling, built-in platform beds. Big windows full of trees. A matter of taste."
+   },
+   "starred": false,
+   "map": "https://www.google.com/maps/search/?api=1&query=Mantri%20Memories%2C%20Kavadewadi%2C%20Koregaon%20Park%2C%20Pune"
   }
  ]
 }
