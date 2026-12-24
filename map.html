@@ -69,7 +69,7 @@ button,a{font-family:"Open Sans",system-ui,sans-serif}
 .cta a{display:flex;align-items:center;justify-content:center;text-align:center;min-height:46px;padding:8px 12px;border-radius:16px;font-weight:600;font-size:14px;text-decoration:none;color:var(--ink);background:#fff;box-shadow:var(--clay)}
 .cta a.pr{grid-column:1/-1;background:var(--leaf);color:#fff}
 :focus-visible{outline:3px solid var(--acc);outline-offset:2px}
-@media (min-width:900px){.sheet{left:auto;right:16px;bottom:16px;width:420px;border-radius:28px;max-height:calc(100vh - 90px);border-bottom:1px solid #fff}.t{flex-basis:190px}}
+@media (min-width:900px){.sheet{left:auto;right:16px;bottom:16px;width:420px;border-radius:28px;max-height:calc(100vh - 90px);border-bottom:1px solid #fff}.t{flex-basis:190px}body.so .deck{right:452px}}
 </style></head><body>
 <div id="map" role="application" aria-label="Map of homes"></div>
 <div class="top">
@@ -128,12 +128,12 @@ function focus(i,{pan=true,scroll=true}={}){if(!L[i])return;cur=i;
  D.querySelectorAll(".t").forEach(t=>t.classList.toggle("on",+t.dataset.i===i));
  marks.forEach((m,id)=>{const el=m.getElement();if(el){const p=el.querySelector(".pin");p&&p.classList.toggle("on",id===L[i].id)}m.setZIndexOffset(id===L[i].id?1000:0)});
  if(scroll){const t=D.querySelector(`.t[data-i="${i}"]`);t&&D.scrollTo({left:t.offsetLeft-14,behavior:"smooth"})}
- const x=L[i];if(pan&&x.lat){const open=SH.classList.contains("open");const top=64,deck=D.offsetHeight;const vis=open?innerHeight-SH.offsetHeight:innerHeight-deck;const ty=top+Math.max(40,(vis-top)/2);
-  const z=map.getZoom(),pt=map.project([x.lat,x.lng],z).add([0,innerHeight/2-ty]);map.panTo(map.unproject(pt,z),{animate:true})}
+ const x=L[i];if(pan&&x.lat){const open=SH.classList.contains("open");const top=64,deck=D.offsetHeight;const wide=innerWidth>=900;const vis=open&&!wide?innerHeight-SH.offsetHeight:innerHeight-deck;const dx=open&&wide?-226:0;const ty=top+Math.max(40,(vis-top)/2);
+  const z=map.getZoom(),pt=map.project([x.lat,x.lng],z).add([-dx,innerHeight/2-ty]);map.panTo(map.unproject(pt,z),{animate:true})}
  if(SH.classList.contains("open"))fill()}
 function fill(){SB.innerHTML=detail(L[cur],cur);SB.scrollTop=0}
-function openSheet(i){focus(i,{pan:false});fill();SH.classList.add("open");SH.setAttribute("aria-hidden","false");focus(i,{scroll:false});history.replaceState(null,"","#"+aid(L[i]))}
-function closeSheet(){if(!SH.classList.contains("open"))return;SH.classList.remove("open");SH.setAttribute("aria-hidden","true");setTimeout(()=>focus(cur,{scroll:false}),60);history.replaceState(null,"",location.pathname+location.search)}
+function openSheet(i){focus(i,{pan:false});fill();SH.classList.add("open");document.body.classList.add("so");SH.setAttribute("aria-hidden","false");focus(i,{scroll:false});history.replaceState(null,"","#"+aid(L[i]))}
+function closeSheet(){if(!SH.classList.contains("open"))return;SH.classList.remove("open");document.body.classList.remove("so");SH.setAttribute("aria-hidden","true");setTimeout(()=>focus(cur,{scroll:false}),60);history.replaceState(null,"",location.pathname+location.search)}
 function draw(keepId){
  L=ALL.filter(x=>(!st.v||x.vet)&&(!st.s||stars.has(x.id))&&(!st.b||x.bach==="yes")&&(!st.t||x.bhk[0]==="2"));
  $("#nv").textContent=ALL.filter(x=>x.vet).length;
