@@ -1,11 +1,12 @@
 {
  "title": "Karthik's Pune rental shortlist",
- "updated": "Dec 20, 2026",
+ "updated": "Dec 24, 2026",
  "criteria": {
+  "Now looking for": "1 BHK only, with built-in cupboards, in a nice-looking flat. Between SB Road and Koregaon Park. Every street around it lined with trees, parks nearby a plus. Big societies or single buildings both fine. Wooden floors are a big bonus. Each home is checked one at a time: all photos, the listing text, and the satellite view of the street.",
   "Where": "East of his office at Godrej Eternia, Shivajinagar: Koregaon Park and the stretch between it and Shivajinagar (Bund Garden Road, Boat Club Road, Sangamvadi, Dhole Patil Road, Agarkar Nagar), plus SB Road, Model Colony, Gokhale Nagar and University Road. Homes about 15 minutes from Effingut, Bastian and KOPA in Koregaon Park are ideal. Not west of the office (no Aundh, Baner, Pashan), not old Pune (the peths), not south Pune, and not Viman Nagar.",
   "Commute": "At most about 30 minutes by car on Google Maps to Godrej Eternia. Bund Garden Road is 12 minutes; Koregaon Park about 24.",
-  "Budget": "2 BHK unfurnished up to ₹40,000 a month. Furnished or semi furnished up to ₹35,000. 1 BHK up to ₹30,000.",
-  "The home": "2 BHK preferred, bigger and good-looking. Green, clean and safe, with good air, a view and trees: balconies under trees, society gardens, east facing. He drives, so parking matters.",
+  "Budget": "2 BHK unfurnished up to ₹40,000 a month. Furnished or semi furnished up to ₹35,000. 1 BHK up to about ₹35,000.",
+  "The home": "Earlier: 2 BHK, bigger and good-looking. Since Dec 24 he wants 1 BHKs (see above). Green, clean and safe, with good air, a view and trees: balconies under trees, society gardens, east facing. He drives, so parking matters.",
   "Tenants": "He is a bachelor, so homes that take bachelors come first. Families-only homes are marked.",
   "Sources": "Housing.com, SquareYards and NoBroker listing pages, each opened and checked. MagicBricks did not load; 99acres blocks robots; Facebook flat groups are next.",
   "His taste so far": "He said the first picks were bang on: big balconies under mature trees (Swan Society), large unfurnished 2 BHKs with several balconies (New Akshay), and windows full of trees (the Meera Nagar flat he found himself). Starred homes below are his own picks."
@@ -2100,6 +2101,47 @@
    "pick": null,
    "starred": false,
    "map": "https://www.google.com/maps/search/?api=1&query=Koregaon%20Park%2C%20Pune"
+  },
+  {
+   "id": "h21708143",
+   "area": "Koregaon Park",
+   "sub": "Kavadewadi, near Lane 6 and South Main Road",
+   "society": "Mantri Memories",
+   "bhk": "1 BHK",
+   "rent": 35000,
+   "deposit": 120000,
+   "bu": 560,
+   "carpet": 549,
+   "furn": "Semi furnished",
+   "floor": "4 of 4 (top floor), lift",
+   "by": "Anuja",
+   "type": "Owner",
+   "updated": "Dec 21, 2026",
+   "green": "Owner writes: a quaint old-style Pune flat on a quiet lane, ideal for anyone who likes trees around them. Two balconies, south facing, 30-year-old building, gated, 1 covered parking. Available from January 2027. No brokerage.",
+   "src": "Housing.com",
+   "url": "https://housing.com/rent/21708143-560-sqft-1-bhk-apartment-on-rent-in-koregaon-park-pune",
+   "q": "Mantri Memories, Kavadewadi, Koregaon Park, Pune",
+   "tenants": "Family / Bachelor / Company",
+   "bach": "yes",
+   "west": false,
+   "pick": "Owner-listed, trees outside the bedroom door, built-in cupboards",
+   "imgs": [
+    "https://housing-images.n7net.in/01c16c28/42730c7c0951b3be28db2a22b30b4819/v1/large/1_bhk_apartment-for-rent-koregaon_park-Pune-bedroom.jpg",
+    "https://housing-images.n7net.in/01c16c28/8a2cf543ea7ecb68f544f3dad8d75bc2/v0/large/1_bhk_apartment-for-rent-koregaon_park-Pune-bedroom.jpg",
+    "https://housing-images.n7net.in/01c16c28/b8a1483c9691600f2d65a530933d539f/v0/large/1_bhk_apartment-for-rent-koregaon_park-Pune-bedroom.jpg",
+    "https://housing-images.n7net.in/01c16c28/bdf84804e0c79ebe1e2f4c68f8472d00/v0/large/1_bhk_apartment-for-rent-koregaon_park-Pune-bedroom.jpg",
+    "https://is1-2.housingcdn.com/01c16c28/3c3ffdba0c5f4d960a7a2792baa3adc5/v0/large/1_bhk_apartment-for-rent-koregaon_park-Pune-hall.jpg"
+   ],
+   "vet": {
+    "n": 1,
+    "cup": "Yes. Tall built-in cupboards beside the bedroom door, plus two white wardrobe units (photos 1, 2, 4). Listing also lists a cupboard.",
+    "floor": "Old grey mosaic (terrazzo), not wood.",
+    "street": "Satellite view: dense tree cover on the lanes around the building; the railway line runs a few hundred metres south.",
+    "park": "Osho Garden about 1 km west; Effingut and Lane 6 a few minutes' walk.",
+    "looks": "Simple, airy, white walls, old-Pune style. Trees fill the balcony door. Not modern or styled."
+   },
+   "starred": false,
+   "map": "https://www.google.com/maps/search/?api=1&query=Mantri%20Memories%2C%20Kavadewadi%2C%20Koregaon%20Park%2C%20Pune"
   }
  ]
 }

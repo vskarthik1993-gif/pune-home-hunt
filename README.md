@@ -1,16 +1,21 @@
 # Karthik's Pune rental shortlist
 
-Updated Dec 20, 2026. Live page: https://vskarthik1993-gif.github.io/pune-home-hunt/ . Machine-readable data: listings.json in this folder.
+Updated Dec 24, 2026. Live page: https://vskarthik1993-gif.github.io/pune-home-hunt/ . Machine-readable data: listings.json in this folder.
 
 ## Search rules
 
+- **Now looking for:** 1 BHK only, with built-in cupboards, in a nice-looking flat. Between SB Road and Koregaon Park. Every street around it lined with trees, parks nearby a plus. Big societies or single buildings both fine. Wooden floors are a big bonus. Each home is checked one at a time: all photos, the listing text, and the satellite view of the street.
 - **Where:** East of his office at Godrej Eternia, Shivajinagar: Koregaon Park and the stretch between it and Shivajinagar (Bund Garden Road, Boat Club Road, Sangamvadi, Dhole Patil Road, Agarkar Nagar), plus SB Road, Model Colony, Gokhale Nagar and University Road. Homes about 15 minutes from Effingut, Bastian and KOPA in Koregaon Park are ideal. Not west of the office (no Aundh, Baner, Pashan), not old Pune (the peths), not south Pune, and not Viman Nagar.
 - **Commute:** At most about 30 minutes by car on Google Maps to Godrej Eternia. Bund Garden Road is 12 minutes; Koregaon Park about 24.
-- **Budget:** 2 BHK unfurnished up to ₹40,000 a month. Furnished or semi furnished up to ₹35,000. 1 BHK up to ₹30,000.
-- **The home:** 2 BHK preferred, bigger and good-looking. Green, clean and safe, with good air, a view and trees: balconies under trees, society gardens, east facing. He drives, so parking matters.
+- **Budget:** 2 BHK unfurnished up to ₹40,000 a month. Furnished or semi furnished up to ₹35,000. 1 BHK up to about ₹35,000.
+- **The home:** Earlier: 2 BHK, bigger and good-looking. Since Dec 24 he wants 1 BHKs (see above). Green, clean and safe, with good air, a view and trees: balconies under trees, society gardens, east facing. He drives, so parking matters.
 - **Tenants:** He is a bachelor, so homes that take bachelors come first. Families-only homes are marked.
 - **Sources:** Housing.com, SquareYards and NoBroker listing pages, each opened and checked. MagicBricks did not load; 99acres blocks robots; Facebook flat groups are next.
 - **His taste so far:** He said the first picks were bang on: big balconies under mature trees (Swan Society), large unfurnished 2 BHKs with several balconies (New Akshay), and windows full of trees (the Meera Nagar flat he found himself). Starred homes below are his own picks.
+
+## 1 BHK picks, checked one by one
+
+- Mantri Memories, Kavadewadi, near Lane 6 and South Main Road: ₹35,000, 1 BHK, 560 sq ft, Semi furnished, listed by Anuja (Owner). Cupboards: Yes. Tall built-in cupboards beside the bedroom door, plus two white wardrobe units (photos 1, 2, 4). Listing also lists a cupboard. Floor: Old grey mosaic (terrazzo), not wood. Street: Satellite view: dense tree cover on the lanes around the building; the railway line runs a few hundred metres south. Parks: Osho Garden about 1 km west; Effingut and Lane 6 a few minutes' walk. Looks: Simple, airy, white walls, old-Pune style. Trees fill the balcony door. Not modern or styled. https://housing.com/rent/21708143-560-sqft-1-bhk-apartment-on-rent-in-koregaon-park-pune
 
 ## Starred by Karthik
 
