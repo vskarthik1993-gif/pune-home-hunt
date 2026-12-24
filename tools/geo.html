@@ -1,0 +1,17 @@
+<!DOCTYPE html><html><head><meta charset="utf-8"><title>geo</title></head><body><pre id="o">working</pre>
+<script>
+(async()=>{
+const j=await (await fetch("../listings.json?"+Date.now())).json();
+const L=j.listings.filter(x=>!x.west);const out={};const cache={};
+const bb="73.78,18.48,73.98,18.60";
+const inB=(lo,la)=>lo>73.78&&lo<73.98&&la>18.48&&la<18.60;
+async function ph(q){if(q in cache)return cache[q];let r=null;
+ try{const k=await (await fetch("https://photon.komoot.io/api/?q="+encodeURIComponent(q)+"&bbox="+bb+"&limit=3&lang=en")).json();
+  for(const f of k.features||[]){const [lo,la]=f.geometry.coordinates;if(inB(lo,la)){r={lat:+la.toFixed(5),lng:+lo.toFixed(5),hit:(f.properties.name||"")+" / "+(f.properties.street||f.properties.district||"")};break}}}catch(e){}
+ cache[q]=r;await new Promise(s=>setTimeout(s,350));return r}
+for(const x of L){const parts=x.q.split(",").map(s=>s.trim()).filter(Boolean);let r=null,used="";
+ for(let i=0;i<parts.length-1&&!r;i++){used=parts.slice(i).join(", ");r=await ph(used)}
+ out[x.id]=r?{...r,q:used,lvl:x.q===used?0:1}:null;document.getElementById("o").textContent="working "+Object.keys(out).length}
+document.getElementById("o").textContent=JSON.stringify(out);
+})();
+</script></body></html>
