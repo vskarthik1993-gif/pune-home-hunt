@@ -2142,6 +2142,86 @@
    },
    "starred": false,
    "map": "https://www.google.com/maps/search/?api=1&query=Mantri%20Memories%2C%20Kavadewadi%2C%20Koregaon%20Park%2C%20Pune"
+  },
+  {
+   "id": "h21229887",
+   "area": "Koregaon Park",
+   "sub": "Suyojana Society, Kavadewadi, near Lane 8",
+   "society": "Sheetal Apartment",
+   "bhk": "1 BHK",
+   "rent": 25000,
+   "deposit": 50000,
+   "bu": 600,
+   "carpet": null,
+   "furn": "Unfurnished",
+   "floor": "3 of 4",
+   "by": "NK Properties",
+   "type": "Broker",
+   "updated": "Dec 3, 2026",
+   "green": "Wood-look floors through the bedroom, living room and kitchen. Big windows full of trees. 25-year-old building, 1 balcony. Brokerage ₹25,000 listed.",
+   "src": "Housing.com",
+   "url": "https://housing.com/rent/21229887-600-sqft-1-bhk-apartment-on-rent-in-koregaon-park-pune",
+   "q": "Sheetal Apartment, Suyojana Society, Kavadewadi, Koregaon Park, Pune",
+   "tenants": "Family / Company / Bachelor",
+   "bach": "yes",
+   "west": false,
+   "pick": "Wood-look floors and the greenest street so far, but no cupboards seen",
+   "imgs": [
+    "https://housing-images.n7net.in/01c16c28/0891a60054744a2fb0c4680e2aa4b448/v0/large/1_bhk_apartment-for-rent-koregaon_park-Pune-living_room.jpg",
+    "https://housing-images.n7net.in/01c16c28/f03853f88403403b9c67bde1be0b95a5/v0/large/1_bhk_apartment-for-rent-koregaon_park-Pune-bedroom.jpg",
+    "https://housing-images.n7net.in/01c16c28/68170a55ee9c4c06a904c90e90f20098/v0/large/1_bhk_apartment-for-rent-koregaon_park-Pune-kitchen.jpg",
+    "https://housing-images.n7net.in/01c16c28/afd5c4990fe74ae6bcdb245707f7b2c6/v0/large/1_bhk_apartment-for-rent-koregaon_park-Pune-bathroom.jpg"
+   ],
+   "vet": {
+    "n": 2,
+    "cup": "None seen. The photos show a storage bed and a mirror only, and the listing names no cupboard. Ask before visiting.",
+    "floor": "Wood-look floor (laminate or vinyl) in bedroom, living room and kitchen.",
+    "street": "Satellite view: thick tree canopy over every lane around it, the greenest of the checks so far.",
+    "park": "Osho Garden under 1 km; Effingut and Lane 8 cafés a few minutes' walk.",
+    "looks": "Bare but clean, with big tree-filled windows. Will need your own furniture."
+   },
+   "starred": false,
+   "map": "https://www.google.com/maps/search/?api=1&query=Sheetal%20Apartment%2C%20Suyojana%20Society%2C%20Kavadewadi%2C%20Koregaon%20Park%2C%20Pune"
+  },
+  {
+   "id": "h21531561",
+   "area": "Koregaon Park",
+   "sub": "Lane 7, Meera Nagar",
+   "society": "Meera Nagar Garden",
+   "bhk": "1 BHK",
+   "rent": 28000,
+   "deposit": 56000,
+   "bu": 480,
+   "carpet": 460,
+   "furn": "Semi furnished",
+   "floor": "2 of 7, lift",
+   "by": "Smart Pune Properties",
+   "type": "Broker",
+   "updated": "Nov 24, 2026",
+   "green": "6-year-old gated building with lift, CCTV and covered parking. East facing, 1 balcony. Brokerage ₹28,000 listed.",
+   "src": "Housing.com",
+   "url": "https://housing.com/rent/21531561-480-sqft-1-bhk-apartment-on-rent-in-koregaon-park-pune",
+   "q": "Meera Nagar Garden, Lane 7, Meera Nagar, Koregaon Park, Pune",
+   "tenants": "Family / Company / Bachelor",
+   "bach": "yes",
+   "west": false,
+   "pick": "Wood-look floors in a newer gated building, but small",
+   "imgs": [
+    "https://housing-images.n7net.in/01c16c28/fca660ca478d989c8f31f6e53d3263bc/v0/large/1_bhk_apartment-for-rent-koregaon_park-Pune-bedroom_one.jpg",
+    "https://is1-2.housingcdn.com/01c16c28/3d884cdc66e5e25114f0c0d136185d1c/v0/large/1_bhk_apartment-for-rent-koregaon_park-Pune-hall.jpg",
+    "https://housing-images.n7net.in/01c16c28/94f3fa7cc26addd7b3a587b30f25d1c3/v0/large/1_bhk_apartment-for-rent-koregaon_park-Pune-bedroom_one.jpg",
+    "https://housing-images.n7net.in/01c16c28/076e94dbd03f81fd21a7603cb46159b6/v0/large/1_bhk_apartment-for-rent-koregaon_park-Pune-kitchen.jpg"
+   ],
+   "vet": {
+    "n": 3,
+    "cup": "One free-standing wooden wardrobe (photo 2), not built in. The listing lists 1 wardrobe.",
+    "floor": "Wood-look floor (laminate or vinyl).",
+    "street": "Satellite view: dense trees to the east and along North Main Road; lighter right at the building.",
+    "park": "Osho Garden about 1 km. Lane 7 has bars, so evenings can be noisy.",
+    "looks": "Bare and small (460 sq ft carpet). A tree shows through the bedroom window."
+   },
+   "starred": false,
+   "map": "https://www.google.com/maps/search/?api=1&query=Meera%20Nagar%20Garden%2C%20Lane%207%2C%20Meera%20Nagar%2C%20Koregaon%20Park%2C%20Pune"
   }
  ]
 }
