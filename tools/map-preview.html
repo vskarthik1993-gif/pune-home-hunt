@@ -2,15 +2,16 @@
 <html lang="en"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1,viewport-fit=cover">
 <title>Map view · Karthik's Pune rental shortlist</title>
 <meta name="description" content="Map of the homes on Karthik's Pune rental shortlist. Price pins show only the homes in the current filter; small photo tiles at the bottom expand to full details and links. Data: listings.json.">
+<link rel="icon" href="data:image/svg+xml,%3Csvg xmlns=%22http://www.w3.org/2000/svg%22 viewBox=%220 0 100 100%22%3E%3Ctext y=%22.9em%22 font-size=%2290%22%3E%F0%9F%8C%B3%3C/text%3E%3C/svg%3E">
 <link rel="preconnect" href="https://fonts.googleapis.com"><link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-<link href="https://fonts.googleapis.com/css2?family=Open+Sans:wght@400;600;700;800&display=swap" rel="stylesheet">
+<link href="https://fonts.googleapis.com/css2?family=Open+Sans:wght@300;400;600&display=swap" rel="stylesheet">
 <link rel="stylesheet" href="https://unpkg.com/leaflet@1.9.4/dist/leaflet.css" crossorigin>
 <style>
 :root{--ink:#1d2a22;--mute:#5d6b62;--leaf:#1f6b45;--acc:#e8692e;--glass:rgba(255,255,255,.55);--glass2:rgba(255,255,255,.78);--edge:rgba(255,255,255,.75);
 --clay:0 10px 24px rgba(31,60,42,.22),inset 0 2px 0 rgba(255,255,255,.9),inset 0 -6px 12px rgba(31,60,42,.08);
 --deckH:clamp(132px,20vh,176px)}
 *{box-sizing:border-box;min-width:0}
-html,body{margin:0;height:100%;overflow:hidden;font:400 15px/1.45 "Open Sans",system-ui,sans-serif;color:var(--ink);background:#e7ede6}
+html,body{margin:0;height:100%;overflow:hidden;font:300 15px/1.5 "Open Sans",system-ui,sans-serif;color:var(--ink);background:#e7ede6}
 button,a{font-family:"Open Sans",system-ui,sans-serif}
 #map{position:fixed;inset:0;z-index:0}
 .leaflet-container{font-family:"Open Sans",system-ui,sans-serif;background:#e7ede6}
@@ -20,11 +21,11 @@ button,a{font-family:"Open Sans",system-ui,sans-serif}
 /* top bar */
 .top{position:fixed;top:0;left:0;right:0;z-index:5;display:flex;gap:8px;padding:calc(10px + env(safe-area-inset-top)) 10px 8px;overflow-x:auto;scrollbar-width:none}
 .top::-webkit-scrollbar{display:none}
-.chip{flex:none;display:inline-flex;align-items:center;gap:6px;border-radius:999px;padding:0 14px;min-height:40px;font-weight:600;font-size:14px;color:var(--ink);text-decoration:none;cursor:pointer;white-space:nowrap}
+.chip{flex:none;display:inline-flex;align-items:center;gap:6px;border-radius:999px;padding:0 14px;min-height:44px;font-weight:600;font-size:14px;color:var(--ink);text-decoration:none;cursor:pointer;white-space:nowrap}
 .chip[aria-pressed=true]{background:rgba(31,107,69,.88);color:#fff;border-color:rgba(255,255,255,.4)}
-.chip .k{font-weight:800}
+.chip .k{font-weight:600}
 /* price pins */
-.pin{display:inline-block;transform:translate(-50%,-100%);padding:4px 9px;border-radius:999px;font:700 12.5px "Open Sans",sans-serif;color:var(--ink);white-space:nowrap;background:var(--glass2);-webkit-backdrop-filter:blur(10px);backdrop-filter:blur(10px);border:1px solid #fff;box-shadow:0 4px 10px rgba(20,40,28,.28)}
+.pin{display:inline-block;transform:translate(-50%,-100%);padding:4px 9px;border-radius:999px;font:600 12.5px "Open Sans",sans-serif;color:var(--ink);white-space:nowrap;background:var(--glass2);-webkit-backdrop-filter:blur(10px);backdrop-filter:blur(10px);border:1px solid #fff;box-shadow:0 4px 10px rgba(20,40,28,.28)}
 .pin.v{background:#fff7ef;color:#a2430f;border-color:#f6c9a8}
 .pin.on{background:var(--leaf);color:#fff;border-color:#fff;transform:translate(-50%,-100%) scale(1.15);box-shadow:0 6px 16px rgba(20,60,40,.45)}
 .pin.lm{background:#24312a;color:#fff}
@@ -36,11 +37,11 @@ button,a{font-family:"Open Sans",system-ui,sans-serif}
 .t.on{border-color:var(--leaf);transform:translateY(-3px)}
 .t img{width:100%;height:100%;object-fit:cover;display:block}
 .t .np{display:grid;place-items:center;height:100%;color:var(--mute);font-size:12px;padding:8px;text-align:center}
-.t .p{position:absolute;left:7px;bottom:7px;right:7px;display:flex;justify-content:space-between;align-items:flex-end;gap:4px}
-.t .rent{padding:3px 9px;border-radius:999px;font-weight:800;font-size:14px}
+.t .p{position:absolute;left:8px;bottom:8px;right:8px;display:flex;justify-content:space-between;align-items:flex-end;gap:4px}
+.t .rent{padding:3px 9px;border-radius:999px;font-weight:600;font-size:14px}
 .t .a{font-size:11px;font-weight:600;color:#fff;text-shadow:0 1px 3px rgba(0,0,0,.7);text-align:right;line-height:1.2;overflow:hidden;max-height:2.4em}
-.t .nw{position:absolute;left:7px;top:7px;background:#c0392b;color:#fff;font-weight:800;font-size:10.5px;padding:2px 8px;border-radius:99px}
-.t .s{position:absolute;right:6px;top:6px;width:30px;height:30px;border-radius:50%;display:grid;place-items:center;font-size:15px;color:#8a948d;padding:0;border:1px solid #fff}
+.t .nw{position:absolute;left:8px;top:8px;background:#c0392b;color:#fff;font-weight:600;font-size:10.5px;padding:2px 8px;border-radius:99px}
+.t .s{position:absolute;right:8px;top:8px;width:36px;height:36px;border-radius:50%;display:grid;place-items:center;font-size:15px;color:#8a948d;padding:0;border:1px solid #fff}
 .s[aria-pressed=true]{color:var(--acc)!important}
 .empty{flex:1;display:grid;place-items:center;height:var(--deckH);border-radius:22px;padding:12px;text-align:center;font-weight:600}
 /* expanded sheet */
@@ -48,24 +49,24 @@ button,a{font-family:"Open Sans",system-ui,sans-serif}
 .sheet.open{transform:none}
 .sh{flex:none;display:flex;align-items:center;gap:8px;padding:8px 12px 6px;touch-action:none}
 .grab{flex:1;display:flex;justify-content:center;padding:6px 0;cursor:grab}.grab i{width:44px;height:5px;border-radius:9px;background:rgba(29,42,34,.25)}
-.ib{width:44px;height:44px;border-radius:50%;display:grid;place-items:center;font-size:18px;font-weight:700;color:var(--ink);cursor:pointer;padding:0}
+.ib{width:44px;height:44px;border-radius:50%;display:grid;place-items:center;font-size:18px;font-weight:600;color:var(--ink);cursor:pointer;padding:0}
 .sb{overflow-y:auto;padding:0 16px calc(18px + env(safe-area-inset-bottom));overscroll-behavior:contain}
 .gal{display:flex;gap:8px;overflow-x:auto;scroll-snap-type:x mandatory;scrollbar-width:none;border-radius:20px}
 .gal::-webkit-scrollbar{display:none}
 .gal img{flex:0 0 100%;height:min(46vw,240px);object-fit:cover;border-radius:20px;scroll-snap-align:start}
 .gn{font-size:12px;color:var(--mute);margin:4px 2px 0}
-.pk{display:inline-block;margin:10px 0 4px;padding:5px 11px;border-radius:12px;background:#fff1e6;color:#a2430f;font-weight:700;font-size:13px}
-.rr{display:flex;align-items:baseline;gap:8px;flex-wrap:wrap;margin-top:4px}.rr b{font-weight:800;font-size:26px}.rr span{color:var(--mute);font-size:14px}
-.wh{font-weight:700;font-size:16px;margin:2px 0}
-.ad{font-size:12.5px;color:var(--mute)}.ad .nw2{background:#c0392b;color:#fff;font-weight:800;font-size:10.5px;padding:1px 7px;border-radius:99px;margin-right:4px}
-.fx{display:grid;grid-template-columns:1fr 1fr;gap:8px;margin:12px 0}
+.pk{display:inline-block;margin:16px 0 4px;padding:4px 12px;border-radius:12px;background:#fff1e6;color:#a2430f;font-weight:600;font-size:13px}
+.rr{display:flex;align-items:baseline;gap:8px;flex-wrap:wrap;margin-top:4px}.rr b{font-weight:600;font-size:26px}.rr span{color:var(--mute);font-size:14px}
+.wh{font-weight:600;font-size:16px;margin:4px 0}
+.ad{font-size:12.5px;color:var(--mute)}.ad .nw2{background:#c0392b;color:#fff;font-weight:600;font-size:10.5px;padding:1px 7px;border-radius:99px;margin-right:4px}
+.fx{display:grid;grid-template-columns:1fr 1fr;gap:8px;margin:16px 0}
 .fx div{background:#fff;border-radius:16px;padding:8px 10px;box-shadow:0 4px 10px rgba(31,60,42,.08),inset 0 1px 0 #fff}
 .fx dt{font-size:11.5px;color:var(--mute);font-weight:600}.fx dd{margin:0;font-weight:600;font-size:13.5px}
-.vt{display:grid;gap:6px;margin:4px 0 12px;padding:10px 12px;border-radius:18px;background:#e8f3ea}
-.vt div{display:grid;grid-template-columns:82px 1fr;gap:8px}.vt dt{font-weight:700;font-size:13px}.vt dd{margin:0;font-size:13px}
-.gr{font-size:13.5px;margin:0 0 12px}
+.vt{display:grid;gap:8px;margin:0 0 16px;padding:12px 16px;border-radius:18px;background:#e8f3ea}
+.vt div{display:grid;grid-template-columns:84px 1fr;gap:8px}.vt dt{font-weight:600;font-size:13px}.vt dd{margin:0;font-size:13px}
+.gr{font-size:13.5px;margin:0 0 16px}
 .cta{display:grid;grid-template-columns:1fr 1fr;gap:8px}
-.cta a{display:flex;align-items:center;justify-content:center;text-align:center;min-height:46px;padding:6px 10px;border-radius:16px;font-weight:700;font-size:14px;text-decoration:none;color:var(--ink);background:#fff;box-shadow:var(--clay)}
+.cta a{display:flex;align-items:center;justify-content:center;text-align:center;min-height:46px;padding:8px 12px;border-radius:16px;font-weight:600;font-size:14px;text-decoration:none;color:var(--ink);background:#fff;box-shadow:var(--clay)}
 .cta a.pr{grid-column:1/-1;background:var(--leaf);color:#fff}
 :focus-visible{outline:3px solid var(--acc);outline-offset:2px}
 @media (min-width:900px){.sheet{left:auto;right:16px;bottom:16px;width:420px;border-radius:28px;max-height:calc(100vh - 90px);border-bottom:1px solid #fff}.t{flex-basis:190px}}
@@ -132,7 +133,7 @@ function focus(i,{pan=true,scroll=true}={}){if(!L[i])return;cur=i;
  if(SH.classList.contains("open"))fill()}
 function fill(){SB.innerHTML=detail(L[cur],cur);SB.scrollTop=0}
 function openSheet(i){focus(i,{pan:false});fill();SH.classList.add("open");SH.setAttribute("aria-hidden","false");focus(i,{scroll:false});history.replaceState(null,"","#"+aid(L[i]))}
-function closeSheet(){SH.classList.remove("open");SH.setAttribute("aria-hidden","true");history.replaceState(null,"",location.pathname+location.search)}
+function closeSheet(){if(!SH.classList.contains("open"))return;SH.classList.remove("open");SH.setAttribute("aria-hidden","true");setTimeout(()=>focus(cur,{scroll:false}),60);history.replaceState(null,"",location.pathname+location.search)}
 function draw(keepId){
  L=ALL.filter(x=>(!st.v||x.vet)&&(!st.s||stars.has(x.id))&&(!st.b||x.bach==="yes")&&(!st.t||x.bhk[0]==="2"));
  $("#nv").textContent=ALL.filter(x=>x.vet).length;
