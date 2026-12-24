@@ -1,0 +1,8 @@
+<!DOCTYPE html><html><head><meta charset="utf-8"><meta name="robots" content="noindex"><title>sheet</title>
+<style>body{margin:0;background:#111;color:#fff;font:12px sans-serif}.g{display:grid;grid-template-columns:repeat(var(--c,4),1fr);gap:4px;padding:4px}
+.t{position:relative;height:var(--h,236px);background:#222;overflow:hidden}.t img,.t iframe{width:100%;height:100%;object-fit:cover;border:0}
+.t span{position:absolute;left:4px;top:4px;background:#000c;padding:2px 5px;border-radius:3px}</style></head><body><div class="g" id="g"></div>
+<script>const p=new URLSearchParams(location.search),g=document.getElementById("g");
+if(p.get("c"))document.body.style.setProperty("--c",p.get("c"));if(p.get("h"))document.body.style.setProperty("--h",p.get("h")+"px");
+const q=p.get("q");if(q){["k","m"].forEach(t=>{const d=document.createElement("div");d.className="t";d.innerHTML=`<iframe src="https://maps.google.com/maps?q=${encodeURIComponent(q)}&t=${t}&z=${p.get("z")||18}&output=embed"></iframe><span>${t=="k"?"satellite":"map"}</span>`;g.append(d)})}
+(p.get("i")||"").split("|").filter(Boolean).forEach((u,n)=>{const d=document.createElement("div");d.className="t";d.innerHTML=`<img src="${u.replace(/"/g,"")}" referrerpolicy="no-referrer"><span>${n+1}</span>`;g.append(d)});</script></body></html>
