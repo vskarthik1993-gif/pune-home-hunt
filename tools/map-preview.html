@@ -1,0 +1,168 @@
+<!DOCTYPE html>
+<html lang="en"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1,viewport-fit=cover">
+<title>Map view · Karthik's Pune rental shortlist</title>
+<meta name="description" content="Map of the homes on Karthik's Pune rental shortlist. Price pins show only the homes in the current filter; small photo tiles at the bottom expand to full details and links. Data: listings.json.">
+<link rel="preconnect" href="https://fonts.googleapis.com"><link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Open+Sans:wght@400;600;700;800&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="https://unpkg.com/leaflet@1.9.4/dist/leaflet.css" crossorigin>
+<style>
+:root{--ink:#1d2a22;--mute:#5d6b62;--leaf:#1f6b45;--acc:#e8692e;--glass:rgba(255,255,255,.55);--glass2:rgba(255,255,255,.78);--edge:rgba(255,255,255,.75);
+--clay:0 10px 24px rgba(31,60,42,.22),inset 0 2px 0 rgba(255,255,255,.9),inset 0 -6px 12px rgba(31,60,42,.08);
+--deckH:clamp(132px,20vh,176px)}
+*{box-sizing:border-box;min-width:0}
+html,body{margin:0;height:100%;overflow:hidden;font:400 15px/1.45 "Open Sans",system-ui,sans-serif;color:var(--ink);background:#e7ede6}
+button,a{font-family:"Open Sans",system-ui,sans-serif}
+#map{position:fixed;inset:0;z-index:0}
+.leaflet-container{font-family:"Open Sans",system-ui,sans-serif;background:#e7ede6}
+.leaflet-control-attribution{font-size:10px;background:rgba(255,255,255,.6)!important;border-radius:8px 0 0 0}
+.leaflet-bottom{bottom:calc(var(--deckH) + 18px + env(safe-area-inset-bottom))}
+.lg{background:var(--glass);-webkit-backdrop-filter:blur(18px) saturate(1.6);backdrop-filter:blur(18px) saturate(1.6);border:1px solid var(--edge);box-shadow:0 8px 22px rgba(20,40,28,.18),inset 0 1px 0 rgba(255,255,255,.9)}
+/* top bar */
+.top{position:fixed;top:0;left:0;right:0;z-index:5;display:flex;gap:8px;padding:calc(10px + env(safe-area-inset-top)) 10px 8px;overflow-x:auto;scrollbar-width:none}
+.top::-webkit-scrollbar{display:none}
+.chip{flex:none;display:inline-flex;align-items:center;gap:6px;border-radius:999px;padding:0 14px;min-height:40px;font-weight:600;font-size:14px;color:var(--ink);text-decoration:none;cursor:pointer;white-space:nowrap}
+.chip[aria-pressed=true]{background:rgba(31,107,69,.88);color:#fff;border-color:rgba(255,255,255,.4)}
+.chip .k{font-weight:800}
+/* price pins */
+.pin{display:inline-block;transform:translate(-50%,-100%);padding:4px 9px;border-radius:999px;font:700 12.5px "Open Sans",sans-serif;color:var(--ink);white-space:nowrap;background:var(--glass2);-webkit-backdrop-filter:blur(10px);backdrop-filter:blur(10px);border:1px solid #fff;box-shadow:0 4px 10px rgba(20,40,28,.28)}
+.pin.v{background:#fff7ef;color:#a2430f;border-color:#f6c9a8}
+.pin.on{background:var(--leaf);color:#fff;border-color:#fff;transform:translate(-50%,-100%) scale(1.15);box-shadow:0 6px 16px rgba(20,60,40,.45)}
+.pin.lm{background:#24312a;color:#fff}
+.leaflet-marker-icon.pw{background:none;border:0;width:0!important;height:0!important}
+/* deck of tiles */
+.deck{position:fixed;left:0;right:0;bottom:0;z-index:4;height:calc(var(--deckH) + 16px + env(safe-area-inset-bottom));display:flex;gap:10px;align-items:flex-start;overflow-x:auto;scroll-snap-type:x mandatory;padding:4px 14px calc(12px + env(safe-area-inset-bottom));scroll-padding:0 14px;scrollbar-width:none}
+.deck::-webkit-scrollbar{display:none}
+.t{flex:0 0 min(42vw,190px);height:var(--deckH);scroll-snap-align:start;position:relative;border-radius:22px;overflow:hidden;cursor:pointer;background:#f3f6f1;box-shadow:var(--clay);border:3px solid #fff;transition:transform .2s,border-color .2s}
+.t.on{border-color:var(--leaf);transform:translateY(-3px)}
+.t img{width:100%;height:100%;object-fit:cover;display:block}
+.t .np{display:grid;place-items:center;height:100%;color:var(--mute);font-size:12px;padding:8px;text-align:center}
+.t .p{position:absolute;left:7px;bottom:7px;right:7px;display:flex;justify-content:space-between;align-items:flex-end;gap:4px}
+.t .rent{padding:3px 9px;border-radius:999px;font-weight:800;font-size:14px}
+.t .a{font-size:11px;font-weight:600;color:#fff;text-shadow:0 1px 3px rgba(0,0,0,.7);text-align:right;line-height:1.2;overflow:hidden;max-height:2.4em}
+.t .nw{position:absolute;left:7px;top:7px;background:#c0392b;color:#fff;font-weight:800;font-size:10.5px;padding:2px 8px;border-radius:99px}
+.t .s{position:absolute;right:6px;top:6px;width:30px;height:30px;border-radius:50%;display:grid;place-items:center;font-size:15px;color:#8a948d;padding:0;border:1px solid #fff}
+.s[aria-pressed=true]{color:var(--acc)!important}
+.empty{flex:1;display:grid;place-items:center;height:var(--deckH);border-radius:22px;padding:12px;text-align:center;font-weight:600}
+/* expanded sheet */
+.sheet{position:fixed;left:0;right:0;bottom:0;z-index:6;max-height:78vh;display:flex;flex-direction:column;border-radius:28px 28px 0 0;background:rgba(250,252,249,.82);-webkit-backdrop-filter:blur(24px) saturate(1.5);backdrop-filter:blur(24px) saturate(1.5);border:1px solid #fff;border-bottom:0;box-shadow:0 -12px 34px rgba(20,40,28,.25),inset 0 2px 0 #fff;transform:translateY(105%);transition:transform .28s cubic-bezier(.2,.8,.2,1)}
+.sheet.open{transform:none}
+.sh{flex:none;display:flex;align-items:center;gap:8px;padding:8px 12px 6px;touch-action:none}
+.grab{flex:1;display:flex;justify-content:center;padding:6px 0;cursor:grab}.grab i{width:44px;height:5px;border-radius:9px;background:rgba(29,42,34,.25)}
+.ib{width:44px;height:44px;border-radius:50%;display:grid;place-items:center;font-size:18px;font-weight:700;color:var(--ink);cursor:pointer;padding:0}
+.sb{overflow-y:auto;padding:0 16px calc(18px + env(safe-area-inset-bottom));overscroll-behavior:contain}
+.gal{display:flex;gap:8px;overflow-x:auto;scroll-snap-type:x mandatory;scrollbar-width:none;border-radius:20px}
+.gal::-webkit-scrollbar{display:none}
+.gal img{flex:0 0 100%;height:min(46vw,240px);object-fit:cover;border-radius:20px;scroll-snap-align:start}
+.gn{font-size:12px;color:var(--mute);margin:4px 2px 0}
+.pk{display:inline-block;margin:10px 0 4px;padding:5px 11px;border-radius:12px;background:#fff1e6;color:#a2430f;font-weight:700;font-size:13px}
+.rr{display:flex;align-items:baseline;gap:8px;flex-wrap:wrap;margin-top:4px}.rr b{font-weight:800;font-size:26px}.rr span{color:var(--mute);font-size:14px}
+.wh{font-weight:700;font-size:16px;margin:2px 0}
+.ad{font-size:12.5px;color:var(--mute)}.ad .nw2{background:#c0392b;color:#fff;font-weight:800;font-size:10.5px;padding:1px 7px;border-radius:99px;margin-right:4px}
+.fx{display:grid;grid-template-columns:1fr 1fr;gap:8px;margin:12px 0}
+.fx div{background:#fff;border-radius:16px;padding:8px 10px;box-shadow:0 4px 10px rgba(31,60,42,.08),inset 0 1px 0 #fff}
+.fx dt{font-size:11.5px;color:var(--mute);font-weight:600}.fx dd{margin:0;font-weight:600;font-size:13.5px}
+.vt{display:grid;gap:6px;margin:4px 0 12px;padding:10px 12px;border-radius:18px;background:#e8f3ea}
+.vt div{display:grid;grid-template-columns:82px 1fr;gap:8px}.vt dt{font-weight:700;font-size:13px}.vt dd{margin:0;font-size:13px}
+.gr{font-size:13.5px;margin:0 0 12px}
+.cta{display:grid;grid-template-columns:1fr 1fr;gap:8px}
+.cta a{display:flex;align-items:center;justify-content:center;text-align:center;min-height:46px;padding:6px 10px;border-radius:16px;font-weight:700;font-size:14px;text-decoration:none;color:var(--ink);background:#fff;box-shadow:var(--clay)}
+.cta a.pr{grid-column:1/-1;background:var(--leaf);color:#fff}
+:focus-visible{outline:3px solid var(--acc);outline-offset:2px}
+@media (min-width:900px){.sheet{left:auto;right:16px;bottom:16px;width:420px;border-radius:28px;max-height:calc(100vh - 90px);border-bottom:1px solid #fff}.t{flex-basis:190px}}
+</style></head><body>
+<div id="map" role="application" aria-label="Map of homes"></div>
+<div class="top">
+<a class="chip lg" href="../">← List</a>
+<button class="chip lg" type="button" id="v" aria-pressed="true">1 BHK picks <span class="k" id="nv"></span></button>
+<button class="chip lg" type="button" id="s" aria-pressed="false">★ Starred</button>
+<button class="chip lg" type="button" id="bo" aria-pressed="false">Bachelors OK</button>
+<button class="chip lg" type="button" id="t" aria-pressed="false">2 BHK</button>
+<button class="chip lg" type="button" id="o" aria-pressed="false">Office</button>
+<button class="chip lg" type="button" id="k" aria-pressed="false">KOPA</button>
+</div>
+<div class="deck" id="deck" aria-label="Homes on the map. Swipe to browse, tap to open"></div>
+<section class="sheet" id="sheet" aria-hidden="true" aria-label="Home details">
+<div class="sh" id="sh"><button class="ib lg" type="button" id="prev" aria-label="Previous home">‹</button><div class="grab" id="grab"><i></i></div><button class="ib lg" type="button" id="next" aria-label="Next home">›</button><button class="ib lg" type="button" id="min" aria-label="Back to the map">⌄</button></div>
+<div class="sb" id="sb"></div>
+</section>
+<script src="https://unpkg.com/leaflet@1.9.4/dist/leaflet.js" crossorigin></script>
+<script>
+{
+const OFFICE={q:"Godrej Eternia, Shivajinagar, Pune",lat:18.5308,lng:73.8495,lab:"Office"},KOPA={q:"KOPA Mall, Koregaon Park, Pune",lat:18.5372,lng:73.9020,lab:"KOPA"};
+const $=s=>document.querySelector(s);
+const esc=s=>String(s??"").replace(/[&<>"']/g,c=>({"&":"&amp;","<":"&lt;",">":"&gt;",'"':"&quot;","'":"&#39;"}[c]));
+const inr=n=>"₹"+Number(n).toLocaleString("en-IN");
+const k=n=>"₹"+(n>=1e5?(n/1e5).toFixed(1).replace(/\.0$/,"")+"L":Math.round(n/1000)+"k");
+const gm=q=>"https://www.google.com/maps/search/?api=1&query="+encodeURIComponent(q);
+const rt=q=>"https://www.google.com/maps/dir/?api=1&origin="+encodeURIComponent(q)+"&destination="+encodeURIComponent(OFFICE.q)+"&travelmode=driving";
+const aid=x=>(x.vet&&x.vet.slug)||x.id;
+const isNew=x=>x.vet&&x.vet.added&&Date.now()-Date.parse(x.vet.added)<864e5;
+const when=a=>{const d=new Date(a);return d.toLocaleString("en-IN",{timeZone:"Asia/Kolkata",month:"short",day:"numeric",hour:"numeric",minute:"2-digit",hour12:true})};
+let stars=new Set();try{JSON.parse(localStorage.getItem("pune-stars2")||"[]").forEach(i=>stars.add(i))}catch(e){}
+const saveStars=()=>{try{localStorage.setItem("pune-stars2",JSON.stringify([...stars]))}catch(e){}};
+const st={v:true,s:false,b:false,t:false};let ALL=[],L=[],cur=-1,marks=new Map(),lms={};
+const map=window.L.map("map",{zoomControl:false,attributionControl:true}).setView([18.538,73.88],14);
+window.L.tileLayer("https://{s}.basemaps.cartocdn.com/rastertiles/voyager/{z}/{x}/{y}{r}.png",{maxZoom:19,subdomains:"abcd",attribution:'© <a href="https://www.openstreetmap.org/copyright">OpenStreetMap</a> © <a href="https://carto.com/attributions">CARTO</a>'}).addTo(map);
+const icon=(html,cls)=>window.L.divIcon({className:"pw",html:`<span class="pin ${cls||""}">${html}</span>`,iconSize:[0,0]});
+const D=$("#deck"),SH=$("#sheet"),SB=$("#sb");
+function tile(x,i){const p=(x.imgs&&x.imgs[0])||x.local;
+ return `<article class="t" data-i="${i}" tabindex="0" role="button" aria-label="${esc(x.society)}, ${inr(x.rent)}. Open details">${p?`<img src="${esc(p)}" alt="" loading="lazy" referrerpolicy="no-referrer">`:`<div class="np">No photos</div>`}
+ ${isNew(x)?'<span class="nw">New</span>':""}<button class="s lg" type="button" data-id="${esc(x.id)}" aria-pressed="${stars.has(x.id)}" aria-label="Star ${esc(x.society)}">★</button>
+ <div class="p"><span class="rent lg">${k(x.rent)}</span><span class="a">${esc(x.society)}</span></div></article>`}
+function detail(x,i){const pics=(x.imgs&&x.imgs.length?x.imgs:(x.local?[x.local]:[]));const v=x.vet||{};
+ const fx=[["Rent",inr(x.rent)+" a month"],["Deposit",x.deposit?inr(x.deposit):"Not given"],["Size",x.bhk+(x.bu?", "+x.bu+" sq ft":"")],["Furnishing",x.furn],["Floor",x.floor||"Not given"],["Tenants",x.tenants||"Not stated"],["Listed by",(x.by||"Name hidden")+" ("+x.type+")"],["Source",x.src]];
+ const vr=[["cup","Cupboards"],["floor","Floor"],["street","Street"],["park","Parks"],["looks","Looks"]].filter(([a])=>v[a]);
+ return `${pics.length?`<div class="gal">${pics.map((u,j)=>`<img src="${esc(u)}" alt="Photo ${j+1} of ${esc(x.society)}" loading="lazy" referrerpolicy="no-referrer">`).join("")}</div><p class="gn">${pics.length} photo${pics.length>1?"s":""}${pics.length>1?", swipe for more":""} · ${i+1} of ${L.length} on the map</p>`:`<p class="gn">No photos on the listing · ${i+1} of ${L.length}</p>`}
+ ${x.pick?`<span class="pk">${esc(x.pick)}</span>`:""}
+ <div class="rr"><b>${inr(x.rent)}</b><span>${esc(x.bhk)}${x.bu?" · "+x.bu+" sq ft":""} · ${esc(x.furn)}</span></div>
+ <div class="wh">${esc(x.society)}, ${esc(x.sub)}</div>
+ ${x.llap?`<div class="ad">Pin shows the area. The listing gives no exact building.</div>`:""}${v.added?`<div class="ad">${isNew(x)?'<span class="nw2">New</span>':""}Added ${esc(when(v.added))}</div>`:""}
+ <dl class="fx">${fx.map(([a,b])=>`<div><dt>${a}</dt><dd>${esc(b)}</dd></div>`).join("")}</dl>
+ ${vr.length?`<dl class="vt">${vr.map(([a,b])=>`<div><dt>${b}</dt><dd>${esc(v[a])}</dd></div>`).join("")}</dl>`:""}
+ ${x.green?`<p class="gr">${esc(x.green)}</p>`:""}
+ <div class="cta"><a class="pr" href="${esc(x.url)}" target="_blank" rel="noopener">Open listing</a><a href="${esc(rt(x.q))}" target="_blank" rel="noopener">Route to office</a><a href="${esc(gm(x.q))}" target="_blank" rel="noopener">Google Maps</a><a href="../#${esc(aid(x))}">Card on my page</a><a href="#" data-star="${esc(x.id)}">${stars.has(x.id)?"★ Starred":"☆ Star it"}</a></div>`}
+function focus(i,{pan=true,scroll=true}={}){if(!L[i])return;cur=i;
+ D.querySelectorAll(".t").forEach(t=>t.classList.toggle("on",+t.dataset.i===i));
+ marks.forEach((m,id)=>{const el=m.getElement();if(el){const p=el.querySelector(".pin");p&&p.classList.toggle("on",id===L[i].id)}m.setZIndexOffset(id===L[i].id?1000:0)});
+ if(scroll){const t=D.querySelector(`.t[data-i="${i}"]`);t&&D.scrollTo({left:t.offsetLeft-14,behavior:"smooth"})}
+ const x=L[i];if(pan&&x.lat){const open=SH.classList.contains("open");const y=open?Math.round(innerHeight*.28):Math.round(innerHeight*.08);
+  const pt=map.project([x.lat,x.lng],map.getZoom()).add([0,y]);map.panTo(map.unproject(pt,map.getZoom()),{animate:true})}
+ if(SH.classList.contains("open"))fill()}
+function fill(){SB.innerHTML=detail(L[cur],cur);SB.scrollTop=0}
+function openSheet(i){focus(i,{pan:false});fill();SH.classList.add("open");SH.setAttribute("aria-hidden","false");focus(i,{scroll:false});history.replaceState(null,"","#"+aid(L[i]))}
+function closeSheet(){SH.classList.remove("open");SH.setAttribute("aria-hidden","true");history.replaceState(null,"",location.pathname+location.search)}
+function draw(keepId){
+ L=ALL.filter(x=>(!st.v||x.vet)&&(!st.s||stars.has(x.id))&&(!st.b||x.bach==="yes")&&(!st.t||x.bhk[0]==="2"));
+ $("#nv").textContent=ALL.filter(x=>x.vet).length;
+ marks.forEach(m=>m.remove());marks.clear();
+ L.forEach((x,i)=>{if(!x.lat)return;const m=window.L.marker([x.lat,x.lng],{icon:icon(k(x.rent),x.vet?"v":""),keyboard:false,title:x.society}).addTo(map);m.on("click",()=>{focus(i);});marks.set(x.id,m)});
+ D.innerHTML=L.length?L.map(tile).join(""):`<div class="empty lg">Nothing matches these filters. Tap a filter again to clear it.</div>`;
+ const pts=L.filter(x=>x.lat).map(x=>[x.lat,x.lng]);
+ if(pts.length)map.fitBounds(pts,{paddingTopLeft:[30,80],paddingBottomRight:[30,Math.round(innerHeight*.2)+40],maxZoom:16});
+ let i=keepId?L.findIndex(x=>x.id===keepId):-1;cur=-1;if(L.length)focus(i>=0?i:0,{pan:false});
+}
+let tm;D.addEventListener("scroll",()=>{clearTimeout(tm);tm=setTimeout(()=>{const ts=[...D.querySelectorAll(".t")];if(!ts.length)return;let b=0,bd=1e9;ts.forEach(t=>{const d=Math.abs(t.offsetLeft-14-D.scrollLeft);if(d<bd){bd=d;b=+t.dataset.i}});if(b!==cur)focus(b,{scroll:false})},140)},{passive:true});
+const toggleStar=id=>{stars.has(id)?stars.delete(id):stars.add(id);saveStars();D.querySelectorAll(`.s[data-id="${CSS.escape(id)}"]`).forEach(b=>b.setAttribute("aria-pressed",stars.has(id)));if(SH.classList.contains("open"))fill();if(st.s)draw(L[cur]&&L[cur].id)};
+D.addEventListener("click",e=>{const s=e.target.closest(".s");if(s){e.stopPropagation();toggleStar(s.dataset.id);return}const t=e.target.closest(".t");if(t)openSheet(+t.dataset.i)});
+D.addEventListener("keydown",e=>{if((e.key==="Enter"||e.key===" ")&&e.target.classList.contains("t")){e.preventDefault();openSheet(+e.target.dataset.i)}});
+SB.addEventListener("click",e=>{const a=e.target.closest("[data-star]");if(a){e.preventDefault();toggleStar(a.dataset.star)}});
+$("#min").addEventListener("click",closeSheet);
+$("#prev").addEventListener("click",()=>{if(cur>0)focus(cur-1)});$("#next").addEventListener("click",()=>{if(cur<L.length-1)focus(cur+1)});
+map.on("click",()=>{if(SH.classList.contains("open"))closeSheet()});
+let y0=null;const g=$("#sh");g.addEventListener("pointerdown",e=>{if(e.target.closest("button"))return;y0=e.clientY;g.setPointerCapture(e.pointerId)});
+g.addEventListener("pointermove",e=>{if(y0===null)return;const dy=Math.max(0,e.clientY-y0);SH.style.transition="none";SH.style.transform=`translateY(${dy}px)`});
+g.addEventListener("pointerup",e=>{if(y0===null)return;const dy=e.clientY-y0;y0=null;SH.style.transition="";SH.style.transform="";if(dy>70)closeSheet()});
+addEventListener("keydown",e=>{if(e.key==="Escape")closeSheet()});
+[["v","v"],["s","s"],["bo","b"],["t","t"]].forEach(([id,key])=>$("#"+id).addEventListener("click",e=>{st[key]=!st[key];e.currentTarget.setAttribute("aria-pressed",st[key]);closeSheet();draw(L[cur]&&L[cur].id)}));
+const land=(id,P)=>$("#"+id).addEventListener("click",e=>{const on=e.currentTarget.getAttribute("aria-pressed")!=="true";e.currentTarget.setAttribute("aria-pressed",on);
+ if(on){lms[id]=window.L.marker([P.lat,P.lng],{icon:icon(P.lab,"lm"),keyboard:false}).addTo(map);map.panTo([P.lat,P.lng])}else if(lms[id]){lms[id].remove();delete lms[id]}});
+land("o",OFFICE);land("k",KOPA);
+fetch("../listings.json?"+Date.now()).then(r=>r.json()).then(j=>{(j.starred_ids||[]).forEach(i=>stars.add(i));
+ const rank=x=>x.vet?0:1;
+ ALL=j.listings.filter(x=>!x.west).map(x=>x.ll?{...x,lat:x.ll[0],lng:x.ll[1]}:x).sort((a,b)=>rank(a)-rank(b)||(b.vet&&a.vet?String(b.vet.added||"").localeCompare(String(a.vet.added||"")):0)||(!!b.pick-!!a.pick)||((b.bu||0)-(a.bu||0)));
+ const h=decodeURIComponent(location.hash.slice(1));const hx=h&&ALL.find(x=>aid(x)===h||x.id===h);
+ if(hx&&!hx.vet){st.v=false;$("#v").setAttribute("aria-pressed",false)}
+ draw(hx&&hx.id);if(hx){const i=L.findIndex(x=>x.id===hx.id);if(i>=0)setTimeout(()=>openSheet(i),300)}
+});
+}
+</script></body></html>
