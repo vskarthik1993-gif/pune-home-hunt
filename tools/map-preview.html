@@ -77,6 +77,7 @@ button,a{font-family:"Open Sans",system-ui,sans-serif}
 <button class="chip lg" type="button" id="s" aria-pressed="false">★ Starred</button>
 <button class="chip lg" type="button" id="bo" aria-pressed="false">Bachelors OK</button>
 <button class="chip lg" type="button" id="t" aria-pressed="false">2 BHK</button>
+<button class="chip lg" type="button" id="sat" aria-pressed="false">Trees view</button>
 <button class="chip lg" type="button" id="o" aria-pressed="false">Office</button>
 <button class="chip lg" type="button" id="k" aria-pressed="false">KOPA</button>
 </div>
@@ -102,7 +103,8 @@ let stars=new Set();try{JSON.parse(localStorage.getItem("pune-stars2")||"[]").fo
 const saveStars=()=>{try{localStorage.setItem("pune-stars2",JSON.stringify([...stars]))}catch(e){}};
 const st={v:true,s:false,b:false,t:false};let ALL=[],L=[],cur=-1,marks=new Map(),lms={};
 const map=window.L.map("map",{zoomControl:false,attributionControl:true}).setView([18.538,73.88],14);
-window.L.tileLayer("https://{s}.basemaps.cartocdn.com/rastertiles/voyager/{z}/{x}/{y}{r}.png",{maxZoom:19,subdomains:"abcd",attribution:'© <a href="https://www.openstreetmap.org/copyright">OpenStreetMap</a> © <a href="https://carto.com/attributions">CARTO</a>'}).addTo(map);
+const streets=window.L.tileLayer("https://server.arcgisonline.com/ArcGIS/rest/services/World_Street_Map/MapServer/tile/{z}/{y}/{x}",{maxZoom:19,maxNativeZoom:19,attribution:"Tiles © Esri, HERE, Garmin, © OpenStreetMap contributors"}).addTo(map);
+const sat=window.L.tileLayer("https://server.arcgisonline.com/ArcGIS/rest/services/World_Imagery/MapServer/tile/{z}/{y}/{x}",{maxZoom:19,maxNativeZoom:19,attribution:"Imagery © Esri, Maxar, Earthstar Geographics"});
 const icon=(html,cls)=>window.L.divIcon({className:"pw",html:`<span class="pin ${cls||""}">${html}</span>`,iconSize:[0,0]});
 const D=$("#deck"),SH=$("#sheet"),SB=$("#sb");
 function tile(x,i){const p=(x.imgs&&x.imgs[0])||x.local;
@@ -157,6 +159,7 @@ addEventListener("keydown",e=>{if(e.key==="Escape")closeSheet()});
 const land=(id,P)=>$("#"+id).addEventListener("click",e=>{const on=e.currentTarget.getAttribute("aria-pressed")!=="true";e.currentTarget.setAttribute("aria-pressed",on);
  if(on){lms[id]=window.L.marker([P.lat,P.lng],{icon:icon(P.lab,"lm"),keyboard:false}).addTo(map);map.panTo([P.lat,P.lng])}else if(lms[id]){lms[id].remove();delete lms[id]}});
 land("o",OFFICE);land("k",KOPA);
+$("#sat").addEventListener("click",e=>{const on=e.currentTarget.getAttribute("aria-pressed")!=="true";e.currentTarget.setAttribute("aria-pressed",on);if(on){map.removeLayer(streets);sat.addTo(map)}else{map.removeLayer(sat);streets.addTo(map)}});
 fetch("../listings.json?"+Date.now()).then(r=>r.json()).then(j=>{(j.starred_ids||[]).forEach(i=>stars.add(i));
  const rank=x=>x.vet?0:1;
  ALL=j.listings.filter(x=>!x.west).map(x=>x.ll?{...x,lat:x.ll[0],lng:x.ll[1]}:x).sort((a,b)=>rank(a)-rank(b)||(b.vet&&a.vet?String(b.vet.added||"").localeCompare(String(a.vet.added||"")):0)||(!!b.pick-!!a.pick)||((b.bu||0)-(a.bu||0)));
