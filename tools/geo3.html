@@ -1,5 +1,5 @@
 <!DOCTYPE html><html><head><meta charset="utf-8"><title>geo3</title><style>body{margin:0;display:grid;grid-template-columns:repeat(6,1fr);gap:2px}iframe{width:100%;height:160px;border:0}</style></head><body>
 <script>
-fetch("../listings.json?"+Date.now()).then(r=>r.json()).then(j=>{const seen={};
-j.listings.filter(x=>!x.west).forEach(x=>{if(seen[x.q])return;seen[x.q]=1;const f=document.createElement("iframe");f.title="Q:"+x.q;f.loading="eager";f.src="https://maps.google.com/maps?q="+encodeURIComponent(x.q)+"&z=16&output=embed";document.body.appendChild(f)})});
+fetch("../listings.json?"+Date.now()).then(r=>r.json()).then(j=>{const seen={};let n=0;const from=+(new URLSearchParams(location.search).get("from")||0);
+j.listings.filter(x=>!x.west).forEach(x=>{if(seen[x.q])return;seen[x.q]=1;if(n++<from)return;const f=document.createElement("iframe");f.title="Q:"+x.q;f.loading="eager";f.src="https://maps.google.com/maps?q="+encodeURIComponent(x.q)+"&z=16&output=embed";document.body.appendChild(f)})});
 </script></body></html>
