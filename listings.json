@@ -2309,6 +2309,48 @@
    },
    "starred": false,
    "map": "https://www.google.com/maps/search/?api=1&query=Grandmama%27s%20Cafe%2C%20Koregaon%20Park%2C%20Pune"
+  },
+  {
+   "id": "h21684731",
+   "area": "Koregaon Park",
+   "sub": "South Main Road, beside the IRICEN railway colony grounds",
+   "society": "Clover Dale",
+   "bhk": "1 BHK",
+   "rent": 50000,
+   "deposit": 100000,
+   "bu": 600,
+   "carpet": 550,
+   "furn": "Fully furnished",
+   "floor": "2 of 4, lift",
+   "by": "NK Properties",
+   "type": "Broker",
+   "updated": "Dec 18, 2026",
+   "green": "Over budget: rent ₹50,000 plus ₹50,000 brokerage. Gated society with garden, kids' area, clubhouse, CCTV and power backup. 18-year-old building, 1 balcony, 1 open parking spot, no gas pipeline. Fridge, washing machine, sofa, microwave and more included.",
+   "src": "Housing.com",
+   "url": "https://housing.com/rent/21684731-600-sqft-1-bhk-apartment-on-rent-in-koregaon-park-pune",
+   "q": "Clover Dale, South Main Road, Koregaon Park, Pune",
+   "tenants": "Family / Bachelor / Company",
+   "bach": "yes",
+   "west": false,
+   "pick": "Wall-to-wall built-in wardrobes, wood-look floor, very green lane, but ₹50k",
+   "imgs": [
+    "https://housing-images.n7net.in/01c16c28/78d6b90a0bb76680444b637a14a89dd8/v0/large/1_bhk_apartment-for-rent-koregaon_park-Pune-bedroom.jpg",
+    "https://housing-images.n7net.in/01c16c28/82af11f1f4bd9e71ad9be36b19652d39/v0/large/1_bhk_apartment-for-rent-koregaon_park-Pune-bedroom.jpg",
+    "https://housing-images.n7net.in/01c16c28/fc4a955d4fa803e0f4992fde4529046a/v0/large/1_bhk_apartment-for-rent-koregaon_park-Pune-bedroom.jpg",
+    "https://is1-3.housingcdn.com/01c16c28/470e601921239eb32925084a256b4d37/v0/large/1_bhk_apartment-for-rent-koregaon_park-Pune-hall.jpg"
+   ],
+   "vet": {
+    "n": 6,
+    "slug": "clover-dale",
+    "added": "2026-12-24T16:40:50Z",
+    "cup": "Yes, the most of any pick: a full wall of white built-in wardrobes with lofts above, plus built-in units on both sides of the bedroom window (photos 1 to 3).",
+    "floor": "Dark wood-look planks in the bedroom and living room (photos 3 and 4). Most likely laminate; photos can't show whether it is real wood.",
+    "street": "Satellite view: on South Main Road with heavy tree cover, and the wooded IRICEN railway colony grounds (with a running track) right next door. One of the greenest spots checked.",
+    "park": "The society has its own garden and kids' area; the railway colony grounds are next door and the river walk is a few minutes east.",
+    "looks": "Clean and bright with white walls and white cupboards, a little old-fashioned (carved bed, patterned curtains) but tidy."
+   },
+   "starred": false,
+   "map": "https://www.google.com/maps/search/?api=1&query=Clover%20Dale%2C%20South%20Main%20Road%2C%20Koregaon%20Park%2C%20Pune"
   }
  ]
 }
