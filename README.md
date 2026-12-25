@@ -4,7 +4,8 @@ Updated Dec 25, 2026. Live page: https://vskarthik1993-gif.github.io/pune-home-h
 
 ## Search rules
 
-- **Now looking for:** 1 BHK only, with built-in cupboards, in a nice-looking flat. Between SB Road and Koregaon Park. Every street around it lined with trees, parks nearby a plus. Big societies or single buildings both fine. Wooden floors are a big bonus. Each home is checked one at a time: all photos, the listing text, and the satellite view of the street.
+- **Now looking for:** 1 BHK, between SB Road and JM Road (Shivajinagar, Model Colony, Deccan side), plus the earlier stretch to Koregaon Park. Lush green streets, a beautiful home, built-in cupboards in BOTH the bedroom and the kitchen, and a balcony. Wooden floors no longer matter (Dec 25). Each home is checked one at a time: all photos, the listing text, and the satellite view of the street.
+- **Skip:** Homes at the dead end or far end of a street (safety), and buildings whose outside looks poorly kept. Homes he hid stay off the page and map.
 - **Where:** East of his office at Godrej Eternia, Shivajinagar: Koregaon Park and the stretch between it and Shivajinagar (Bund Garden Road, Boat Club Road, Sangamvadi, Dhole Patil Road, Agarkar Nagar), plus SB Road, Model Colony, Gokhale Nagar and University Road. Homes about 15 minutes from Effingut, Bastian and KOPA in Koregaon Park are ideal. Not west of the office (no Aundh, Baner, Pashan), not old Pune (the peths), not south Pune, and not Viman Nagar.
 - **Commute:** At most about 30 minutes by car on Google Maps to Godrej Eternia. Bund Garden Road is 12 minutes; Koregaon Park about 24.
 - **Budget:** 2 BHK unfurnished up to ₹40,000 a month. Furnished or semi furnished up to ₹35,000. 1 BHK up to about ₹35,000.
@@ -52,7 +53,6 @@ Updated Dec 25, 2026. Live page: https://vskarthik1993-gif.github.io/pune-home-h
 | Trimurti Apartment | Gokhale Nagar | 35000 | 2 BHK 1000 | Semi furnished | 1 of 5 | Company / Bachelor | https://housing.com/rent/21528485-1000-sqft-2-bhk-apartment-on-rent-in-gokhalenagar-pune |
 | Uma Apartment | Model Colony | 35000 | 2 BHK 950 | Semi furnished | 3 of 7 | Family / Bachelor | https://housing.com/rent/21680762-950-sqft-2-bhk-apartment-on-rent-in-shivaji-nagar-pune |
 | Nilgiri Housing Society | Model Colony | 35000 | 2 BHK 950 | Semi furnished | 1 of 3 | Family / Bachelor | https://housing.com/rent/21559380-950-sqft-2-bhk-apartment-on-rent-in-shivaji-nagar-pune |
-| Venkateshwara Fragrancia | Koregaon Park | 40000 | 2 BHK 906 | Unfurnished | 1 of 7 | Family / Company / Bachelor | https://housing.com/rent/19894298-906-sqft-2-bhk-apartment-on-rent-in-koregaon-park-pune |
 | Rahul Housing Society | Koregaon Park | 35000 | 2 BHK 900 | Fully furnished | 2 of 4 | Family / Company / Bachelor | https://housing.com/rent/20172362-900-sqft-2-bhk-apartment-on-rent-in-koregaon-park-pune-v2 |
 | Janwadi flat | Gokhale Nagar | 25000 | 2 BHK 850 | Unfurnished | 1 of 2 | Family / Bachelor / Company | https://housing.com/rent/21162349-850-sqft-2-bhk-apartment-on-rent-in-gokhalenagar-pune |
 | Niljyoti Society | Gokhale Nagar | 28000 | 2 BHK 800 | Semi furnished | 3 of 3 | Family / Bachelor / Company | https://housing.com/rent/21541718-800-sqft-2-bhk-apartment-on-rent-in-gokhalenagar-pune |

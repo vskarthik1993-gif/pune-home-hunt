@@ -2,7 +2,8 @@
  "title": "Karthik's Pune rental shortlist",
  "updated": "Dec 25, 2026",
  "criteria": {
-  "Now looking for": "1 BHK only, with built-in cupboards, in a nice-looking flat. Between SB Road and Koregaon Park. Every street around it lined with trees, parks nearby a plus. Big societies or single buildings both fine. Wooden floors are a big bonus. Each home is checked one at a time: all photos, the listing text, and the satellite view of the street.",
+  "Now looking for": "1 BHK, between SB Road and JM Road (Shivajinagar, Model Colony, Deccan side), plus the earlier stretch to Koregaon Park. Lush green streets, a beautiful home, built-in cupboards in BOTH the bedroom and the kitchen, and a balcony. Wooden floors no longer matter (Dec 25). Each home is checked one at a time: all photos, the listing text, and the satellite view of the street.",
+  "Skip": "Homes at the dead end or far end of a street (safety), and buildings whose outside looks poorly kept. Homes he hid stay off the page and map.",
   "Where": "East of his office at Godrej Eternia, Shivajinagar: Koregaon Park and the stretch between it and Shivajinagar (Bund Garden Road, Boat Club Road, Sangamvadi, Dhole Patil Road, Agarkar Nagar), plus SB Road, Model Colony, Gokhale Nagar and University Road. Homes about 15 minutes from Effingut, Bastian and KOPA in Koregaon Park are ideal. Not west of the office (no Aundh, Baner, Pashan), not old Pune (the peths), not south Pune, and not Viman Nagar.",
   "Commute": "At most about 30 minutes by car on Google Maps to Godrej Eternia. Bund Garden Road is 12 minutes; Koregaon Park about 24.",
   "Budget": "2 BHK unfurnished up to ₹40,000 a month. Furnished or semi furnished up to ₹35,000. 1 BHK up to about ₹35,000.",
@@ -13,6 +14,13 @@
  },
  "starred_ids": [
   "h21215525"
+ ],
+ "hidden_by_karthik": [
+  {
+   "id": "h19894298",
+   "name": "Venkateshwara Fragrancia",
+   "why": "Karthik, Dec 25: at the end of the street (safety) and the outside is not well kept"
+  }
  ],
  "listings": [
   {
@@ -903,44 +911,6 @@
    "llap": false,
    "starred": false,
    "map": "https://www.google.com/maps/search/?api=1&query=Kumar%20Kruti%2C%20Kalyani%20Nagar%2C%20Pune"
-  },
-  {
-   "id": "h19894298",
-   "area": "Koregaon Park",
-   "sub": "Koregaon Park",
-   "society": "Venkateshwara Fragrancia",
-   "bhk": "2 BHK",
-   "rent": 40000,
-   "deposit": 100000,
-   "bu": 906,
-   "carpet": 900,
-   "furn": "Unfurnished",
-   "floor": "1 of 7",
-   "by": "NK Properties",
-   "type": "Broker",
-   "updated": "Nov 16",
-   "green": "2 balconies",
-   "src": "Housing.com",
-   "url": "https://housing.com/rent/19894298-906-sqft-2-bhk-apartment-on-rent-in-koregaon-park-pune",
-   "q": "Venkateshwara Fragrancia, Koregaon Park, Pune",
-   "pick": null,
-   "west": false,
-   "tenants": "Family / Company / Bachelor",
-   "bach": "yes",
-   "imgs": [
-    "https://housing-images.n7net.in/01c16c28/24e317ce5df9f4467c4392a5a1018df2/v0/large/2_bhk_apartment-for-rent-koregaon_park-Pune-balcony.jpg",
-    "https://housing-images.n7net.in/01c16c28/699a4fd538d287be46d3a3c98c3ecd21/v0/large/2_bhk_apartment-for-rent-koregaon_park-Pune-bedroom.jpg",
-    "https://housing-images.n7net.in/01c16c28/8095701e5b07aafdeee7ab85a5141aa4/v0/large/2_bhk_apartment-for-rent-koregaon_park-Pune-bathroom.jpg",
-    "https://housing-images.n7net.in/4f2250e8/365ab490d9df5bb2395b1f2f28b583f1/v2/large.jpg",
-    "https://housing-images.n7net.in/012c1500/5fc0b5be723db3580b47aa61fa50af24/v2/large.jpg"
-   ],
-   "ll": [
-    18.532117,
-    73.895447
-   ],
-   "llap": false,
-   "starred": false,
-   "map": "https://www.google.com/maps/search/?api=1&query=Venkateshwara%20Fragrancia%2C%20Koregaon%20Park%2C%20Pune"
   },
   {
    "id": "h19497052",
