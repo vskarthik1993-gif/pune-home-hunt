@@ -1,6 +1,6 @@
 # Karthik's Pune rental shortlist
 
-> A checked list of rental flats in green parts of Pune east of Shivajinagar, with his search rules and his starred picks. Updated Dec 24, 2026.
+> A checked list of rental flats in green parts of Pune east of Shivajinagar, with his search rules and his starred picks. Updated Dec 25, 2026.
 
 - [Search rules, starred homes and all listings as a table](README.md)
 - [Full data as JSON](listings.json)

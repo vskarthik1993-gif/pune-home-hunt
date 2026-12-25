@@ -1,6 +1,6 @@
 {
  "title": "Karthik's Pune rental shortlist",
- "updated": "Dec 24, 2026",
+ "updated": "Dec 25, 2026",
  "criteria": {
   "Now looking for": "1 BHK only, with built-in cupboards, in a nice-looking flat. Between SB Road and Koregaon Park. Every street around it lined with trees, parks nearby a plus. Big societies or single buildings both fine. Wooden floors are a big bonus. Each home is checked one at a time: all photos, the listing text, and the satellite view of the street.",
   "Where": "East of his office at Godrej Eternia, Shivajinagar: Koregaon Park and the stretch between it and Shivajinagar (Bund Garden Road, Boat Club Road, Sangamvadi, Dhole Patil Road, Agarkar Nagar), plus SB Road, Model Colony, Gokhale Nagar and University Road. Homes about 15 minutes from Effingut, Bastian and KOPA in Koregaon Park are ideal. Not west of the office (no Aundh, Baner, Pashan), not old Pune (the peths), not south Pune, and not Viman Nagar.",
@@ -11,7 +11,9 @@
   "Sources": "Housing.com, SquareYards and NoBroker listing pages, each opened and checked. MagicBricks did not load; 99acres blocks robots; Facebook flat groups are next.",
   "His taste so far": "He said the first picks were bang on: big balconies under mature trees (Swan Society), large unfurnished 2 BHKs with several balconies (New Akshay), and windows full of trees (the Meera Nagar flat he found himself). Starred homes below are his own picks."
  },
- "starred_ids": [],
+ "starred_ids": [
+  "h21215525"
+ ],
  "listings": [
   {
    "id": "h21215525",
@@ -26,13 +28,13 @@
    "furn": "Semi furnished",
    "floor": "2 of 5",
    "by": "Sanjay Someshwar",
-   "type": "Not stated",
-   "updated": "Dec 19",
-   "green": "Trees fill both bedroom windows; no balcony, lift, gated, AC",
+   "type": "Agent",
+   "updated": "Dec 2026",
+   "green": "Trees fill both bedroom windows. Lift, gated, CCTV, 1 open parking spot, AC in the bedroom. 15-year-old building. Brokerage ₹30,000 to the agent.",
    "src": "Housing.com",
    "url": "https://housing.com/rent/21215525-600-sqft-1-bhk-apartment-on-rent-in-koregaon-park-pune",
    "q": "Meera Nagar, Koregaon Park, Pune",
-   "pick": "You found this one: trees in every window, posted today",
+   "pick": "You said this is a good one",
    "west": false,
    "tenants": "Family / Company / Bachelor",
    "bach": "yes",
@@ -47,7 +49,20 @@
     73.899717
    ],
    "llap": true,
-   "starred": false,
+   "brokerage": 30000,
+   "vet": {
+    "n": 8,
+    "slug": "meera-nagar",
+    "added": "2026-12-25T06:50:00Z",
+    "fav": "You said this is a good listing (Dec 25).",
+    "bed": "Partly. Two small built-in wooden wall cabinets and a built-in desk with mirror (photo 1), plus an open hanging alcove with a rail but no doors (photo 4). No full-height wardrobe with doors.",
+    "kit": "Yes. A full row of wooden base cabinets with drawers under a black granite counter (photo 3).",
+    "bal": "No balcony (listing says 0).",
+    "street": "Meera Nagar lane off North Main Road; trees right outside both bedroom windows.",
+    "park": "Osho Teerth Park and Osho Garden about 1 km.",
+    "looks": "Freshly done: big white marble-look tiles, sage-green walls, sheer curtains, lots of light. Clean and simple."
+   },
+   "starred": true,
    "map": "https://www.google.com/maps/search/?api=1&query=Meera%20Nagar%2C%20Koregaon%20Park%2C%20Pune"
   },
   {

@@ -114,7 +114,7 @@ function tile(x,i){const p=(x.imgs&&x.imgs[0])||x.local;
  <div class="p"><span class="rent lg">${k(x.rent)}</span><span class="a">${esc(x.society)}</span></div></article>`}
 function detail(x,i){const pics=(x.imgs&&x.imgs.length?x.imgs:(x.local?[x.local]:[]));const v=x.vet||{};
  const fx=[["Rent",inr(x.rent)+" a month"],["Deposit",x.deposit?inr(x.deposit):"Not given"],["Size",x.bhk+(x.bu?", "+x.bu+" sq ft":"")],["Furnishing",x.furn],["Floor",x.floor||"Not given"],["Tenants",x.tenants||"Not stated"],["Listed by",(x.by||"Name hidden")+" ("+x.type+")"],["Source",x.src]];
- const vr=[["cup","Cupboards"],["floor","Floor"],["street","Street"],["park","Parks"],["looks","Looks"]].filter(([a])=>v[a]);
+ const vr=[["fav","Your pick"],["bed","Bedroom cupboards"],["kit","Kitchen cupboards"],["bal","Balcony"],["cup","Cupboards"],["floor","Floor"],["street","Street"],["park","Parks"],["looks","Looks"]].filter(([a])=>v[a]);
  return `${pics.length?`<div class="gal">${pics.map((u,j)=>`<img src="${esc(u)}" alt="Photo ${j+1} of ${esc(x.society)}" loading="lazy" referrerpolicy="no-referrer">`).join("")}</div><p class="gn">${pics.length} photo${pics.length>1?"s":""}${pics.length>1?", swipe for more":""} · ${i+1} of ${L.length} on the map</p>`:`<p class="gn">No photos on the listing · ${i+1} of ${L.length}</p>`}
  ${x.pick?`<span class="pk">${esc(x.pick)}</span>`:""}
  <div class="rr"><b>${inr(x.rent)}</b><span>${esc(x.bhk)}${x.bu?" · "+x.bu+" sq ft":""} · ${esc(x.furn)}</span></div>
