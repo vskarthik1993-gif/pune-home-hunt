@@ -1,5 +1,6 @@
 <!DOCTYPE html>
-<html lang="en"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1,viewport-fit=cover">
+<html lang="en"><head>
+<meta http-equiv="Cache-Control" content="no-cache"><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1,viewport-fit=cover">
 <title>Map view · Karthik's Pune rental shortlist</title>
 <meta name="description" content="Map of the homes on Karthik's Pune rental shortlist. Price pins show only the homes in the current filter; small photo tiles at the bottom expand to full details and links. Data: listings.json.">
 <link rel="icon" href="data:image/svg+xml,%3Csvg xmlns=%22http://www.w3.org/2000/svg%22 viewBox=%220 0 100 100%22%3E%3Ctext y=%22.9em%22 font-size=%2290%22%3E%F0%9F%8C%B3%3C/text%3E%3C/svg%3E">
@@ -161,7 +162,7 @@ const land=(id,P)=>$("#"+id).addEventListener("click",e=>{const on=e.currentTarg
  if(on){lms[id]=window.L.marker([P.lat,P.lng],{icon:icon(P.lab,"lm"),keyboard:false}).addTo(map);map.panTo([P.lat,P.lng])}else if(lms[id]){lms[id].remove();delete lms[id]}});
 land("o",OFFICE);land("k",KOPA);
 $("#sat").addEventListener("click",e=>{const on=e.currentTarget.getAttribute("aria-pressed")!=="true";e.currentTarget.setAttribute("aria-pressed",on);if(on){map.removeLayer(streets);sat.addTo(map)}else{map.removeLayer(sat);streets.addTo(map)}});
-fetch("listings.json?"+Date.now()).then(r=>r.json()).then(j=>{(j.starred_ids||[]).forEach(i=>stars.add(i));
+fetch("listings.json?"+Date.now(),{cache:"no-store"}).then(r=>r.json()).then(j=>{(j.starred_ids||[]).forEach(i=>stars.add(i));
  const rank=x=>x.vet?0:1;
  ALL=j.listings.filter(x=>!x.west).map(x=>x.ll?{...x,lat:x.ll[0],lng:x.ll[1]}:x).sort((a,b)=>rank(a)-rank(b)||(b.vet&&a.vet?String(b.vet.added||"").localeCompare(String(a.vet.added||"")):0)||(!!b.pick-!!a.pick)||((b.bu||0)-(a.bu||0)));
  const h=decodeURIComponent(location.hash.slice(1));const hx=h&&ALL.find(x=>aid(x)===h||x.id===h);

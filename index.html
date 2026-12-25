@@ -1,5 +1,6 @@
 <!DOCTYPE html>
-<html lang="en"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<html lang="en"><head>
+<meta http-equiv="Cache-Control" content="no-cache"><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
 <title>Karthik's Pune rental shortlist</title>
 <meta name="description" content="A checked list of rental flats in green parts of Pune east of Shivajinagar, with photos, rent, size, tenants and map links, the search rules behind it, and the homes Karthik starred. Data also at listings.json and README.md.">
 <link rel="alternate" type="application/json" href="listings.json">
@@ -747,4 +748,9 @@ $("#copyBtn").addEventListener("click",()=>{const s=$$(".card").filter(c=>stars.
  $("#outText").value=t;$("#outText").select();$("#outNote").textContent="Selected below.";navigator.clipboard?.writeText(t).then(()=>$("#outNote").textContent="Copied.").catch(()=>{})});
 paint();draw();
 }
+
+/* fresh-check: if the phone shows an older cached copy, reload the newest one */
+(function(){try{const seen=[...document.querySelectorAll('[data-added]')].map(e=>e.dataset.added).sort().pop()||"";
+fetch("listings.json?t="+Date.now(),{cache:"no-store"}).then(r=>r.json()).then(j=>{const newest=(j.listings||[]).map(x=>x.vet&&x.vet.added||"").sort().pop()||"";
+if(newest>seen&&sessionStorage.getItem("phh-reload")!==newest){sessionStorage.setItem("phh-reload",newest);location.replace(location.pathname+"?v="+Date.now()+location.hash)}}).catch(()=>{})}catch(e){}})();
 </script></body></html>
