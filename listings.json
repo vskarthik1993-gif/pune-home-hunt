@@ -1,6 +1,6 @@
 {
  "title": "Karthik's Pune rental shortlist",
- "updated": "Dec 25, 2026",
+ "updated": "Dec 26, 2026",
  "criteria": {
   "Now looking for": "1 BHK, between SB Road and JM Road (Shivajinagar, Model Colony, Deccan side), plus the earlier stretch to Koregaon Park. Lush green streets, a beautiful home, built-in cupboards in BOTH the bedroom and the kitchen, and a balcony. Wooden floors no longer matter (Dec 25). Each home is checked one at a time: all photos, the listing text, and the satellite view of the street.",
   "Skip": "Homes at the dead end or far end of a street (safety), and buildings whose outside looks poorly kept. Homes he hid stay off the page and map.",
@@ -2668,6 +2668,55 @@
    "llap": false,
    "starred": false,
    "map": "https://www.google.com/maps/search/?api=1&query=Mantri%20Memories%2C%20Kavadewadi%2C%20Koregaon%20Park%2C%20Pune"
+  },
+  {
+   "id": "h21739443",
+   "area": "Model Colony",
+   "sub": "Model Colony, Shivajinagar, near Chittaranjan Vatika",
+   "society": "Naman Apartments",
+   "bhk": "1 BHK",
+   "rent": 15000,
+   "deposit": 30000,
+   "bu": 550,
+   "carpet": 510,
+   "furn": "Fully furnished",
+   "floor": "2 of 7, lift",
+   "by": "Mahadev",
+   "type": "Owner (as listed)",
+   "updated": "Dec 26, 2026",
+   "src": "Housing.com",
+   "url": "https://housing.com/rent/21739443-550-sqft-1-bhk-apartment-on-rent-in-shivaji-nagar-pune",
+   "q": "Chittaranjan Vatika, Model Colony, Shivajinagar, Pune",
+   "tenants": "Family / Bachelor / Company",
+   "bach": "yes",
+   "west": false,
+   "pick": "Bedroom wardrobe, kitchen cabinets and a balcony, but the price looks too good",
+   "green": "Listed today as owner, no brokerage. Gated, 5-year-old building, lift, 2 covered parking spots listed, gas pipeline. The listing claims a pool, gym and clubhouse, which is rare for a Model Colony building.",
+   "imgs": [
+    "https://housing-images.n7net.in/01c16c28/49c2d844536c5371010db3ec64a49010/v0/large/1_bhk_apartment-for-rent-shivajinagar-Pune-bedroom.jpg",
+    "https://housing-images.n7net.in/01c16c28/ecaec6f8499f572cef0795e44a7d4ecb/v0/large/1_bhk_apartment-for-rent-shivajinagar-Pune-bedroom.jpg",
+    "https://housing-images.n7net.in/01c16c28/2ee1ce3425250f0f8ae49a58be905b52/v0/large/1_bhk_apartment-for-rent-shivajinagar-Pune-kitchen.jpg",
+    "https://is1-3.housingcdn.com/01c16c28/07cdc5cc5b24727f36aac3f7ab487a0e/v0/large/1_bhk_apartment-for-rent-shivajinagar-Pune-hall.jpg"
+   ],
+   "ll": [
+    18.5318,
+    73.8381
+   ],
+   "llap": true,
+   "vet": {
+    "n": 9,
+    "slug": "naman-apartments",
+    "added": "2026-12-26T14:45:00Z",
+    "warn": "₹15,000 for a fully furnished flat with a pool and gym is about half the going rate here, and the photos look like a staged show flat. See it in person and confirm the building before paying anything.",
+    "bed": "Yes. Tall white built-in wardrobe beside the balcony door (photo 1).",
+    "kit": "Yes. Grey cabinets under an L-shaped white counter (photo 3).",
+    "bal": "Yes, off the bedroom through glass sliding doors (photo 1).",
+    "street": "The listing gives no exact building, so the street could not be checked. Model Colony's lanes are generally well shaded.",
+    "park": "Chittaranjan Vatika garden in Model Colony.",
+    "looks": "Modern and new: padded headboard, marble-look TV wall, white cabinets. Looks like a show flat."
+   },
+   "starred": false,
+   "map": "https://www.google.com/maps/search/?api=1&query=Chittaranjan%20Vatika%2C%20Model%20Colony%2C%20Shivajinagar%2C%20Pune"
   }
  ]
 }
