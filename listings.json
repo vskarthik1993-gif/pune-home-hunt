@@ -1,6 +1,6 @@
 {
  "title": "Karthik's Pune rental shortlist",
- "updated": "Dec 28, 2026",
+ "updated": "Dec 29, 2026",
  "criteria": {
   "Now looking for": "1 BHK, between SB Road and JM Road (Shivajinagar, Model Colony, Deccan side), plus the earlier stretch to Koregaon Park. Lush green streets, a beautiful home, built-in cupboards in BOTH the bedroom and the kitchen, and a balcony. Wooden floors no longer matter (Dec 25). Each home is checked one at a time: all photos, the listing text, and the satellite view of the street.",
   "Skip": "Homes at the dead end or far end of a street (safety), and buildings whose outside looks poorly kept. Homes he hid stay off the page and map.",
@@ -20,6 +20,11 @@
    "id": "h19894298",
    "name": "Venkateshwara Fragrancia",
    "why": "Karthik, Dec 25: at the end of the street (safety) and the outside is not well kept"
+  },
+  {
+   "id": "h21495741",
+   "name": "Mantri Memories (agent unit)",
+   "why": "No longer listed on Housing.com's Koregaon Park 1 BHK pages on Dec 29"
   },
   {
    "id": "h21739443",
@@ -73,7 +78,8 @@
     "bal": "No balcony (listing says 0).",
     "street": "Meera Nagar lane off North Main Road; trees right outside both bedroom windows.",
     "park": "Osho Teerth Park and Osho Garden about 1 km.",
-    "looks": "Freshly done: big white marble-look tiles, sage-green walls, sheer curtains, lots of light. Clean and simple."
+    "looks": "Freshly done: big white marble-look tiles, sage-green walls, sheer curtains, lots of light. Clean and simple.",
+    "car": "1 open"
    },
    "starred": true,
    "map": "https://www.google.com/maps/search/?api=1&query=Meera%20Nagar%2C%20Koregaon%20Park%2C%20Pune"
@@ -2362,7 +2368,7 @@
    "by": "Anuja",
    "type": "Owner",
    "updated": "Dec 21, 2026",
-   "green": "Owner writes: a quaint old-style Pune flat on a quiet lane, ideal for anyone who likes trees around them. Two balconies, south facing, 30-year-old building, gated, 1 covered parking. Available from January 2027. No brokerage.",
+   "green": "Owner writes: a quaint old-style Pune flat on a quiet lane, ideal for anyone who likes trees around them. Two balconies, south facing, 30-year-old building, gated, 1 covered parking. Available from January 2027. No brokerage. Listing now says available from January 2027.",
    "src": "Housing.com",
    "url": "https://housing.com/rent/21708143-560-sqft-1-bhk-apartment-on-rent-in-koregaon-park-pune",
    "q": "Mantri Memories, Kavadewadi, Koregaon Park, Pune",
@@ -2385,7 +2391,9 @@
     "park": "Osho Garden about 1 km west; Effingut and Lane 6 a few minutes' walk.",
     "looks": "Simple, airy, white walls, old-Pune style. Trees fill the balcony door. Not modern or styled.",
     "slug": "mantri-memories",
-    "added": "2026-12-24T11:30:05Z"
+    "added": "2026-12-24T11:30:05Z",
+    "car": "1 covered",
+    "bal": "2 balconies, per the listing (Dec 24 update)."
    },
    "ll": [
     18.531784,
@@ -2432,7 +2440,8 @@
     "park": "Osho Garden under 1 km; Effingut and Lane 8 cafés a few minutes' walk.",
     "looks": "Bare but clean, with big tree-filled windows. Will need your own furniture.",
     "slug": "sheetal-apartment",
-    "added": "2026-12-24T11:32:03Z"
+    "added": "2026-12-24T11:32:03Z",
+    "car": "1 open"
    },
    "ll": [
     18.535339,
@@ -2479,7 +2488,8 @@
     "park": "Osho Garden about 1 km. Lane 7 has bars, so evenings can be noisy.",
     "looks": "Bare and small (460 sq ft carpet). A tree shows through the bedroom window.",
     "slug": "meera-nagar-garden",
-    "added": "2026-12-24T11:32:04Z"
+    "added": "2026-12-24T11:32:04Z",
+    "car": "1 covered + 1 open"
    },
    "ll": [
     18.537867,
@@ -2523,7 +2533,8 @@
     "park": "Riverside walk right behind; Bund Garden (Mahatma Gandhi Udyan) and Shangrila Garden a few minutes away.",
     "looks": "Clean but dated: pink and orange painted walls, older furniture. Trees fill the bedroom window. Would need a repaint to feel like yours.",
     "slug": "omkar-heights",
-    "added": "2026-12-24T11:36:46Z"
+    "added": "2026-12-24T11:36:46Z",
+    "avail": "Live on NoBroker Dec 29, available Jan 8, 2027"
    },
    "ll": [
     18.541934,
@@ -2570,7 +2581,8 @@
     "floor": "Wood-look planks in the bedroom (photo 2; the listing's video shows it too). Photos can't show whether it is real wood or laminate. Kitchen has tiles.",
     "street": "Satellite view: Lanes 5 to 8 around Grandmama's Cafe are under heavy tree cover.",
     "park": "Osho Teerth Park about 1 km by map; Effingut and the Lane 6 cafes a short walk.",
-    "looks": "Modern: padded headboard with LED strip lights, wood panelling, black and white modular kitchen. The most styled 1 BHK so far."
+    "looks": "Modern: padded headboard with LED strip lights, wood panelling, black and white modular kitchen. The most styled 1 BHK so far.",
+    "car": "None (listing says no parking)"
    },
    "ll": [
     18.536538,
@@ -2617,7 +2629,8 @@
     "floor": "Dark wood-look planks in the bedroom and living room (photos 3 and 4). Most likely laminate; photos can't show whether it is real wood.",
     "street": "Satellite view: on South Main Road with heavy tree cover, and the wooded IRICEN railway colony grounds (with a running track) right next door. One of the greenest spots checked.",
     "park": "The society has its own garden and kids' area; the railway colony grounds are next door and the river walk is a few minutes east.",
-    "looks": "Clean and bright with white walls and white cupboards, a little old-fashioned (carved bed, patterned curtains) but tidy."
+    "looks": "Clean and bright with white walls and white cupboards, a little old-fashioned (carved bed, patterned curtains) but tidy.",
+    "car": "1 open"
    },
    "ll": [
     18.532985,
@@ -2628,51 +2641,104 @@
    "map": "https://www.google.com/maps/search/?api=1&query=Clover%20Dale%2C%20South%20Main%20Road%2C%20Koregaon%20Park%2C%20Pune"
   },
   {
-   "id": "h21495741",
+   "id": "h21220293",
    "area": "Koregaon Park",
-   "sub": "Kavadewadi, near Lane 6 and South Main Road (agent unit, 4th of 7)",
-   "society": "Mantri Memories (agent unit)",
+   "sub": "Lane 5, Meera Nagar",
+   "society": "Rajat Rashmi Apartment",
    "bhk": "1 BHK",
-   "rent": 35000,
-   "deposit": 100000,
-   "bu": 650,
-   "carpet": 600,
+   "rent": 32000,
+   "deposit": 64000,
+   "bu": 550,
+   "carpet": 450,
    "furn": "Fully furnished",
-   "floor": "4 of 7, lift",
-   "by": "NK Properties",
+   "floor": "2 of 5",
+   "by": "Sandesh",
    "type": "Broker",
-   "updated": "Nov 18, 2026",
-   "green": "A second unit in the same society as the owner-listed Mantri Memories flat, through a broker: brokerage ₹35,000 (listed as negotiable). No balcony, 1 open parking spot, no gas pipeline, 20-year-old building, gated, lift, kids' area, community hall. Fully furnished with sofa, fridge, purifier and a cupboard listed.",
+   "updated": "Dec 6, 2026",
+   "green": "5-year-old building on Lane 5, near Lotus Hotel. North facing, 1 balcony. The description says rent ₹30,000 not negotiable; the listing shows ₹32,000 and ₹32,000 brokerage.",
    "src": "Housing.com",
-   "url": "https://housing.com/rent/21495741-650-sqft-1-bhk-apartment-on-rent-in-koregaon-park-pune",
-   "q": "Mantri Memories, Kavadewadi, Koregaon Park, Pune",
-   "tenants": "Family / Bachelor / Company",
+   "url": "https://housing.com/rent/21220293-550-sqft-1-bhk-apartment-on-rent-in-koregaon-park-pune",
+   "q": "Rajat Rashmi Apartment, Lane 5, Meera Nagar, Koregaon Park, Pune",
+   "tenants": "Family / Company / Bachelor",
    "bach": "yes",
    "west": false,
-   "pick": "Built-in wardrobe, desk and shelves, trees at the windows, but no balcony (agent listing)",
+   "pick": "Two lanes from Effingut, clean and bright, covered parking",
    "imgs": [
-    "https://housing-images.n7net.in/01c16c28/7690cc7cab60569cea83c27e2a6f2431/v0/large/1_bhk_apartment-for-rent-koregaon_park-Pune-bedroom.jpg",
-    "https://housing-images.n7net.in/01c16c28/a4da276f3412838dba3cd3bcaacc1f77/v0/large/1_bhk_apartment-for-rent-koregaon_park-Pune-bedroom.jpg",
-    "https://housing-images.n7net.in/01c16c28/d9719fcdde4f0c0fa2b893106848dc10/v0/large/1_bhk_apartment-for-rent-koregaon_park-Pune-kitchen.jpg",
-    "https://is1-3.housingcdn.com/01c16c28/82b6d4468d57bdc946c7219fae2d0f0e/v0/large/1_bhk_apartment-for-rent-koregaon_park-Pune-hall.jpg"
+    "https://housing-images.n7net.in/01c16c28/ece5c634ca4b230e4f70117d6b6ad985/v0/large/1_bhk_apartment-for-rent-koregaon_park-Pune-hall.jpg",
+    "https://housing-images.n7net.in/01c16c28/e45ca73df2a73413513853a10a1a22c7/v0/medium/1_bhk_apartment-for-rent-koregaon_park-Pune-hall.jpg",
+    "https://housing-images.n7net.in/01c16c28/f92a2ea75c7e4d81b5ef3ee3c2522c8c/v0/medium/1_bhk_apartment-for-rent-koregaon_park-Pune-living_room.jpg",
+    "https://housing-images.n7net.in/01c16c28/633a905bf2384dd9b18cb0d7d7388f8b/v0/medium/1_bhk_apartment-for-rent-koregaon_park-Pune-kitchen.jpg"
    ],
-   "vet": {
-    "n": 7,
-    "slug": "mantri-memories-agent",
-    "added": "2026-12-24T18:41:17Z",
-    "cup": "Yes. Built-in white wardrobe with a glass-door unit, a built-in desk with wall shelves, and dark-wood built-in units with a TV niche (photos 1 to 4).",
-    "floor": "Glossy white and beige tiles, not wood.",
-    "street": "Satellite view: the Mantri Memories buildings sit among dense trees off South Main Road; the railway line runs about 150 m south, so expect some train noise.",
-    "park": "Osho Garden about 1 km; Effingut and Lane 6 a few minutes' walk.",
-    "looks": "Designer but loud: teal accent walls, a maroon and orange false ceiling, built-in platform beds. Big windows full of trees. A matter of taste."
-   },
    "ll": [
-    18.531906,
-    73.896408
+    18.5361551,
+    73.8974173
    ],
    "llap": false,
+   "vet": {
+    "n": 10,
+    "slug": "rajat-rashmi-lane-5",
+    "added": "2026-12-29T14:05:00Z",
+    "new": true,
+    "car": "1 covered + 1 open",
+    "bed": "Listing says 2 wardrobes. The photos show tall white built-in cupboards; the bedroom itself is not in the 4 photos I could open.",
+    "kit": "Yes, from the photo: white counter with cupboards below and a tall white unit beside it.",
+    "bal": "1, per the listing.",
+    "street": "Lane 5, Meera Nagar, near Lotus Hotel and the Barista Academy. Street trees not yet checked on the satellite view.",
+    "park": "Osho Garden about 1 km; Effingut is two lanes away.",
+    "looks": "Clean and bright: white walls, plants, a blue sofa, simple modern furniture."
+   },
    "starred": false,
-   "map": "https://www.google.com/maps/search/?api=1&query=Mantri%20Memories%2C%20Kavadewadi%2C%20Koregaon%20Park%2C%20Pune"
+   "map": "https://www.google.com/maps/search/?api=1&query=Rajat%20Rashmi%20Apartment%2C%20Lane%205%2C%20Meera%20Nagar%2C%20Koregaon%20Park%2C%20Pune"
+  },
+  {
+   "id": "h21131987",
+   "area": "Koregaon Park",
+   "sub": "Ragvilas Society, by the river",
+   "society": "Popular Height 1",
+   "bhk": "1 BHK",
+   "rent": 20000,
+   "deposit": 40000,
+   "bu": 700,
+   "carpet": null,
+   "furn": "Semi furnished",
+   "floor": "3 of 4",
+   "by": "Ankush Gaikwad (Shree Ganesh Properties)",
+   "type": "Broker",
+   "updated": "Dec 19, 2026",
+   "green": "13-year-old building in Ragvilas Society near the river. 1 balcony with plants. Brokerage ₹20,000 listed.",
+   "src": "Housing.com",
+   "url": "https://housing.com/rent/21131987-700-sqft-1-bhk-apartment-on-rent-in-koregaon-park-pune-v2",
+   "q": "Popular Heights, Ragvilas Society, Koregaon Park, Pune",
+   "tenants": "Family / Bachelor",
+   "bach": "yes",
+   "west": false,
+   "pick": "Best value: ₹20,000 with covered parking, but a longer walk",
+   "imgs": [
+    "https://housing-images.n7net.in/01c16c28/bb15d9420d3cb7849e86cce7ec602ea6/v0/large/1_bhk_apartment-for-rent-koregaon_park-Pune-hall.jpg",
+    "https://housing-images.n7net.in/01c16c28/a61d7d3c953aa6b1b0452d3b5edfffe3/v0/medium/1_bhk_apartment-for-rent-koregaon_park-Pune-bedroom.jpg",
+    "https://housing-images.n7net.in/01c16c28/f959a8d806786b55870b246a05450811/v0/medium/1_bhk_apartment-for-rent-koregaon_park-Pune-balcony.jpg",
+    "https://housing-images.n7net.in/01c16c28/9d8c093a0aba42aafe5a6fd33b152e2f/v0/medium/1_bhk_apartment-for-rent-koregaon_park-Pune-balcony.jpg"
+   ],
+   "ll": [
+    18.5423824,
+    73.8882838
+   ],
+   "llap": false,
+   "vet": {
+    "n": 11,
+    "slug": "popular-height-ragvilas",
+    "added": "2026-12-29T14:04:00Z",
+    "new": true,
+    "car": "1 covered + 1 open",
+    "bed": "Listing says 1 wardrobe, but none shows in the bedroom photo. Ask on the call.",
+    "kit": "Not in the photos. Ask on the call.",
+    "bal": "Yes: a tiled balcony behind a sliding glass door, lined with potted plants.",
+    "street": "Ragvilas Society, near the riverside road by Omkar Heights. Leafy, but about a 25-minute walk from Effingut.",
+    "park": "Riverside walk and Bund Garden nearby.",
+    "looks": "Bright and clean: glossy tiles, big windows, sliding balcony door. Bare, so you'd add your own furniture."
+   },
+   "starred": false,
+   "map": "https://www.google.com/maps/search/?api=1&query=Popular%20Heights%2C%20Ragvilas%20Society%2C%20Koregaon%20Park%2C%20Pune"
   }
  ]
 }
