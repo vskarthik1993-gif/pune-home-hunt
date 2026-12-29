@@ -79,7 +79,12 @@
     "street": "Meera Nagar lane off North Main Road; trees right outside both bedroom windows.",
     "park": "Osho Teerth Park and Osho Garden about 1 km.",
     "looks": "Freshly done: big white marble-look tiles, sage-green walls, sheer curtains, lots of light. Clean and simple.",
-    "car": "1 open"
+    "car": "1 open",
+    "rank": 4,
+    "why": "Your own pick: 3 min from Effingut, trees in every window, kitchen cabinets. No balcony per the listing.",
+    "cname": "Sanjay",
+    "site": "Housing.com",
+    "place": "Meera Nagar, Koregaon Park"
    },
    "starred": true,
    "map": "https://www.google.com/maps/search/?api=1&query=Meera%20Nagar%2C%20Koregaon%20Park%2C%20Pune"
@@ -2387,13 +2392,19 @@
     "n": 1,
     "cup": "Yes. Tall built-in cupboards beside the bedroom door, plus two white wardrobe units (photos 1, 2, 4). Listing also lists a cupboard.",
     "floor": "Old grey mosaic (terrazzo), not wood.",
-    "street": "Satellite view: dense tree cover on the lanes around the building; the railway line runs a few hundred metres south.",
+    "street": "Dec 29 Street View: the lane entrance off South Main Road is narrow, leafy and quiet, but a little untidy (electrical box, posters). No Street View inside the lane.",
     "park": "Osho Garden about 1 km west; Effingut and Lane 6 a few minutes' walk.",
     "looks": "Simple, airy, white walls, old-Pune style. Trees fill the balcony door. Not modern or styled.",
     "slug": "mantri-memories",
     "added": "2026-12-24T11:30:05Z",
     "car": "1 covered",
-    "bal": "2 balconies, per the listing (Dec 24 update)."
+    "bal": "2 balconies, per the listing (Dec 24 update).",
+    "rank": 1,
+    "why": "Owner-listed, 2 balconies, covered parking, built-in cupboards and trees outside, 5 min from Effingut. Ask the move-in date (says January).",
+    "cname": "Anuja",
+    "site": "Housing.com",
+    "place": "Mantri Memories, Koregaon Park",
+    "kit": "Not visible in the 4 photos we can open. Ask on the call."
    },
    "ll": [
     18.531784,
@@ -2436,12 +2447,17 @@
     "n": 2,
     "cup": "None seen. The photos show a storage bed and a mirror only, and the listing names no cupboard. Ask before visiting.",
     "floor": "Wood-look floor (laminate or vinyl) in bedroom, living room and kitchen.",
-    "street": "Satellite view: thick tree canopy over every lane around it, the greenest of the checks so far.",
+    "street": "Dec 29 Street View: very leafy, wide and clean lane. The best street on this list.",
     "park": "Osho Garden under 1 km; Effingut and Lane 8 cafés a few minutes' walk.",
     "looks": "Bare but clean, with big tree-filled windows. Will need your own furniture.",
     "slug": "sheetal-apartment",
     "added": "2026-12-24T11:32:03Z",
-    "car": "1 open"
+    "car": "1 open",
+    "rank": 7,
+    "why": "Greenest street of all (Suyojana, Lane 8), ₹25k, 4 min walk. Unfurnished and no cupboards seen, open parking.",
+    "cname": "NK Properties",
+    "site": "Housing.com",
+    "place": "Sheetal Apartment, Koregaon Park"
    },
    "ll": [
     18.535339,
@@ -2484,12 +2500,17 @@
     "n": 3,
     "cup": "One free-standing wooden wardrobe (photo 2), not built in. The listing lists 1 wardrobe.",
     "floor": "Wood-look floor (laminate or vinyl).",
-    "street": "Satellite view: dense trees to the east and along North Main Road; lighter right at the building.",
+    "street": "Dec 29 Street View: Lane 7 has a canopy of big trees and older buildings; shops and bars a short walk away.",
     "park": "Osho Garden about 1 km. Lane 7 has bars, so evenings can be noisy.",
     "looks": "Bare and small (460 sq ft carpet). A tree shows through the bedroom window.",
     "slug": "meera-nagar-garden",
     "added": "2026-12-24T11:32:04Z",
-    "car": "1 covered + 1 open"
+    "car": "1 covered + 1 open",
+    "rank": 3,
+    "why": "Big trees on Lane 7, covered parking, ₹28k, 7 min walk. Wardrobe is freestanding, so check cupboards.",
+    "cname": "Smart Pune Properties",
+    "site": "Housing.com",
+    "place": "Meera Nagar Garden, Lane 7"
    },
    "ll": [
     18.537867,
@@ -2534,7 +2555,8 @@
     "looks": "Clean but dated: pink and orange painted walls, older furniture. Trees fill the bedroom window. Would need a repaint to feel like yours.",
     "slug": "omkar-heights",
     "added": "2026-12-24T11:36:46Z",
-    "avail": "Live on NoBroker Dec 29, available Jan 8, 2027"
+    "avail": "Live on NoBroker Dec 29, available Jan 8, 2027",
+    "warn": "Burning Ghat Road outside has shanty shops and construction sheets (Street View). Now available Jan 9. Not on the visit list."
    },
    "ll": [
     18.541934,
@@ -2579,10 +2601,11 @@
     "added": "2026-12-24T14:40:42Z",
     "cup": "Yes. A tall built-in wooden wardrobe runs along the bedroom wall (photos 1 and 2).",
     "floor": "Wood-look planks in the bedroom (photo 2; the listing's video shows it too). Photos can't show whether it is real wood or laminate. Kitchen has tiles.",
-    "street": "Satellite view: Lanes 5 to 8 around Grandmama's Cafe are under heavy tree cover.",
+    "street": "Dec 29 Street View: same leafy Suyojana lanes as Sheetal.",
     "park": "Osho Teerth Park about 1 km by map; Effingut and the Lane 6 cafes a short walk.",
     "looks": "Modern: padded headboard with LED strip lights, wood panelling, black and white modular kitchen. The most styled 1 BHK so far.",
-    "car": "None (listing says no parking)"
+    "car": "None (listing says no parking)",
+    "warn": "No parking listed, and the description says 2 BHK while the title says 1 BHK. Not on the visit list."
    },
    "ll": [
     18.536538,
@@ -2630,7 +2653,8 @@
     "street": "Satellite view: on South Main Road with heavy tree cover, and the wooded IRICEN railway colony grounds (with a running track) right next door. One of the greenest spots checked.",
     "park": "The society has its own garden and kids' area; the railway colony grounds are next door and the river walk is a few minutes east.",
     "looks": "Clean and bright with white walls and white cupboards, a little old-fashioned (carved bed, patterned curtains) but tidy.",
-    "car": "1 open"
+    "car": "1 open",
+    "warn": "₹50,000 a month, well over your ₹35k. Not on the visit list."
    },
    "ll": [
     18.532985,
@@ -2678,14 +2702,21 @@
     "n": 10,
     "slug": "rajat-rashmi-lane-5",
     "added": "2026-12-29T14:05:00Z",
-    "new": true,
     "car": "1 covered + 1 open",
     "bed": "Listing says 2 wardrobes. The photos show tall white built-in cupboards; the bedroom itself is not in the 4 photos I could open.",
     "kit": "Yes, from the photo: white counter with cupboards below and a tall white unit beside it.",
     "bal": "1, per the listing.",
-    "street": "Lane 5, Meera Nagar, near Lotus Hotel and the Barista Academy. Street trees not yet checked on the satellite view.",
+    "street": "Dec 29 Street View: Lane 5 is leafy with big trees, opposite Lotus Hotel.",
     "park": "Osho Garden about 1 km; Effingut is two lanes away.",
-    "looks": "Clean and bright: white walls, plants, a blue sofa, simple modern furniture."
+    "looks": "Clean and bright: white walls, plants, a blue sofa, simple modern furniture.",
+    "rank": 5,
+    "why": "4 min walk, fully furnished, covered and open parking. A redevelopment board stands at the society gate, so ask how long the lease is safe.",
+    "cname": "Sandesh",
+    "site": "Housing.com",
+    "place": "Rajat Rashmi, Lane 5",
+    "warn": "The society's board at the gate names redevelopment consultants (Street View). Ask whether redevelopment is planned and how long a lease is safe. Listing says 5 years old; the building next door looks old.",
+    "phone": "+91 93717 77778",
+    "phnote": "This number is from another Koregaon Park listing by an agent also named Sandesh (Housing listing 19684951). It is likely the same agent, but confirm."
    },
    "starred": false,
    "map": "https://www.google.com/maps/search/?api=1&query=Rajat%20Rashmi%20Apartment%2C%20Lane%205%2C%20Meera%20Nagar%2C%20Koregaon%20Park%2C%20Pune"
@@ -2728,17 +2759,126 @@
     "n": 11,
     "slug": "popular-height-ragvilas",
     "added": "2026-12-29T14:04:00Z",
-    "new": true,
     "car": "1 covered + 1 open",
     "bed": "Listing says 1 wardrobe, but none shows in the bedroom photo. Ask on the call.",
     "kit": "Not in the photos. Ask on the call.",
     "bal": "Yes: a tiled balcony behind a sliding glass door, lined with potted plants.",
     "street": "Ragvilas Society, near the riverside road by Omkar Heights. Leafy, but about a 25-minute walk from Effingut.",
     "park": "Riverside walk and Bund Garden nearby.",
-    "looks": "Bright and clean: glossy tiles, big windows, sliding balcony door. Bare, so you'd add your own furniture."
+    "looks": "Bright and clean: glossy tiles, big windows, sliding balcony door. Bare, so you'd add your own furniture.",
+    "warn": "Street View shows a weathered, stained building front and an untidy entrance, though a big tree stands outside. Fails your well-kept outside rule. Not on the visit list."
    },
    "starred": false,
    "map": "https://www.google.com/maps/search/?api=1&query=Popular%20Heights%2C%20Ragvilas%20Society%2C%20Koregaon%20Park%2C%20Pune"
+  },
+  {
+   "area": "Koregaon Park",
+   "bhk": "1 BHK",
+   "type": "Owner",
+   "src": "NoBroker",
+   "bach": "yes",
+   "west": false,
+   "tenants": "Anyone (bachelors OK)",
+   "llap": false,
+   "id": "nb_8aa9a4afa2bb91da01a2bbf7bfab29d5",
+   "sub": "Koregaon Road, near St Mira's College",
+   "society": "Agrasen Society",
+   "rent": 35000,
+   "deposit": 50000,
+   "bu": 660,
+   "carpet": null,
+   "furn": "Fully furnished",
+   "floor": "2 of 3, lift",
+   "by": "Owner (name shown after NoBroker login)",
+   "updated": "Posted Dec 28, 2026",
+   "green": "Owner listing on NoBroker, posted Dec 28. Rent includes maintenance and is marked negotiable. Ready now. 2 balconies, 2 bathrooms, car and bike parking, lift, power backup, gated security, pets allowed. Building over 10 years old.",
+   "url": "https://www.nobroker.in/property/1-bhk-apartment-for-rent-in-koregaon-park-pune-for-rs-35000/8aa9a4afa2bb91da01a2bbf7bfab29d5/detail",
+   "q": "Agrasen Society, Koregaon Road, Pune",
+   "pick": "Owner home with 2 balconies, cupboards in bedroom and kitchen, car parking, ready now",
+   "imgs": [
+    "img/nb-agrasen-2.jpg",
+    "img/nb-agrasen-1.jpg",
+    "img/nb-agrasen-3.jpg"
+   ],
+   "ll": [
+    18.536445,
+    73.885946
+   ],
+   "vet": {
+    "slug": "agrasen-koregaon-rd",
+    "added": "2026-12-29T23:05:00Z",
+    "new": true,
+    "rank": 2,
+    "car": "Car and bike",
+    "why": "Owner home, posted Dec 28, ready now: 2 balconies, built-in bedroom wardrobe, kitchen cabinets, car parking, lift. 22 min walk, but on the office side of KP.",
+    "bed": "Yes. A large built-in wardrobe with a mirror unit fills one bedroom wall (photo 1).",
+    "kit": "Yes. A full row of lower kitchen cabinets with drawers; no wall cabinets seen (photo 3).",
+    "bal": "2 balconies, per the listing. A window looks onto trees.",
+    "street": "Dec 29 Street View: Koregaon Road here is wide and tree-lined, with a painted school wall and big trees on both sides. It is a main road, so expect daytime traffic.",
+    "looks": "Clean and bright with large tiles, a false ceiling and older wood finishes. Dated but well kept.",
+    "park": "Bund Garden about 500 m; St Mira's College next door.",
+    "cname": "the owner",
+    "site": "NoBroker",
+    "place": "Agrasen Society, Koregaon Road",
+    "contactnote": "NoBroker shows the owner's number after you log in and tap Get Owner Details."
+   },
+   "starred": false,
+   "map": "https://www.google.com/maps/search/?api=1&query=Agrasen%20Society%2C%20Koregaon%20Road%2C%20Pune"
+  },
+  {
+   "area": "Koregaon Park",
+   "bhk": "1 BHK",
+   "type": "Owner",
+   "src": "NoBroker",
+   "bach": "yes",
+   "west": false,
+   "tenants": "Anyone (bachelors OK)",
+   "llap": false,
+   "id": "nb_ff8081816bc61845016bcb8e31cd34f5",
+   "sub": "North Main Road, near Cosmos Bank",
+   "society": "Shanisha Society",
+   "rent": 27000,
+   "deposit": 50000,
+   "bu": 500,
+   "carpet": null,
+   "furn": "Fully furnished",
+   "floor": "2 of 3",
+   "by": "Owner (name shown after NoBroker login)",
+   "updated": "Posted Nov 30, 2026",
+   "green": "Owner listing on NoBroker. Rent includes maintenance. Available Dec 31. 1 balcony, 1 bathroom, east facing, car and bike parking, gated security, corporation water. Building over 10 years old. No pets.",
+   "url": "https://www.nobroker.in/property/1-bhk-apartment-for-rent-in-koregaon-park-pune-for-rs-27000/ff8081816bc61845016bcb8e31cd34f5/detail",
+   "q": "Shanisha Society, North Main Road, Koregaon Park, Pune",
+   "pick": null,
+   "imgs": [
+    "img/nb-shanisha-0.jpg",
+    "img/nb-shanisha-2.jpg",
+    "img/nb-shanisha-1.jpg",
+    "img/nb-shanisha-4.jpg"
+   ],
+   "ll": [
+    18.538626,
+    73.898852
+   ],
+   "vet": {
+    "slug": "shanisha-n-main-rd",
+    "added": "2026-12-29T23:05:00Z",
+    "new": true,
+    "rank": 6,
+    "car": "Car and bike",
+    "why": "Owner home, ₹27k with maintenance, free Dec 31, both cupboards and car parking, 8 min walk. Dated inside and the stairwell is stained.",
+    "bed": "Yes. A built-in wardrobe beside the bed (photo 1).",
+    "kit": "Yes. Lower kitchen cabinets and open shelves (seen at the edge of photo 4).",
+    "bal": "1 balcony, per the listing.",
+    "street": "On North Main Road, a busy shopping street near the Westin side. No Street View at the pin.",
+    "looks": "Orange walls, white tiles and older furniture. The corridor outside the door has stained walls.",
+    "warn": "The common stairwell looks poorly kept in the photos, which may fail your well-kept building rule. Worth a quick look in person only if the top picks fall through.",
+    "cname": "the owner",
+    "site": "NoBroker",
+    "place": "Shanisha Society, North Main Road",
+    "contactnote": "NoBroker shows the owner's number after you log in and tap Get Owner Details."
+   },
+   "starred": false,
+   "map": "https://www.google.com/maps/search/?api=1&query=Shanisha%20Society%2C%20North%20Main%20Road%2C%20Koregaon%20Park%2C%20Pune"
   }
  ]
 }
