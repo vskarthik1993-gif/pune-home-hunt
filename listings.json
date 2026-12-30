@@ -1,6 +1,6 @@
 {
  "title": "Karthik's Pune rental shortlist",
- "updated": "Dec 29, 2026",
+ "updated": "Dec 30, 2026",
  "criteria": {
   "Now looking for": "1 BHK, between SB Road and JM Road (Shivajinagar, Model Colony, Deccan side), plus the earlier stretch to Koregaon Park. Lush green streets, a beautiful home, built-in cupboards in BOTH the bedroom and the kitchen, and a balcony. Wooden floors no longer matter (Dec 25). Each home is checked one at a time: all photos, the listing text, and the satellite view of the street.",
   "Skip": "Homes at the dead end or far end of a street (safety), and buildings whose outside looks poorly kept. Homes he hid stay off the page and map.",
@@ -13,7 +13,10 @@
   "His taste so far": "He said the first picks were bang on: big balconies under mature trees (Swan Society), large unfurnished 2 BHKs with several balconies (New Akshay), and windows full of trees (the Meera Nagar flat he found himself). Starred homes below are his own picks."
  },
  "starred_ids": [
-  "h21215525"
+  "h21708143",
+  "h21215525",
+  "h21220293",
+  "h21559431"
  ],
  "hidden_by_karthik": [
   {
@@ -2411,7 +2414,7 @@
     73.896541
    ],
    "llap": false,
-   "starred": false,
+   "starred": true,
    "map": "https://www.google.com/maps/search/?api=1&query=Mantri%20Memories%2C%20Kavadewadi%2C%20Koregaon%20Park%2C%20Pune"
   },
   {
@@ -2612,7 +2615,7 @@
     73.896404
    ],
    "llap": false,
-   "starred": false,
+   "starred": true,
    "map": "https://www.google.com/maps/search/?api=1&query=Grandmama%27s%20Cafe%2C%20Koregaon%20Park%2C%20Pune"
   },
   {
@@ -2718,7 +2721,7 @@
     "phone": "+91 93717 77778",
     "phnote": "This number is from another Koregaon Park listing by an agent also named Sandesh (Housing listing 19684951). It is likely the same agent, but confirm."
    },
-   "starred": false,
+   "starred": true,
    "map": "https://www.google.com/maps/search/?api=1&query=Rajat%20Rashmi%20Apartment%2C%20Lane%205%2C%20Meera%20Nagar%2C%20Koregaon%20Park%2C%20Pune"
   },
   {

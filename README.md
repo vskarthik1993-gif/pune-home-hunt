@@ -1,6 +1,6 @@
 # Karthik's Pune rental shortlist
 
-Updated Dec 29, 2026. Live page: https://vskarthik1993-gif.github.io/pune-home-hunt/ . Machine-readable data: listings.json in this folder.
+Updated Dec 30, 2026. Live page: https://vskarthik1993-gif.github.io/pune-home-hunt/ . Machine-readable data: listings.json in this folder.
 
 ## Search rules
 
@@ -41,6 +41,9 @@ Updated Dec 29, 2026. Live page: https://vskarthik1993-gif.github.io/pune-home-h
 ## Starred by Karthik
 
 - Meera Nagar flat, Meera Nagar: ₹30,000, 1 BHK, 600 sq ft, Semi furnished. https://housing.com/rent/21215525-600-sqft-1-bhk-apartment-on-rent-in-koregaon-park-pune
+- Mantri Memories, Kavadewadi, near Lane 6 and South Main Road: ₹35,000, 1 BHK, 560 sq ft, Semi furnished. https://housing.com/rent/21708143-560-sqft-1-bhk-apartment-on-rent-in-koregaon-park-pune
+- Anand Park, Kavadewadi, near Grandmama's Cafe (Lane 8): ₹35,000, 1 BHK, 750 sq ft, Fully furnished. https://housing.com/rent/21559431-750-sqft-1-bhk-apartment-on-rent-in-koregaon-park-pune
+- Rajat Rashmi Apartment, Lane 5, Meera Nagar: ₹32,000, 1 BHK, 550 sq ft, Fully furnished. https://housing.com/rent/21220293-550-sqft-1-bhk-apartment-on-rent-in-koregaon-park-pune
 
 ## All listings east of the office
 
