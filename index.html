@@ -204,7 +204,7 @@ footer{font-size:12.5px;color:var(--mute);padding:0 0 40px}
 <footer><div class="wrap">Walk times are from Effingut, Lane 6. "Get number" opens the listing: Housing shows the number after you tap Contact, and shares your number with the lister. The sync note at the top says where your ★ and ✕ are saved. Data: <a href="listings.json">listings.json</a>, <a href="README.md">README.md</a>.</div></footer>
 <script>
 {
-const SHEET="",BAKED=["h21708143", "h21215525", "h21220293", "h21559431"];
+const SHEET="https://script.google.com/macros/s/AKfycbzQWKcoLQJ5ew24ZCHvk7G5w89sM3JWx5-mKZ8ik_XAgrNHMY-xxQT0hNkbCD-XhOv4wg/exec",BAKED=["h21708143", "h21215525", "h21220293", "h21559431"];
 const $=s=>document.querySelector(s),$$=s=>[...document.querySelectorAll(s)];
 const ld=k=>{try{return JSON.parse(localStorage.getItem(k)||"[]")}catch(e){return[]}};
 const stars=new Set([...BAKED,...ld("pune-stars2")]),away=new Set(ld("pune-away"));
