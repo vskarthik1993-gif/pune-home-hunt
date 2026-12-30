@@ -456,7 +456,8 @@ $$(".gal").forEach(g=>{const ct=g.parentNode.querySelector(".cnt"),N=()=>g.query
 const SY=$("#sync");const sync=(k,txt)=>{SY.className="sync "+k;SY.textContent=txt};
 if(!SHEET)sync("bad","Saved on this phone only");else sync("","Syncing…");
 if(SHEET){fetch(SHEET+"?t="+Date.now()).then(r=>r.json()).then(j=>{(j.ids||[]).forEach(i=>{if(!unstar.has(i))stars.add(i)});(j.away||[]).forEach(i=>away.add(i));save();draw();C.forEach(c=>{if(stars.has(D(c).id)||away.has(D(c).id))push(c,{})});sync("ok","Synced to your Google Sheet")}).catch(()=>sync("bad","Not synced, saved on this phone"))}
+{const f0=new URLSearchParams(location.search).get("f");const b0=f0&&document.querySelector('.chip[data-f="'+f0+'"]');if(b0){filt=f0;document.querySelectorAll(".chip[data-f]").forEach(x=>x.setAttribute("aria-pressed",x.dataset.f===f0))}}
 draw();jump();
-const BUILD="20261230090933";fetch("version.json?t="+Date.now(),{cache:"no-store"}).then(r=>r.json()).then(j=>{if(j.build>BUILD&&sessionStorage.getItem("feed-reload")!==j.build){sessionStorage.setItem("feed-reload",j.build);location.replace(location.pathname+"?v="+j.build+location.hash)}}).catch(()=>{});
+const BUILD="20261230091025";fetch("version.json?t="+Date.now(),{cache:"no-store"}).then(r=>r.json()).then(j=>{if(j.build>BUILD&&sessionStorage.getItem("feed-reload")!==j.build){sessionStorage.setItem("feed-reload",j.build);{const u=new URLSearchParams(location.search);u.set("v",j.build);location.replace(location.pathname+"?"+u+location.hash)}}}).catch(()=>{});
 }
 </script></body></html>
