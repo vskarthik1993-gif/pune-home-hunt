@@ -239,6 +239,20 @@
     73.88332
    ],
    "llap": false,
+   "vet": {
+    "rank": 2,
+    "why": "Furnished, low-rise, 2 balconies, society garden, wardrobe.",
+    "bal": "2 balconies, per the listing.",
+    "car": "1 open",
+    "bed": "Yes, the listing names a wardrobe.",
+    "street": "Sujata Apartment near Bund Garden, society garden, leafy.",
+    "cname": "Ankush Gaikwad",
+    "slug": "sujata-apartment-2bhk",
+    "added": "2026-12-30T09:00:00Z",
+    "site": "Housing.com",
+    "place": "Sujata Apartment",
+    "recheck": "Still listed Dec 30"
+   },
    "starred": false,
    "map": "https://www.google.com/maps/search/?api=1&query=Sujata%20Apartment%2C%20Bund%20Garden%20Road%2C%20Pune"
   },
@@ -566,6 +580,19 @@
     73.89536
    ],
    "llap": false,
+   "vet": {
+    "rank": 2,
+    "why": "Society built around a central green, balcony. Semi-furnished.",
+    "bal": "Yes, balcony connected.",
+    "car": "",
+    "street": "Suyojana Society, very leafy lanes.",
+    "cname": "Prajwal Shinde",
+    "slug": "suyojana-society-2bhk",
+    "added": "2026-12-30T09:00:00Z",
+    "site": "SquareYards",
+    "place": "Suyojana Society",
+    "recheck": "Still listed Dec 30"
+   },
    "starred": false,
    "map": "https://www.google.com/maps/search/?api=1&query=Suyojana%20Society%2C%20Koregaon%20Park%2C%20Pune"
   },
@@ -832,7 +859,7 @@
    "furn": "Unfurnished",
    "floor": "3 of 4",
    "by": "Arvind Gaikwad",
-   "type": "Not stated",
+   "type": "Broker",
    "updated": "Dec 13",
    "green": "Society garden, 3 balconies, east facing",
    "src": "Housing.com",
@@ -853,6 +880,19 @@
     73.896523
    ],
    "llap": false,
+   "vet": {
+    "rank": 2,
+    "why": "Biggest at 1,240 sq ft, 3 balconies, garden. Unfurnished, no parking listed.",
+    "bal": "3 balconies, per the listing.",
+    "car": "None (listing says no parking)",
+    "street": "Kavadewadi lanes of Koregaon Park, garden.",
+    "cname": "Arvind Gaikwad",
+    "slug": "new-akshay-society-2bhk",
+    "added": "2026-12-30T09:00:00Z",
+    "site": "Housing.com",
+    "place": "New Akshay Society",
+    "recheck": "Still listed Dec 30"
+   },
    "starred": false,
    "map": "https://www.google.com/maps/search/?api=1&query=New%20Akshay%20Society%2C%20Kavadewadi%2C%20Koregaon%20Park%2C%20Pune"
   },
@@ -944,7 +984,7 @@
    "furn": "Fully furnished",
    "floor": "3 of 4",
    "by": "Arvind Gaikwad",
-   "type": "Not stated",
+   "type": "Broker",
    "updated": "Dec 16",
    "green": "Society garden, 2 balconies",
    "src": "Housing.com",
@@ -965,6 +1005,19 @@
     73.89946
    ],
    "llap": false,
+   "vet": {
+    "rank": 2,
+    "why": "Furnished, 2 balconies under big trees, greenest photos.",
+    "bal": "2 balconies, per the listing.",
+    "car": "1 covered + 1 open",
+    "street": "Kavadewadi lanes of Koregaon Park, big trees.",
+    "cname": "Arvind Gaikwad",
+    "slug": "swan-society-2bhk",
+    "added": "2026-12-30T09:00:00Z",
+    "site": "Housing.com",
+    "place": "Swan Society",
+    "recheck": "Still listed Dec 30"
+   },
    "starred": false,
    "map": "https://www.google.com/maps/search/?api=1&query=Swan%20Society%2C%20Kavadewadi%2C%20Koregaon%20Park%2C%20Pune"
   },
@@ -1039,6 +1092,19 @@
     73.899455
    ],
    "llap": false,
+   "vet": {
+    "rank": 2,
+    "why": "Furnished, garden and pool, 1 balcony, covered parking.",
+    "bal": "1 balcony, per the listing.",
+    "car": "1 covered",
+    "street": "Meera Nagar Garden, Lane 7, big trees.",
+    "cname": "Shree Ganesh Properties",
+    "slug": "meera-nagar-garden-2bhk",
+    "added": "2026-12-30T09:00:00Z",
+    "site": "Housing.com",
+    "place": "Meera Nagar Garden",
+    "recheck": "Still listed Dec 30"
+   },
    "starred": false,
    "map": "https://www.google.com/maps/search/?api=1&query=Meera%20Nagar%20Garden%2C%20Koregaon%20Park%2C%20Pune"
   },
