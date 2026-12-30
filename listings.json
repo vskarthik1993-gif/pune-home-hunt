@@ -2882,6 +2882,59 @@
    },
    "starred": false,
    "map": "https://www.google.com/maps/search/?api=1&query=Shanisha%20Society%2C%20North%20Main%20Road%2C%20Koregaon%20Park%2C%20Pune"
+  },
+  {
+   "id": "h21525187",
+   "area": "Koregaon Park",
+   "sub": "Kavadewadi",
+   "society": "Rajaram Apartment",
+   "bhk": "1 BHK",
+   "rent": 26000,
+   "deposit": 52000,
+   "bu": 650,
+   "carpet": 562,
+   "furn": "Fully furnished",
+   "floor": "3 of 6",
+   "by": "Sadguru Properties and Solutions",
+   "type": "Broker",
+   "updated": "Dec 10, 2026",
+   "green": "Kavadewadi lanes of Koregaon Park, near Mantri Memories.",
+   "src": "Housing.com",
+   "url": "https://housing.com/rent/21525187-650-sqft-1-bhk-apartment-on-rent-in-koregaon-park-pune",
+   "q": "Kavadewadi, Koregaon Park, Pune",
+   "pick": null,
+   "west": false,
+   "tenants": "Family / Bachelor",
+   "bach": "yes",
+   "imgs": [
+    "https://is1-3.housingcdn.com/01c16c28/f68f540e015137a43ce30297c3c50ef4/v0/medium/1_bhk_apartment-for-rent-koregaon_park-Pune-hall.jpg",
+    "https://is1-3.housingcdn.com/01c16c28/ce66926c97cf6085bf00f2c4249d5f3f/v0/medium/1_bhk_apartment-for-rent-koregaon_park-Pune-hall.jpg",
+    "https://is1-3.housingcdn.com/01c16c28/ef2ad3cf6f307ee56fc1cbff809760c2/v0/medium/1_bhk_apartment-for-rent-koregaon_park-Pune-hall.jpg",
+    "https://is1-3.housingcdn.com/01c16c28/afea08a22df9f7eb41321fcf00dd527a/v0/medium/1_bhk_apartment-for-rent-koregaon_park-Pune-bedroom.jpg"
+   ],
+   "ll": [
+    18.531784,
+    73.896541
+   ],
+   "llap": true,
+   "brokerage": 26000,
+   "vet": {
+    "slug": "rajaram-kavadewadi",
+    "added": "2026-12-30T08:55:00Z",
+    "new": true,
+    "rank": 8,
+    "why": "Same Kavadewadi lanes as Mantri Memories, ₹26k fully furnished, 1 balcony, covered parking, ready now.",
+    "bal": "1 balcony, per the listing.",
+    "car": "1 covered",
+    "cup": "Listing names a cupboard.",
+    "street": "Kavadewadi lanes, same area as Mantri Memories (area-level pin).",
+    "cname": "",
+    "site": "Housing.com",
+    "place": "Rajaram Apartment, Kavadewadi",
+    "looks": "Not checked yet"
+   },
+   "starred": false,
+   "map": "https://www.google.com/maps/search/?api=1&query=Kavadewadi%2C%20Koregaon%20Park%2C%20Pune"
   }
  ]
 }
