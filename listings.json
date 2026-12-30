@@ -3150,6 +3150,51 @@
    },
    "starred": false,
    "map": "https://www.google.com/maps/search/?api=1&query=Ahura%20Moghul%20Garden%2C%20Koregaon%20Park%2C%20Pune"
+  },
+  {
+   "area": "Koregaon Park",
+   "bhk": "2 BHK",
+   "pick": null,
+   "west": false,
+   "bach": "no",
+   "src": "NoBroker",
+   "type": "Owner",
+   "llap": true,
+   "tenants": "Family",
+   "id": "nb_8aa9af6ca2a7d3a101a2a82290231c8d",
+   "sub": "Meera Nagar",
+   "society": "Winterberry Purple",
+   "rent": 40000,
+   "deposit": 80000,
+   "bu": 1085,
+   "carpet": null,
+   "furn": "Semi furnished",
+   "floor": "2 of 12",
+   "by": "",
+   "updated": "Dec 24, 2026",
+   "green": "Meera Nagar, north side of KP. No interior photos.",
+   "url": "https://www.nobroker.in/property/2-bhk-apartment-for-rent-in-koregaon-park-pune-for-rs-40000/8aa9af6ca2a7d3a101a2a82290231c8d/detail",
+   "q": "Winterberry Purple, Meera Nagar, Koregaon Park, Pune",
+   "ll": [
+    18.537975,
+    73.899455
+   ],
+   "imgs": [],
+   "vet": {
+    "slug": "winterberry-purple-2bhk",
+    "added": "2026-12-30T20:45:00Z",
+    "new": true,
+    "rank": 4,
+    "why": "Owner listing, ₹40k incl. maintenance, ₹80k deposit, car parking. No interior photos.",
+    "street": "Meera Nagar (area-level pin).",
+    "cname": "",
+    "site": "NoBroker",
+    "place": "Winterberry Purple",
+    "car": "Car",
+    "note": "Still listed Dec 30"
+   },
+   "starred": false,
+   "map": "https://www.google.com/maps/search/?api=1&query=Winterberry%20Purple%2C%20Meera%20Nagar%2C%20Koregaon%20Park%2C%20Pune"
   }
  ]
 }
