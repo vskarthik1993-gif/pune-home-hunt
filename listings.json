@@ -1,6 +1,6 @@
 {
  "title": "Karthik's Pune rental shortlist",
- "updated": "Dec 30, 2026",
+ "updated": "Dec 31, 2026",
  "criteria": {
   "Now looking for": "1 BHK, between SB Road and JM Road (Shivajinagar, Model Colony, Deccan side), plus the earlier stretch to Koregaon Park. Lush green streets, a beautiful home, built-in cupboards in BOTH the bedroom and the kitchen, and a balcony. Wooden floors no longer matter (Dec 25). Each home is checked one at a time: all photos, the listing text, and the satellite view of the street.",
   "Skip": "Homes at the dead end or far end of a street (safety), and buildings whose outside looks poorly kept. Homes he hid stay off the page and map.",
@@ -3195,6 +3195,56 @@
    },
    "starred": false,
    "map": "https://www.google.com/maps/search/?api=1&query=Winterberry%20Purple%2C%20Meera%20Nagar%2C%20Koregaon%20Park%2C%20Pune"
+  },
+  {
+   "area": "Koregaon Park",
+   "bhk": "2 BHK",
+   "pick": null,
+   "west": false,
+   "bach": "yes",
+   "src": "NoBroker",
+   "type": "Owner",
+   "llap": false,
+   "tenants": "Anyone",
+   "id": "nb_8aa9a303a22a83fb01a22b0f9d23524d",
+   "sub": "Koregaon Road",
+   "society": "Agrasen Society 2 BHK",
+   "rent": 44000,
+   "deposit": 85000,
+   "bu": 1000,
+   "carpet": null,
+   "furn": "Fully furnished",
+   "floor": "2 of 3",
+   "by": "",
+   "updated": "Nov 30, 2026",
+   "green": "Koregaon Road near St Mira's College: wide, tree-lined main road; trees outside the windows. Quiet inside, busy road outside.",
+   "url": "https://www.nobroker.in/property/2-bhk-apartment-for-rent-in-koregaon-park-pune-for-rs-44000/8aa9a303a22a83fb01a22b0f9d23524d/detail",
+   "q": "Agrasen Society, Koregaon Road, Koregaon Park, Pune",
+   "ll": [
+    18.536445,
+    73.885946
+   ],
+   "imgs": [
+    "img/nb-agrasen2bhk-1.jpg",
+    "img/nb-agrasen2bhk-2.jpg",
+    "img/nb-agrasen2bhk-3.jpg"
+   ],
+   "vet": {
+    "slug": "agrasen-society-2bhk",
+    "added": "2026-12-31T04:45:00Z",
+    "new": true,
+    "rank": 4,
+    "car": "Car and bike",
+    "why": "Owner listing, fully furnished, ₹44k incl. maintenance, pets OK, NoBroker marks it verified available.",
+    "bed": "Yes. Floor-to-ceiling wardrobe with mirror unit in one bedroom (photo 1).",
+    "kit": "Yes. Lower kitchen cabinets along the counter (photo 2).",
+    "street": "Koregaon Road, tree-lined main road (area seen Dec 29).",
+    "cname": "",
+    "site": "NoBroker",
+    "place": "Agrasen Society, Koregaon Road"
+   },
+   "starred": false,
+   "map": "https://www.google.com/maps/search/?api=1&query=Agrasen%20Society%2C%20Koregaon%20Road%2C%20Koregaon%20Park%2C%20Pune"
   }
  ]
 }
