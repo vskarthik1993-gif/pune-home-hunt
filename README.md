@@ -1,6 +1,6 @@
 # Karthik's Pune rental shortlist
 
-Updated Dec 31, 2026. Live page: https://vskarthik1993-gif.github.io/pune-home-hunt/ . Machine-readable data: listings.json in this folder.
+Updated Jan 01, 2027. Live page: https://vskarthik1993-gif.github.io/pune-home-hunt/ . Machine-readable data: listings.json in this folder.
 
 ## Search rules
 

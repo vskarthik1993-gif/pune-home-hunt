@@ -1,6 +1,6 @@
 {
  "title": "Karthik's Pune rental shortlist",
- "updated": "Dec 31, 2026",
+ "updated": "Jan 01, 2027",
  "criteria": {
   "Now looking for": "1 BHK, between SB Road and JM Road (Shivajinagar, Model Colony, Deccan side), plus the earlier stretch to Koregaon Park. Lush green streets, a beautiful home, built-in cupboards in BOTH the bedroom and the kitchen, and a balcony. Wooden floors no longer matter (Dec 25). Each home is checked one at a time: all photos, the listing text, and the satellite view of the street.",
   "Skip": "Homes at the dead end or far end of a street (safety), and buildings whose outside looks poorly kept. Homes he hid stay off the page and map.",
@@ -87,7 +87,8 @@
     "why": "Your own pick: 3 min from Effingut, trees in every window, kitchen cabinets. No balcony per the listing.",
     "cname": "Sanjay",
     "site": "Housing.com",
-    "place": "Meera Nagar, Koregaon Park"
+    "place": "Meera Nagar, Koregaon Park",
+    "recheck": "Still listed Jan 2"
    },
    "starred": true,
    "map": "https://www.google.com/maps/search/?api=1&query=Meera%20Nagar%2C%20Koregaon%20Park%2C%20Pune"
@@ -2473,7 +2474,8 @@
     "cname": "Anuja",
     "site": "Housing.com",
     "place": "Mantri Memories, Koregaon Park",
-    "kit": "Not visible in the 4 photos we can open. Ask on the call."
+    "kit": "Not visible in the 4 photos we can open. Ask on the call.",
+    "recheck": "Still listed Jan 2"
    },
    "ll": [
     18.531784,
@@ -2625,7 +2627,8 @@
     "slug": "omkar-heights",
     "added": "2026-12-24T11:36:46Z",
     "avail": "Live on NoBroker Dec 29, available Jan 8, 2027",
-    "warn": "Burning Ghat Road outside has shanty shops and construction sheets (Street View). Now available Jan 9. Not on the visit list."
+    "warn": "Burning Ghat Road outside has shanty shops and construction sheets (Street View). Now available Jan 9. Not on the visit list.",
+    "recheck": "Still listed Jan 2"
    },
    "ll": [
     18.541934,
@@ -2674,7 +2677,8 @@
     "park": "Osho Teerth Park about 1 km by map; Effingut and the Lane 6 cafes a short walk.",
     "looks": "Modern: padded headboard with LED strip lights, wood panelling, black and white modular kitchen. The most styled 1 BHK so far.",
     "car": "None (listing says no parking)",
-    "warn": "No parking listed, and the description says 2 BHK while the title says 1 BHK. Not on the visit list."
+    "warn": "No parking listed, and the description says 2 BHK while the title says 1 BHK. Not on the visit list.",
+    "recheck": "Still listed Jan 2"
    },
    "ll": [
     18.536538,
@@ -2785,7 +2789,8 @@
     "place": "Rajat Rashmi, Lane 5",
     "warn": "The society's board at the gate names redevelopment consultants (Street View). Ask whether redevelopment is planned and how long a lease is safe. Listing says 5 years old; the building next door looks old.",
     "phone": "+91 93717 77778",
-    "phnote": "This number is from another Koregaon Park listing by an agent also named Sandesh (Housing listing 19684951). It is likely the same agent, but confirm."
+    "phnote": "This number is from another Koregaon Park listing by an agent also named Sandesh (Housing listing 19684951). It is likely the same agent, but confirm.",
+    "recheck": "Still listed Jan 2"
    },
    "starred": true,
    "map": "https://www.google.com/maps/search/?api=1&query=Rajat%20Rashmi%20Apartment%2C%20Lane%205%2C%20Meera%20Nagar%2C%20Koregaon%20Park%2C%20Pune"
@@ -2835,7 +2840,8 @@
     "street": "Ragvilas Society, near the riverside road by Omkar Heights. Leafy, but about a 25-minute walk from Effingut.",
     "park": "Riverside walk and Bund Garden nearby.",
     "looks": "Bright and clean: glossy tiles, big windows, sliding balcony door. Bare, so you'd add your own furniture.",
-    "warn": "Street View shows a weathered, stained building front and an untidy entrance, though a big tree stands outside. Fails your well-kept outside rule. Not on the visit list."
+    "warn": "Street View shows a weathered, stained building front and an untidy entrance, though a big tree stands outside. Fails your well-kept outside rule. Not on the visit list.",
+    "recheck": "Still listed Jan 2"
    },
    "starred": false,
    "map": "https://www.google.com/maps/search/?api=1&query=Popular%20Heights%2C%20Ragvilas%20Society%2C%20Koregaon%20Park%2C%20Pune"
